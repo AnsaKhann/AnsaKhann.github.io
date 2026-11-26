@@ -1,0 +1,158 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Manrope,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:01.27,Caption,,0,0,0,,{\an7\pos(145,1594)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 725 0 b 735 0 743 8 743 18 l 743 76 b 743 86 735 94 725 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:00.01,0:00:00.37,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}{\1c&HD8E578&\u1}Nearly{\1c&HFFFFFF&\u0} a thousand pounds
+Dialogue: 1,0:00:00.37,0:00:00.45,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}Nearly {\1c&HD8E578&\u1}a{\1c&HFFFFFF&\u0} thousand pounds
+Dialogue: 1,0:00:00.45,0:00:00.87,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}Nearly a {\1c&HD8E578&\u1}thousand{\1c&HFFFFFF&\u0} pounds
+Dialogue: 1,0:00:00.87,0:00:01.27,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}Nearly a thousand {\1c&HD8E578&\u1}pounds{\1c&HFFFFFF&\u0}
+Dialogue: 0,0:00:01.27,0:00:02.24,Caption,,0,0,0,,{\an7\pos(262,1594)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 490 0 b 500 0 508 8 508 18 l 508 76 b 508 86 500 94 490 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:01.27,0:00:01.41,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}{\1c&HD8E578&\u1}for{\1c&HFFFFFF&\u0} a new cooker.
+Dialogue: 1,0:00:01.41,0:00:01.49,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}for {\1c&HD8E578&\u1}a{\1c&HFFFFFF&\u0} new cooker.
+Dialogue: 1,0:00:01.49,0:00:01.69,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}for a {\1c&HD8E578&\u1}new{\1c&HFFFFFF&\u0} cooker.
+Dialogue: 1,0:00:01.69,0:00:02.12,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}for a new {\1c&HD8E578&\u1}cooker.{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:02.12,0:00:02.24,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}for a new cooker.
+Dialogue: 0,0:00:02.75,0:00:03.85,Caption,,0,0,0,,{\an7\pos(144,1594)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 727 0 b 737 0 745 8 745 18 l 745 76 b 745 86 737 94 727 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:02.75,0:00:02.97,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}{\1c&HD8E578&\u1}That's{\1c&HFFFFFF&\u0} what this customer
+Dialogue: 1,0:00:02.97,0:00:03.13,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}That's {\1c&HD8E578&\u1}what{\1c&HFFFFFF&\u0} this customer
+Dialogue: 1,0:00:03.13,0:00:03.39,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}That's what {\1c&HD8E578&\u1}this{\1c&HFFFFFF&\u0} customer
+Dialogue: 1,0:00:03.39,0:00:03.85,Caption,,0,0,0,,{\an5\pos(516,1641)\fs54}That's what this {\1c&HD8E578&\u1}customer{\1c&HFFFFFF&\u0}
+Dialogue: 0,0:00:03.85,0:00:04.76,Caption,,0,0,0,,{\an7\pos(300,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 415 0 b 425 0 433 8 433 18 l 433 76 b 433 86 425 94 415 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:03.85,0:00:04.01,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}was{\1c&HFFFFFF&\u0} looking at
+Dialogue: 1,0:00:04.01,0:00:04.41,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}was {\1c&HD8E578&\u1}looking{\1c&HFFFFFF&\u0} at
+Dialogue: 1,0:00:04.41,0:00:04.64,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}was looking {\1c&HD8E578&\u1}at{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:04.64,0:00:04.76,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}was looking at
+Dialogue: 0,0:00:05.21,0:00:06.40,Caption,,0,0,0,,{\an7\pos(222,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 570 0 b 580 0 588 8 588 18 l 588 76 b 588 86 580 94 570 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:05.21,0:00:05.35,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}when{\1c&HFFFFFF&\u0} the main oven
+Dialogue: 1,0:00:05.35,0:00:05.47,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}when {\1c&HD8E578&\u1}the{\1c&HFFFFFF&\u0} main oven
+Dialogue: 1,0:00:05.47,0:00:05.84,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}when the {\1c&HD8E578&\u1}main{\1c&HFFFFFF&\u0} oven
+Dialogue: 1,0:00:05.84,0:00:05.89,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}when the main oven
+Dialogue: 1,0:00:05.89,0:00:06.28,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}when the main {\1c&HD8E578&\u1}oven{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:06.28,0:00:06.40,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}when the main oven
+Dialogue: 0,0:00:06.41,0:00:07.97,Caption,,0,0,0,,{\an7\pos(121,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 772 0 b 782 0 790 8 790 18 l 790 76 b 790 86 782 94 772 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:06.41,0:00:06.49,Caption,,0,0,0,,{\an5\pos(516,1547)\fs52}{\1c&HD8E578&\u1}in{\1c&HFFFFFF&\u0} their 10-year-old Kenwood
+Dialogue: 1,0:00:06.49,0:00:06.71,Caption,,0,0,0,,{\an5\pos(516,1547)\fs52}in {\1c&HD8E578&\u1}their{\1c&HFFFFFF&\u0} 10-year-old Kenwood
+Dialogue: 1,0:00:06.71,0:00:06.93,Caption,,0,0,0,,{\an5\pos(516,1547)\fs52}in their {\1c&HD8E578&\u1}10{\1c&HFFFFFF&\u0}-year-old Kenwood
+Dialogue: 1,0:00:06.93,0:00:07.13,Caption,,0,0,0,,{\an5\pos(516,1547)\fs52}in their 10-{\1c&HD8E578&\u1}year{\1c&HFFFFFF&\u0}-old Kenwood
+Dialogue: 1,0:00:07.13,0:00:07.39,Caption,,0,0,0,,{\an5\pos(516,1547)\fs52}in their 10-year-{\1c&HD8E578&\u1}old{\1c&HFFFFFF&\u0} Kenwood
+Dialogue: 1,0:00:07.39,0:00:07.97,Caption,,0,0,0,,{\an5\pos(516,1547)\fs52}in their 10-year-old {\1c&HD8E578&\u1}Kenwood{\1c&HFFFFFF&\u0}
+Dialogue: 0,0:00:07.97,0:00:08.90,Caption,,0,0,0,,{\an7\pos(259,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 497 0 b 507 0 515 8 515 18 l 515 76 b 515 86 507 94 497 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:07.97,0:00:08.33,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}stopped{\1c&HFFFFFF&\u0} working.
+Dialogue: 1,0:00:08.33,0:00:08.78,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}stopped {\1c&HD8E578&\u1}working.{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:08.78,0:00:08.90,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}stopped working.
+Dialogue: 0,0:00:09.60,0:00:10.72,Caption,,0,0,0,,{\an7\pos(221,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 572 0 b 582 0 590 8 590 18 l 590 76 b 590 86 582 94 572 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:09.60,0:00:09.78,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}Our{\1c&HFFFFFF&\u0} engineer traced
+Dialogue: 1,0:00:09.78,0:00:10.32,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}Our {\1c&HD8E578&\u1}engineer{\1c&HFFFFFF&\u0} traced
+Dialogue: 1,0:00:10.32,0:00:10.72,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}Our engineer {\1c&HD8E578&\u1}traced{\1c&HFFFFFF&\u0}
+Dialogue: 0,0:00:10.72,0:00:11.42,Caption,,0,0,0,,{\an7\pos(340,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 335 0 b 345 0 353 8 353 18 l 353 76 b 353 86 345 94 335 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:10.72,0:00:10.88,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}the{\1c&HFFFFFF&\u0} fault to
+Dialogue: 1,0:00:10.88,0:00:11.29,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the {\1c&HD8E578&\u1}fault{\1c&HFFFFFF&\u0} to
+Dialogue: 1,0:00:11.29,0:00:11.30,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the fault to
+Dialogue: 1,0:00:11.30,0:00:11.42,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the fault {\1c&HD8E578&\u1}to{\1c&HFFFFFF&\u0}
+Dialogue: 0,0:00:11.42,0:00:12.93,Caption,,0,0,0,,{\an7\pos(154,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 707 0 b 717 0 725 8 725 18 l 725 76 b 725 86 717 94 707 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:11.42,0:00:11.64,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}the{\1c&HFFFFFF&\u0} oven selector switch.
+Dialogue: 1,0:00:11.64,0:00:11.92,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the {\1c&HD8E578&\u1}oven{\1c&HFFFFFF&\u0} selector switch.
+Dialogue: 1,0:00:11.92,0:00:12.40,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the oven {\1c&HD8E578&\u1}selector{\1c&HFFFFFF&\u0} switch.
+Dialogue: 1,0:00:12.40,0:00:12.81,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the oven selector {\1c&HD8E578&\u1}switch.{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:12.81,0:00:12.93,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the oven selector switch.
+Dialogue: 0,0:00:13.54,0:00:14.32,Caption,,0,0,0,,{\an7\pos(293,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 429 0 b 439 0 447 8 447 18 l 447 76 b 447 86 439 94 429 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:13.54,0:00:13.88,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}That's{\1c&HFFFFFF&\u0} the part
+Dialogue: 1,0:00:13.88,0:00:14.02,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}That's {\1c&HD8E578&\u1}the{\1c&HFFFFFF&\u0} part
+Dialogue: 1,0:00:14.02,0:00:14.32,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}That's the {\1c&HD8E578&\u1}part{\1c&HFFFFFF&\u0}
+Dialogue: 0,0:00:14.32,0:00:15.73,Caption,,0,0,0,,{\an7\pos(166,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 683 0 b 693 0 701 8 701 18 l 701 76 b 701 86 693 94 683 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:14.32,0:00:14.66,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}behind{\1c&HFFFFFF&\u0} the function dial.
+Dialogue: 1,0:00:14.66,0:00:14.80,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}behind {\1c&HD8E578&\u1}the{\1c&HFFFFFF&\u0} function dial.
+Dialogue: 1,0:00:14.80,0:00:15.22,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}behind the {\1c&HD8E578&\u1}function{\1c&HFFFFFF&\u0} dial.
+Dialogue: 1,0:00:15.22,0:00:15.61,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}behind the function {\1c&HD8E578&\u1}dial.{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:15.61,0:00:15.73,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}behind the function dial.
+Dialogue: 0,0:00:16.45,0:00:18.12,Caption,,0,0,0,,{\an7\pos(181,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 652 0 b 662 0 670 8 670 18 l 670 76 b 670 86 662 94 652 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:16.45,0:00:16.59,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}When{\1c&HFFFFFF&\u0} you turn the dial,
+Dialogue: 1,0:00:16.59,0:00:16.85,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}When {\1c&HD8E578&\u1}you{\1c&HFFFFFF&\u0} turn the dial,
+Dialogue: 1,0:00:16.85,0:00:17.28,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}When you {\1c&HD8E578&\u1}turn{\1c&HFFFFFF&\u0} the dial,
+Dialogue: 1,0:00:17.28,0:00:17.31,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}When you turn the dial,
+Dialogue: 1,0:00:17.31,0:00:17.49,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}When you turn {\1c&HD8E578&\u1}the{\1c&HFFFFFF&\u0} dial,
+Dialogue: 1,0:00:17.49,0:00:18.00,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}When you turn the {\1c&HD8E578&\u1}dial,{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:18.00,0:00:18.12,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}When you turn the dial,
+Dialogue: 0,0:00:18.48,0:00:19.74,Caption,,0,0,0,,{\an7\pos(245,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 524 0 b 534 0 542 8 542 18 l 542 76 b 542 86 534 94 524 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:18.48,0:00:18.68,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}the{\1c&HFFFFFF&\u0} switch selects
+Dialogue: 1,0:00:18.68,0:00:19.19,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the {\1c&HD8E578&\u1}switch{\1c&HFFFFFF&\u0} selects
+Dialogue: 1,0:00:19.19,0:00:19.28,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the switch selects
+Dialogue: 1,0:00:19.28,0:00:19.74,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the switch {\1c&HD8E578&\u1}selects{\1c&HFFFFFF&\u0}
+Dialogue: 0,0:00:19.74,0:00:20.79,Caption,,0,0,0,,{\an7\pos(251,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 512 0 b 522 0 530 8 530 18 l 530 76 b 530 86 522 94 512 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:19.74,0:00:19.90,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}the{\1c&HFFFFFF&\u0} cooking mode
+Dialogue: 1,0:00:19.90,0:00:20.26,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the {\1c&HD8E578&\u1}cooking{\1c&HFFFFFF&\u0} mode
+Dialogue: 1,0:00:20.26,0:00:20.67,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the cooking {\1c&HD8E578&\u1}mode{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:20.67,0:00:20.79,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the cooking mode
+Dialogue: 0,0:00:21.02,0:00:21.78,Caption,,0,0,0,,{\an7\pos(273,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 468 0 b 478 0 486 8 486 18 l 486 76 b 486 86 478 94 468 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:21.02,0:00:21.18,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}and{\1c&HFFFFFF&\u0} switches on
+Dialogue: 1,0:00:21.18,0:00:21.68,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}and {\1c&HD8E578&\u1}switches{\1c&HFFFFFF&\u0} on
+Dialogue: 1,0:00:21.68,0:00:21.78,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}and switches {\1c&HD8E578&\u1}on{\1c&HFFFFFF&\u0}
+Dialogue: 0,0:00:21.78,0:00:23.57,Caption,,0,0,0,,{\an7\pos(149,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 716 0 b 726 0 734 8 734 18 l 734 76 b 734 86 726 94 716 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:21.78,0:00:21.90,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}the{\1c&HFFFFFF&\u0} parts that mode uses.
+Dialogue: 1,0:00:21.90,0:00:22.22,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the {\1c&HD8E578&\u1}parts{\1c&HFFFFFF&\u0} that mode uses.
+Dialogue: 1,0:00:22.22,0:00:22.44,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the parts {\1c&HD8E578&\u1}that{\1c&HFFFFFF&\u0} mode uses.
+Dialogue: 1,0:00:22.44,0:00:22.91,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the parts that {\1c&HD8E578&\u1}mode{\1c&HFFFFFF&\u0} uses.
+Dialogue: 1,0:00:22.91,0:00:22.94,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the parts that mode uses.
+Dialogue: 1,0:00:22.94,0:00:23.45,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the parts that mode {\1c&HD8E578&\u1}uses.{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:23.45,0:00:23.57,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}the parts that mode uses.
+Dialogue: 0,0:00:24.16,0:00:26.15,Caption,,0,0,0,,{\an7\pos(119,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 777 0 b 787 0 795 8 795 18 l 795 76 b 795 86 787 94 777 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:24.16,0:00:24.32,Caption,,0,0,0,,{\an5\pos(516,1547)\fs51}{\1c&HD8E578&\u1}We{\1c&HFFFFFF&\u0} replaced the faulty switch
+Dialogue: 1,0:00:24.32,0:00:24.96,Caption,,0,0,0,,{\an5\pos(516,1547)\fs51}We {\1c&HD8E578&\u1}replaced{\1c&HFFFFFF&\u0} the faulty switch
+Dialogue: 1,0:00:24.96,0:00:25.10,Caption,,0,0,0,,{\an5\pos(516,1547)\fs51}We replaced {\1c&HD8E578&\u1}the{\1c&HFFFFFF&\u0} faulty switch
+Dialogue: 1,0:00:25.10,0:00:25.56,Caption,,0,0,0,,{\an5\pos(516,1547)\fs51}We replaced the {\1c&HD8E578&\u1}faulty{\1c&HFFFFFF&\u0} switch
+Dialogue: 1,0:00:25.56,0:00:26.03,Caption,,0,0,0,,{\an5\pos(516,1547)\fs51}We replaced the faulty {\1c&HD8E578&\u1}switch{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:26.03,0:00:26.15,Caption,,0,0,0,,{\an5\pos(516,1547)\fs51}We replaced the faulty switch
+Dialogue: 0,0:00:26.38,0:00:27.66,Caption,,0,0,0,,{\an7\pos(195,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 624 0 b 634 0 642 8 642 18 l 642 76 b 642 86 634 94 624 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:26.38,0:00:26.52,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}and{\1c&HFFFFFF&\u0} got the main oven
+Dialogue: 1,0:00:26.52,0:00:26.74,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}and {\1c&HD8E578&\u1}got{\1c&HFFFFFF&\u0} the main oven
+Dialogue: 1,0:00:26.74,0:00:26.90,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}and got {\1c&HD8E578&\u1}the{\1c&HFFFFFF&\u0} main oven
+Dialogue: 1,0:00:26.90,0:00:27.29,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}and got the {\1c&HD8E578&\u1}main{\1c&HFFFFFF&\u0} oven
+Dialogue: 1,0:00:27.29,0:00:27.34,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}and got the main oven
+Dialogue: 1,0:00:27.34,0:00:27.66,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}and got the main {\1c&HD8E578&\u1}oven{\1c&HFFFFFF&\u0}
+Dialogue: 0,0:00:27.66,0:00:28.73,Caption,,0,0,0,,{\an7\pos(295,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 424 0 b 434 0 442 8 442 18 l 442 76 b 442 86 434 94 424 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:27.66,0:00:28.14,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}working{\1c&HFFFFFF&\u0} again.
+Dialogue: 1,0:00:28.14,0:00:28.61,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}working {\1c&HD8E578&\u1}again.{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:28.61,0:00:28.73,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}working again.
+Dialogue: 0,0:00:29.40,0:00:30.28,Caption,,0,0,0,,{\an7\pos(224,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 566 0 b 576 0 584 8 584 18 l 584 76 b 584 86 576 94 566 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:29.40,0:00:29.54,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}The{\1c&HFFFFFF&\u0} customer could
+Dialogue: 1,0:00:29.54,0:00:30.04,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}The {\1c&HD8E578&\u1}customer{\1c&HFFFFFF&\u0} could
+Dialogue: 1,0:00:30.04,0:00:30.28,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}The customer {\1c&HD8E578&\u1}could{\1c&HFFFFFF&\u0}
+Dialogue: 0,0:00:30.28,0:00:31.47,Caption,,0,0,0,,{\an7\pos(248,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 518 0 b 528 0 536 8 536 18 l 536 76 b 536 86 528 94 518 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:30.28,0:00:30.58,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}keep{\1c&HFFFFFF&\u0} their cooker.
+Dialogue: 1,0:00:30.58,0:00:30.86,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}keep {\1c&HD8E578&\u1}their{\1c&HFFFFFF&\u0} cooker.
+Dialogue: 1,0:00:30.86,0:00:31.35,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}keep their {\1c&HD8E578&\u1}cooker.{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:31.35,0:00:31.47,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}keep their cooker.
+Dialogue: 0,0:00:31.90,0:00:32.68,Caption,,0,0,0,,{\an7\pos(332,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 350 0 b 360 0 368 8 368 18 l 368 76 b 368 86 360 94 350 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:31.90,0:00:32.00,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}If{\1c&HFFFFFF&\u0} your oven
+Dialogue: 1,0:00:32.00,0:00:32.33,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}If {\1c&HD8E578&\u1}your{\1c&HFFFFFF&\u0} oven
+Dialogue: 1,0:00:32.33,0:00:32.36,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}If your oven
+Dialogue: 1,0:00:32.36,0:00:32.68,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}If your {\1c&HD8E578&\u1}oven{\1c&HFFFFFF&\u0}
+Dialogue: 0,0:00:32.68,0:00:34.03,Caption,,0,0,0,,{\an7\pos(206,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 602 0 b 612 0 620 8 620 18 l 620 76 b 620 86 612 94 602 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:32.68,0:00:32.90,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}has{\1c&HFFFFFF&\u0} stopped working,
+Dialogue: 1,0:00:32.90,0:00:33.38,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}has {\1c&HD8E578&\u1}stopped{\1c&HFFFFFF&\u0} working,
+Dialogue: 1,0:00:33.38,0:00:33.91,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}has stopped {\1c&HD8E578&\u1}working,{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:33.91,0:00:34.03,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}has stopped working,
+Dialogue: 0,0:00:34.63,0:00:37.02,Caption,,0,0,0,,{\an7\pos(146,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 723 0 b 733 0 741 8 741 18 l 741 76 b 741 86 733 94 723 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:34.63,0:00:35.10,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}call{\1c&HFFFFFF&\u0} Ask Appliance Repairs
+Dialogue: 1,0:00:35.10,0:00:35.21,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}call Ask Appliance Repairs
+Dialogue: 1,0:00:35.21,0:00:35.52,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}call {\1c&HD8E578&\u1}Ask{\1c&HFFFFFF&\u0} Appliance Repairs
+Dialogue: 1,0:00:35.52,0:00:35.53,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}call Ask Appliance Repairs
+Dialogue: 1,0:00:35.53,0:00:36.15,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}call Ask {\1c&HD8E578&\u1}Appliance{\1c&HFFFFFF&\u0} Repairs
+Dialogue: 1,0:00:36.15,0:00:36.90,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}call Ask Appliance {\1c&HD8E578&\u1}Repairs{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:36.90,0:00:37.02,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}call Ask Appliance Repairs
+Dialogue: 0,0:00:37.43,0:00:43.22,Caption,,0,0,0,,{\an7\pos(257,1500)\p1\bord0\1c&H3F2301&\1a&H12&}m 18 0 l 501 0 b 511 0 519 8 519 18 l 519 76 b 519 86 511 94 501 94 l 18 94 b 8 94 0 86 0 76 l 0 18 b 0 8 8 0 18 0{\p0}
+Dialogue: 1,0:00:37.43,0:00:37.66,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}{\1c&HD8E578&\u1}on{\1c&HFFFFFF&\u0} 07340 002079
+Dialogue: 1,0:00:37.66,0:00:37.73,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}on 07340 002079
+Dialogue: 1,0:00:37.73,0:00:40.29,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}on {\1c&HD8E578&\u1}07340{\1c&HFFFFFF&\u0} 002079
+Dialogue: 1,0:00:40.29,0:00:43.10,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}on 07340 {\1c&HD8E578&\u1}002079{\1c&HFFFFFF&\u0}
+Dialogue: 1,0:00:43.10,0:00:43.22,Caption,,0,0,0,,{\an5\pos(516,1547)\fs54}on 07340 002079
