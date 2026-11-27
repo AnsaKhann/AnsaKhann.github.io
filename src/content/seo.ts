@@ -27,7 +27,7 @@ export function generateLocalBusinessSchema(): Record<string, unknown> {
     "name": businessInfo.name,
     "legalName": businessInfo.legalName,
     "url": "https://askappliancerepairs.com",
-    "sameAs": [businessInfo.facebookUrl],
+    "sameAs": [businessInfo.facebookUrl, businessInfo.instagramUrl, businessInfo.tiktokUrl],
     "telephone": businessInfo.phone,
     "email": businessInfo.email,
     "priceRange": "From £75",
@@ -109,5 +109,10 @@ export function generateLlmsText(): string {
 - WhatsApp: https://wa.me/447340002079
 - Telephone: 07340 002079
 - Hours: 8:00 AM – 8:00 PM Every Day
+
+## Social
+- Facebook: https://www.facebook.com/askappliancerepairs
+- Instagram: https://www.instagram.com/askappliancerepairs/
+- TikTok: https://www.tiktok.com/@ask.appliance.rep
 `;
 }
