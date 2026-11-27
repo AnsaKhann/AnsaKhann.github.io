@@ -1,0 +1,637 @@
+---
+import type { ImageMetadata } from 'astro';
+import { getImage, Image } from 'astro:assets';
+import BaseLayout from './BaseLayout.astro';
+import TrustStats from '../components/TrustStats.astro';
+import ProcessSection from '../components/ProcessSection.astro';
+import CoverageChecker from '../components/CoverageChecker.astro';
+import ReviewsSection from '../components/ReviewsSection.astro';
+import ArticleList from '../components/blog/ArticleList.astro';
+import type { RepairPageContent } from '../content/repair-pages';
+import { businessInfo } from '../content/site';
+import { servicesList, type PricingPlan } from '../content/services';
+import { getPublishedPosts } from '../lib/blog';
+import { siteUrl } from '../lib/blog-posts';
+
+interface Props {
+  content: RepairPageContent;
+  plan: PricingPlan;
+  photo: ImageMetadata;
+  photoAlt: string;
+  brands?: readonly string[];
+  whatsappUrl?: string;
+}
+
+const { content, plan, photo, photoAlt } = Astro.props;
+const brands = Astro.props.brands ?? servicesList.find((service) => service.pageHref === plan.pageHref)?.supportedBrands ?? [];
+const pageUrl = new URL(plan.pageHref, siteUrl).href;
+const allPosts = await getPublishedPosts();
+const repairPosts = allPosts.filter((post) => post.data.category === plan.applianceCategory).slice(0, 3);
+const callLabel = `Call ${businessInfo.phoneFormatted}`;
+const whatsappLabel = 'WhatsApp an Engineer';
+const whatsappUrl = Astro.props.whatsappUrl ??
+  `https://wa.me/${businessInfo.whatsappNumber}?text=${encodeURIComponent(`Hello, I need a ${plan.name.toLowerCase()}. My postcode is: `)}`;
+const imageWidth = Math.min(photo.width, 1080);
+const imageWidths = [...[400, 720].filter((width) => width < imageWidth), imageWidth];
+const socialImage = await getImage({ src: photo, width: imageWidth, format: 'jpeg' });
+const seo = {
+  ...content.seo,
+  canonicalUrl: pageUrl,
+  ogImage: new URL(socialImage.src, siteUrl).href
+};
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${pageUrl}#service`,
+    name: plan.name,
+    serviceType: plan.name,
+    url: pageUrl,
+    description: seo.description,
+    image: seo.ogImage,
+    provider: { '@id': `${siteUrl}/#organization` },
+    areaServed: [
+      { '@type': 'AdministrativeArea', name: 'Greater London' },
+      { '@type': 'AdministrativeArea', name: 'Surrey' }
+    ],
+    offers: {
+      '@type': 'Offer',
+      url: pageUrl,
+      priceSpecification: {
+        '@type': 'PriceSpecification',
+        minPrice: plan.priceNumeric,
+        priceCurrency: 'GBP'
+      }
+    }
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name: plan.name, item: pageUrl }
+    ]
+  }
+];
+
+const whatsappIcon =
+  'M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19.01L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.53 7.35C9.35 7.35 9.06 7.42 8.81 7.69C8.56 7.96 7.87 8.61 7.87 9.92C7.87 11.23 8.83 12.5 8.96 12.67C9.09 12.85 10.82 15.5 13.48 16.65C14.11 16.92 14.61 17.09 15 17.21C15.63 17.41 16.21 17.38 16.66 17.31C17.17 17.23 18.23 16.67 18.45 16.03C18.67 15.4 18.67 14.86 18.6 14.75C18.53 14.63 18.35 14.56 18.08 14.43C17.8 14.29 16.48 13.64 16.23 13.55C15.98 13.46 15.8 13.41 15.62 13.68C15.44 13.95 14.93 14.56 14.78 14.74C14.62 14.91 14.47 14.94 14.19 14.8C13.92 14.67 13.04 14.38 12 13.45C11.19 12.73 10.64 11.84 10.49 11.57C10.33 11.3 10.47 11.15 10.61 11.02C10.73 10.9 10.88 10.71 11.02 10.55C11.16 10.39 11.2 10.27 11.29 10.09C11.38 9.91 11.34 9.76 11.27 9.62C11.2 9.49 10.66 8.16 10.44 7.62C10.22 7.1 10 7.17 9.84 7.16C9.69 7.15 9.53 7.35 9.53 7.35Z';
+const phoneIcon =
+  'M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2Z';
+---
+
+<BaseLayout seo={seo} structuredData={structuredData}>
+  <section class="repair-hero" aria-labelledby="repair-hero-title">
+    <div class="container repair-hero__grid">
+      <div class="repair-hero__content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">{plan.name}</span>
+        </nav>
+
+        {content.hero.badge && <span class="badge">{content.hero.badge}</span>}
+
+        <h1 id="repair-hero-title" class="repair-hero__title">
+          {content.hero.headline} <span class="repair-hero__highlight">{content.hero.highlight}</span>
+        </h1>
+
+        <p class="repair-hero__subtitle">{content.hero.subheadline}</p>
+
+        <ul class="tick-list" aria-label="Why choose us for your oven repair">
+          {content.hero.bullets.map((bullet) => (
+            <li>
+              <svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+              </svg>
+              <span>{bullet}</span>
+            </li>
+          ))}
+        </ul>
+
+        <div class="repair-hero__actions">
+          <a href={`tel:${businessInfo.phone}`} class="btn btn--primary btn--lg">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d={phoneIcon} /></svg>
+            <span>{callLabel}</span>
+          </a>
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--lg">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d={whatsappIcon} /></svg>
+            <span>{whatsappLabel}</span>
+          </a>
+        </div>
+        <button type="button" class="repair-hero__book open-quote-modal" data-appliance={plan.applianceCategory}>
+          {content.hero.bookCta}
+        </button>
+      </div>
+
+      <figure class="repair-hero__figure">
+        <Image
+          src={photo}
+          alt={photoAlt}
+          width={imageWidth}
+          widths={imageWidths}
+          sizes="(min-width: 1280px) 540px, (min-width: 1024px) 43vw, 92vw"
+          format="webp"
+          loading="eager"
+          fetchpriority="high"
+          class="repair-hero__image"
+        />
+        <figcaption>{content.hero.imageCaption}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <TrustStats />
+
+  <section class="section" aria-labelledby="faults-heading">
+    <div class="container">
+      <header class="section-header">
+        {content.faultsSection.badge && <span class="badge">{content.faultsSection.badge}</span>}
+        <h2 id="faults-heading">{content.faultsSection.title}</h2>
+        <p>{content.faultsSection.subtitle}</p>
+      </header>
+
+      <ul class="fault-grid">
+        {content.faultsSection.faults.map((fault) => (
+          <li class="fault-card">
+            <h3>{fault.title}</h3>
+            <p>{fault.text}</p>
+          </li>
+        ))}
+      </ul>
+
+      <div class="types-panel">
+        <div>
+          <h3>{content.typesSection.title}</h3>
+          <ul class="chip-list">
+            {content.typesSection.types.map((type) => <li>{type}</li>)}
+          </ul>
+        </div>
+        <div>
+          <h3>Brands we repair</h3>
+          <p class="brands">{brands.join(', ')} and other brands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--mist" aria-labelledby="pricing-heading">
+    <div class="container pricing-grid">
+      <div>
+        {content.pricingSection.badge && <span class="badge">{content.pricingSection.badge}</span>}
+        <h2 id="pricing-heading">{content.pricingSection.title}</h2>
+        <p class="pricing-subtitle">{content.pricingSection.subtitle}</p>
+        <div class="pricing-actions">
+          <a href={`tel:${businessInfo.phone}`} class="btn btn--primary">{callLabel}</a>
+          <button type="button" class="btn btn--outline open-quote-modal" data-appliance={plan.applianceCategory}>
+            {content.hero.bookCta}
+          </button>
+        </div>
+      </div>
+      <div class="price-card">
+        <p class="price-card__label">{plan.name}</p>
+        <p class="price-card__price"><span>From</span> {plan.priceFrom}</p>
+        <ul class="tick-list tick-list--single">
+          {plan.inclusions.map((item) => (
+            <li>
+              <svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+              </svg>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <ProcessSection />
+
+  {repairPosts.length > 0 && (
+    <section class="section" aria-labelledby="jobs-heading">
+      <div class="container">
+        <header class="section-header">
+          {content.jobsSection.badge && <span class="badge">{content.jobsSection.badge}</span>}
+          <h2 id="jobs-heading">{content.jobsSection.title}</h2>
+          <p>{content.jobsSection.subtitle}</p>
+        </header>
+        <ArticleList posts={repairPosts} heading="h3" />
+      </div>
+    </section>
+  )}
+
+  <ReviewsSection />
+
+  <CoverageChecker />
+
+  <section class="section" aria-labelledby="faq-heading">
+    <div class="container faq-container">
+      <header class="section-header">
+        <h2 id="faq-heading">{plan.name} questions</h2>
+      </header>
+      <div class="faq-list">
+        {content.faqs.map((faq, index) => (
+          <details class="faq-item" open={index === 0}>
+            <summary>{faq.question}</summary>
+            <p>{faq.answer}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="repair-cta" aria-labelledby="repair-cta-title">
+    <div class="container repair-cta__inner">
+      <div>
+        <span class="repair-cta__hours">{content.ctaBanner.hoursNotice}</span>
+        <h2 id="repair-cta-title">{content.ctaBanner.title}</h2>
+        <p>{content.ctaBanner.subtitle}</p>
+      </div>
+      <div class="repair-hero__actions">
+        <a href={`tel:${businessInfo.phone}`} class="btn btn--primary btn--lg">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d={phoneIcon} /></svg>
+          <span>{callLabel}</span>
+        </a>
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--lg">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d={whatsappIcon} /></svg>
+          <span>{whatsappLabel}</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .repair-hero {
+    background: linear-gradient(180deg, var(--color-brand-mist) 0%, #ffffff 100%);
+    padding: var(--space-8) 0 var(--space-12);
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .repair-hero__grid {
+    display: grid;
+    gap: var(--space-8);
+    align-items: center;
+  }
+
+  .repair-hero__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    min-width: 0;
+  }
+
+  .breadcrumb {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+  }
+
+  .breadcrumb a {
+    color: var(--color-brand-teal);
+  }
+
+  .badge {
+    align-self: flex-start;
+    display: inline-block;
+    padding: var(--space-1) var(--space-3);
+    background: var(--color-white);
+    color: var(--color-brand-teal);
+    border: 1px solid var(--color-brand-mist-border);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .repair-hero__title {
+    font-size: var(--font-size-3xl);
+    line-height: var(--line-height-tight);
+    letter-spacing: -0.02em;
+    color: var(--color-brand-navy);
+  }
+
+  .repair-hero__highlight {
+    color: var(--color-brand-teal);
+  }
+
+  .repair-hero__subtitle {
+    font-size: var(--font-size-md);
+    color: var(--color-text-muted);
+    max-width: 600px;
+  }
+
+  .tick-list {
+    list-style: none;
+    display: grid;
+    gap: var(--space-3);
+  }
+
+  .tick-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-brand-navy);
+  }
+
+  .tick-list svg {
+    flex-shrink: 0;
+    color: var(--color-brand-teal);
+  }
+
+  .repair-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+
+  .repair-hero__actions .btn {
+    flex: 1 1 220px;
+  }
+
+  .repair-hero__book {
+    align-self: flex-start;
+    background: none;
+    border: 0;
+    padding: var(--space-1) 0;
+    font: inherit;
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-brand-teal);
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .repair-hero__figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .repair-hero__image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+  }
+
+  .repair-hero__figure figcaption {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+  }
+
+  .section {
+    padding: var(--space-12) 0;
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .section--mist {
+    background: var(--color-brand-mist);
+  }
+
+  .section-header {
+    max-width: 720px;
+    margin: 0 auto var(--space-8);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .section-header .badge {
+    align-self: center;
+  }
+
+  .section-header p {
+    font-size: var(--font-size-md);
+    color: var(--color-text-muted);
+  }
+
+  h2 {
+    font-size: var(--font-size-2xl);
+    color: var(--color-brand-navy);
+  }
+
+  .fault-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+    gap: var(--space-4);
+  }
+
+  .fault-card {
+    padding: var(--space-5);
+    background: var(--color-white);
+    border: 1px solid var(--color-border-subtle);
+    border-top: 3px solid var(--color-brand-teal);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .fault-card h3 {
+    font-size: var(--font-size-md);
+    color: var(--color-brand-navy);
+  }
+
+  .fault-card p {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+  }
+
+  .types-panel {
+    margin-top: var(--space-8);
+    padding: var(--space-6);
+    background: var(--color-brand-mist);
+    border: 1px solid var(--color-brand-mist-border);
+    border-radius: var(--radius-lg);
+    display: grid;
+    gap: var(--space-6);
+  }
+
+  .types-panel h3 {
+    font-size: var(--font-size-md);
+    color: var(--color-brand-navy);
+    margin-bottom: var(--space-3);
+  }
+
+  .chip-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .chip-list li {
+    padding: var(--space-1) var(--space-3);
+    background: var(--color-white);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-brand-navy);
+  }
+
+  .brands {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+  }
+
+  .pricing-grid {
+    display: grid;
+    gap: var(--space-8);
+    align-items: center;
+  }
+
+  .pricing-grid > div:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .pricing-subtitle {
+    font-size: var(--font-size-md);
+    color: var(--color-text-muted);
+  }
+
+  .pricing-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-2);
+  }
+
+  .price-card {
+    padding: var(--space-6);
+    background: var(--color-white);
+    border: 2px solid var(--color-brand-teal);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .price-card__label {
+    font-weight: var(--font-weight-bold);
+    color: var(--color-brand-navy);
+  }
+
+  .price-card__price {
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-tight);
+    color: var(--color-brand-teal);
+  }
+
+  .price-card__price span {
+    font-size: var(--font-size-md);
+    color: var(--color-text-muted);
+  }
+
+  .tick-list--single li {
+    font-weight: var(--font-weight-medium);
+  }
+
+  .faq-container {
+    max-width: 820px;
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .faq-item {
+    background: var(--color-white);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-md);
+    padding: var(--space-4) var(--space-5);
+  }
+
+  .faq-item summary {
+    cursor: pointer;
+    font-weight: var(--font-weight-bold);
+    color: var(--color-brand-navy);
+  }
+
+  .faq-item p {
+    margin-top: var(--space-3);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    line-height: var(--line-height-normal);
+  }
+
+  .repair-cta {
+    background: var(--color-brand-navy);
+    color: var(--color-white);
+    padding: var(--space-12) 0;
+  }
+
+  .repair-cta__inner {
+    display: grid;
+    gap: var(--space-6);
+    align-items: center;
+  }
+
+  .repair-cta h2 {
+    color: var(--color-white);
+    margin: var(--space-2) 0;
+  }
+
+  .repair-cta p {
+    color: var(--color-brand-mist);
+    font-size: var(--font-size-md);
+  }
+
+  .repair-cta__hours {
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-bold);
+    color: #48e59b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  @media (min-width: 768px) {
+    .repair-hero__title {
+      font-size: var(--font-size-4xl);
+    }
+
+    h2 {
+      font-size: var(--font-size-3xl);
+    }
+
+    .tick-list:not(.tick-list--single) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .types-panel {
+      grid-template-columns: 3fr 2fr;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .repair-hero {
+      padding: var(--space-12) 0 var(--space-16);
+    }
+
+    .repair-hero__grid {
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: var(--space-12);
+    }
+
+    .pricing-grid,
+    .repair-cta__inner {
+      grid-template-columns: 1.2fr 0.8fr;
+    }
+  }
+</style>

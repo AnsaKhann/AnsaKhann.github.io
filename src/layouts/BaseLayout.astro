@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import QuoteModal from '../components/QuoteModal.astro';
 import CookieBanner from '../components/CookieBanner.astro';
+import GoogleTag from '../components/GoogleTag.astro';
 import FloatingContact from '../components/FloatingContact.astro';
 import { defaultSeo, generateLocalBusinessSchema, type PageSeo } from '../content/seo';
 import { businessInfo } from '../content/site';
@@ -38,6 +39,7 @@ const extraJsonLd = structuredData.map((schema) => JSON.stringify(schema));
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <GoogleTag />
     
     <!-- Primary SEO -->
     <title>{currentSeo.title}</title>

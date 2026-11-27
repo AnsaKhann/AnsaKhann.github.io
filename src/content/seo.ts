@@ -96,7 +96,7 @@ export function generateLlmsText(): string {
 - **Offer:** New customers get 10% off their first repair (mention code "NEW10" when booking).
 
 ## Priority Repair Services
-- [Cooker & Oven Repairs](https://askappliancerepairs.com/#services): Diagnostic troubleshooting and repairs for electric ovens, fan elements, thermostats, and cookers.
+- [Cooker & Oven Repairs](https://askappliancerepairs.com/oven-repair/): Diagnostic troubleshooting and repairs for electric ovens, fan elements, thermostats, and cookers.
 - [Tumble Dryer Repairs](https://askappliancerepairs.com/#services): Belt replacements, heating elements, drum bearings, and pump repairs for condenser, vented, and heat-pump dryers.
 - [Washing Machine Repairs](https://askappliancerepairs.com/#services): Drainage faults, motor brushes, bearing rumblings, door seal leaks, and spin problems.
 - [Dishwasher Repairs](https://askappliancerepairs.com/#services): Water leakage, pump blockages, wash element failures, and electronic error clearing.

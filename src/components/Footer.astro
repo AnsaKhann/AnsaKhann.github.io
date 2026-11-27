@@ -1,6 +1,6 @@
 ---
 import { businessInfo, footerContent } from '../content/site';
-import { mainNavItems, legalNavItems } from '../content/pages';
+import { mainNavItems, legalNavItems, routes } from '../content/pages';
 import { brandAssets } from '../content/assets';
 
 const socialLinks = [
@@ -76,6 +76,9 @@ const socialLinks = [
       <div class="footer-col">
         <h3 class="footer-heading">{footerContent.servicesTitle}</h3>
         <ul class="footer-links">
+          <li>
+            <a href={routes.ovenRepair} class="footer-link">Oven &amp; Cooker Repair</a>
+          </li>
           {mainNavItems.map((item) => (
             <li>
               <a href={item.href} class="footer-link">
@@ -143,6 +146,9 @@ const socialLinks = [
             {item.label}
           </a>
         ))}
+        <button type="button" class="footer-legal-link footer-cookie-settings" data-cookie-settings>
+          Cookie Settings
+        </button>
       </div>
 
       <p class="footer-copyright">
@@ -331,6 +337,14 @@ const socialLinks = [
     color: var(--color-brand-mist);
     font-size: var(--font-size-xs);
     text-decoration: none;
+  }
+
+  .footer-cookie-settings {
+    background: none;
+    border: 0;
+    padding: 0;
+    font-family: inherit;
+    cursor: pointer;
   }
 
   .footer-legal-link:hover {

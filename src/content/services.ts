@@ -1,4 +1,5 @@
 import { serviceIcons } from './assets';
+import { routes } from './pages';
 
 export interface ServiceInclusion {
   text: string;
@@ -8,6 +9,7 @@ export interface ServiceInclusion {
 export interface PricingPlan {
   id: string;
   name: string;
+  pageHref: string;
   applianceCategory: string;
   priceFrom: string;
   priceNumeric: number;
@@ -32,12 +34,15 @@ export interface ServiceDetail {
   commonFaults: string[];
   supportedBrands: string[];
   priceFrom: string;
+  /** Dedicated service page, when there is one. */
+  pageHref?: string;
 }
 
 export const pricingPlans: PricingPlan[] = [
   {
     id: "pricing-cooker",
     name: "Cooker & Oven Repair",
+    pageHref: routes.ovenRepair,
     applianceCategory: "Cookers & Ovens",
     priceFrom: "£75",
     priceNumeric: 75,
@@ -61,6 +66,7 @@ export const pricingPlans: PricingPlan[] = [
   {
     id: "pricing-dryer",
     name: "Tumble Dryer Repair",
+    pageHref: routes.tumbleDryerRepair,
     applianceCategory: "Tumble Dryers",
     priceFrom: "£75",
     priceNumeric: 75,
@@ -84,6 +90,7 @@ export const pricingPlans: PricingPlan[] = [
   {
     id: "pricing-washing-machine",
     name: "Washing Machine Repair",
+    pageHref: routes.washingMachineRepair,
     applianceCategory: "Washing Machines",
     priceFrom: "£75",
     priceNumeric: 75,
@@ -107,6 +114,7 @@ export const pricingPlans: PricingPlan[] = [
   {
     id: "pricing-dishwasher",
     name: "Dishwasher Repair",
+    pageHref: routes.dishwasherRepair,
     applianceCategory: "Dishwashers",
     priceFrom: "£75",
     priceNumeric: 75,
@@ -144,7 +152,8 @@ export const servicesList: ServiceDetail[] = [
       "Door glass and seal replacements",
       "Tripping the electrical circuit breaker"
     ],
-    supportedBrands: ["Bosch", "Neff", "Hotpoint", "Beko", "Zanussi", "AEG", "Smeg", "Indesit"]
+    supportedBrands: ["Bosch", "Neff", "Hotpoint", "Beko", "Zanussi", "AEG", "Smeg", "Indesit"],
+    pageHref: routes.ovenRepair
   },
   {
     id: "service-tumble-dryer",
@@ -161,7 +170,8 @@ export const servicesList: ServiceDetail[] = [
       "Clothes still damp after a full cycle",
       "Water tank full warning or pump blockages"
     ],
-    supportedBrands: ["Beko", "Bosch", "Hotpoint", "Miele", "Candy", "Hoover", "Samsung", "AEG"]
+    supportedBrands: ["Beko", "Bosch", "Hotpoint", "Miele", "Candy", "Hoover", "Samsung", "AEG", "Siemens"],
+    pageHref: routes.tumbleDryerRepair
   },
   {
     id: "service-washing-machine",
@@ -178,7 +188,8 @@ export const servicesList: ServiceDetail[] = [
       "Door locked shut and won't release",
       "Not taking in water or dispensing detergent"
     ],
-    supportedBrands: ["Bosch", "Samsung", "LG", "Hotpoint", "Beko", "Indesit", "Miele", "Zanussi"]
+    supportedBrands: ["Bosch", "Samsung", "LG", "Hotpoint", "Beko", "Indesit", "Miele", "Zanussi"],
+    pageHref: routes.washingMachineRepair
   },
   {
     id: "service-dishwasher",
@@ -195,7 +206,8 @@ export const servicesList: ServiceDetail[] = [
       "Tablets not dissolving or spray arms blocked",
       "Continuous beeping or cycle stopping prematurely"
     ],
-    supportedBrands: ["Bosch", "Neff", "Siemens", "Hotpoint", "Beko", "Miele", "Whirlpool"]
+    supportedBrands: ["Bosch", "Neff", "Siemens", "Hotpoint", "Beko", "Miele", "Whirlpool", "AEG"],
+    pageHref: routes.dishwasherRepair
   },
   {
     id: "service-fridge",

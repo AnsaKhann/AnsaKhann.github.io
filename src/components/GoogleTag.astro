@@ -1,0 +1,83 @@
+---
+// Google Ads / GA4 tag in Consent Mode "basic": nothing is loaded from Google until the visitor
+// accepts cookies in the banner. Phone and WhatsApp link clicks are reported as conversions
+// automatically; other code can call window.trackConversion('quoteSubmit').
+import { tracking, cookieChoiceKey } from '../content/tracking';
+
+const tagIds = [tracking.googleAdsId, tracking.ga4Id].filter(Boolean);
+const config = {
+  tagIds,
+  ga4Id: tracking.ga4Id,
+  conversions: tracking.conversions,
+  choiceKey: cookieChoiceKey
+};
+---
+
+<script is:inline define:vars={{ config }}>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    window.dataLayer.push(arguments);
+  }
+  window.gtag = gtag;
+
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied'
+  });
+
+  var tagLoaded = false;
+
+  window.grantTrackingConsent = function () {
+    if (tagLoaded || config.tagIds.length === 0) return;
+    tagLoaded = true;
+    gtag('consent', 'update', {
+      ad_storage: 'granted',
+      ad_user_data: 'granted',
+      ad_personalization: 'granted',
+      analytics_storage: 'granted'
+    });
+    gtag('js', new Date());
+    config.tagIds.forEach(function (id) {
+      gtag('config', id);
+    });
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(config.tagIds[0]);
+    document.head.appendChild(script);
+  };
+
+  var ga4EventNames = {
+    phoneClick: 'click_to_call',
+    whatsappClick: 'whatsapp_click',
+    quoteSubmit: 'generate_lead'
+  };
+
+  window.trackConversion = function (name) {
+    if (!tagLoaded) return;
+    if (config.ga4Id && ga4EventNames[name]) {
+      gtag('event', ga4EventNames[name], { send_to: config.ga4Id, page_path: location.pathname });
+    }
+    var sendTo = config.conversions[name];
+    if (sendTo) gtag('event', 'conversion', { send_to: sendTo });
+  };
+
+  try {
+    if (localStorage.getItem(config.choiceKey) === 'accepted') window.grantTrackingConsent();
+  } catch (e) {
+    // Storage blocked: stay with consent denied.
+  }
+
+  document.addEventListener(
+    'click',
+    function (event) {
+      var link = event.target instanceof Element ? event.target.closest('a[href]') : null;
+      if (!link) return;
+      var href = link.getAttribute('href') || '';
+      if (href.indexOf('tel:') === 0) window.trackConversion('phoneClick');
+      else if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(href)) window.trackConversion('whatsappClick');
+    },
+    true
+  );
+</script>

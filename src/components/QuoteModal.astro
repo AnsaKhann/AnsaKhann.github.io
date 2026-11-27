@@ -115,6 +115,7 @@ import { pricingPlans } from '../content/services';
   declare global {
     interface Window {
       openQuoteModalWithAppliance: (applianceName: string, postcode?: string) => void;
+      trackConversion?: (name: 'phoneClick' | 'whatsappClick' | 'quoteSubmit') => void;
     }
   }
 
@@ -185,6 +186,7 @@ import { pricingPlans } from '../content/services';
       const text = `Hello Ask Appliance Repairs, I'd like to book a repair:\n- Appliance: ${appliance}\n- Issue: ${fault}\n- Postcode: ${postcode}${name ? `\n- Name: ${name}` : ''}${phone ? `\n- Contact: ${phone}` : ''}`;
       const url = `https://wa.me/447340002079?text=${encodeURIComponent(text)}`;
       
+      window.trackConversion?.('quoteSubmit');
       window.open(url, '_blank', 'noopener,noreferrer');
       closeModal();
     });

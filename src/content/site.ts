@@ -73,6 +73,10 @@ export interface CookieConsentContent {
   message: string;
   acceptText: string;
   declineText: string;
+  /** Used instead of the fields above once a Google Ads or Analytics ID is set in tracking.ts. */
+  trackingMessage: string;
+  trackingAcceptText: string;
+  trackingDeclineText: string;
   policyLinkText: string;
 }
 
@@ -189,5 +193,8 @@ export const cookieConsentContent: CookieConsentContent = {
   message: "We use essential cookies to maintain website functionality. No tracking cookies are used without your explicit consent.",
   acceptText: "Accept Essential",
   declineText: "Decline Non-Essential",
+  trackingMessage: "We use essential cookies to run this website. With your permission, we also use Google Ads and Google Analytics cookies to see which adverts and pages lead to repair enquiries.",
+  trackingAcceptText: "Accept Cookies",
+  trackingDeclineText: "Essential Only",
   policyLinkText: "Privacy Policy"
 };

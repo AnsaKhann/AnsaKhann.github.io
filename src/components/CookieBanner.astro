@@ -1,42 +1,87 @@
 ---
 import { cookieConsentContent } from '../content/site';
 import { routes } from '../content/pages';
+import { tracking, cookieChoiceKey } from '../content/tracking';
+
+const trackingEnabled = Boolean(tracking.googleAdsId || tracking.ga4Id);
+const message = trackingEnabled ? cookieConsentContent.trackingMessage : cookieConsentContent.message;
+const acceptText = trackingEnabled ? cookieConsentContent.trackingAcceptText : cookieConsentContent.acceptText;
+const declineText = trackingEnabled ? cookieConsentContent.trackingDeclineText : cookieConsentContent.declineText;
 ---
 
-<div id="cookie-banner" class="cookie-banner" role="region" aria-label={cookieConsentContent.title} style="display: none;">
+<div
+  id="cookie-banner"
+  class="cookie-banner"
+  role="region"
+  aria-label={cookieConsentContent.title}
+  data-choice-key={cookieChoiceKey}
+  style="display: none;"
+>
   <div class="container cookie-banner__inner">
     <div class="cookie-banner__text">
       <strong class="cookie-banner__title">{cookieConsentContent.title}:</strong>
-      <span>{cookieConsentContent.message}</span>
+      <span>{message}</span>
       <a href={routes.privacy} class="cookie-banner__link">{cookieConsentContent.policyLinkText}</a>
     </div>
     <div class="cookie-banner__actions">
       <button type="button" id="cookie-accept" class="btn btn--primary btn--sm">
-        {cookieConsentContent.acceptText}
+        {acceptText}
       </button>
       <button type="button" id="cookie-decline" class="btn btn--outline btn--sm">
-        {cookieConsentContent.declineText}
+        {declineText}
       </button>
     </div>
   </div>
 </div>
 
 <script>
+  declare global {
+    interface Window {
+      grantTrackingConsent?: () => void;
+    }
+  }
+
   const banner = document.getElementById('cookie-banner');
   const acceptBtn = document.getElementById('cookie-accept');
   const declineBtn = document.getElementById('cookie-decline');
+  const choiceKey = banner?.dataset.choiceKey ?? 'ask_appliance_cookie_consent';
 
-  if (banner && !localStorage.getItem('ask_appliance_cookies_choice')) {
+  const readChoice = () => {
+    try {
+      return localStorage.getItem(choiceKey);
+    } catch {
+      return null;
+    }
+  };
+
+  if (banner && !readChoice()) {
     banner.style.display = 'block';
   }
 
-  const dismissCookie = (choice: string) => {
-    localStorage.setItem('ask_appliance_cookies_choice', choice);
+  const saveChoice = (choice: 'accepted' | 'declined') => {
+    const previous = readChoice();
+    try {
+      localStorage.setItem(choiceKey, choice);
+    } catch {
+      // Storage blocked: the choice applies to this page view only.
+    }
     if (banner) banner.style.display = 'none';
+    if (choice === 'accepted') window.grantTrackingConsent?.();
+    // Withdrawing consent after the Google tag has loaded: reload so it is no longer running.
+    else if (previous === 'accepted') window.location.reload();
   };
 
-  if (acceptBtn) acceptBtn.addEventListener('click', () => dismissCookie('accepted'));
-  if (declineBtn) declineBtn.addEventListener('click', () => dismissCookie('declined'));
+  acceptBtn?.addEventListener('click', () => saveChoice('accepted'));
+  declineBtn?.addEventListener('click', () => saveChoice('declined'));
+
+  // Any element with data-cookie-settings reopens the banner so visitors can change their choice.
+  document.addEventListener('click', (event) => {
+    const trigger = (event.target as Element | null)?.closest('[data-cookie-settings]');
+    if (!trigger || !banner) return;
+    event.preventDefault();
+    banner.style.display = 'block';
+    acceptBtn?.focus();
+  });
 </script>
 
 <style>

@@ -1,0 +1,19 @@
+---
+import RepairLayout from '../layouts/RepairLayout.astro';
+import { ovenRepairContent, ovenRepairWhatsAppUrl } from '../content/oven-repair';
+import { pricingPlans } from '../content/services';
+import { routes } from '../content/pages';
+import photo from '../assets/blog/kenwood-cooker-oven-not-working/kenwood-cooker-main-oven-not-working.jpg';
+
+const plan = pricingPlans.find((item) => item.pageHref === routes.ovenRepair);
+if (!plan) throw new Error('Missing oven repair pricing plan');
+---
+
+<RepairLayout
+  content={ovenRepairContent}
+  plan={plan}
+  photo={photo}
+  photoAlt="A Kenwood range cooker with two ovens in a customer's kitchen, repaired by Ask Appliance Repairs"
+  brands={ovenRepairContent.typesSection.brands}
+  whatsappUrl={ovenRepairWhatsAppUrl}
+/>
