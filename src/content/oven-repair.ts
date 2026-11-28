@@ -6,8 +6,6 @@ import { servicesList } from './services';
 
 const cookerService = servicesList.find((service) => service.id === 'service-cooker');
 
-export const ovenRepairPath = '/oven-repair/';
-
 export const ovenRepairWhatsAppUrl = `https://wa.me/${businessInfo.whatsappNumber}?text=${encodeURIComponent(
   'Hello, I need an oven repair. My oven is: '
 )}`;
@@ -30,8 +28,6 @@ export const ovenRepairContent = {
       `${businessInfo.experienceYears} years repairing domestic appliances`,
       'Price agreed before any work goes ahead'
     ],
-    callCta: `Call ${businessInfo.phoneFormatted}`,
-    whatsappCta: 'WhatsApp an Engineer',
     bookCta: 'Book an Oven Repair',
     imageCaption: 'A Kenwood range cooker we repaired by replacing the oven selector switch.'
   },
@@ -85,7 +81,6 @@ export const ovenRepairContent = {
       'Dual-fuel cookers',
       'Electric, ceramic and induction hobs'
     ],
-    brandsTitle: 'Brands we repair',
     brands: [...(cookerService?.supportedBrands ?? []), 'Kenwood', "De'Longhi"]
   },
   pricingSection: {

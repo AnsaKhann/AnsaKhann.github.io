@@ -1,13 +1,20 @@
 ---
 import { blogCopy } from '../../content/blog';
 import { businessInfo } from '../../content/site';
+import type { PricingPlan } from '../../content/services';
+
+interface Props {
+  repairPlan?: PricingPlan;
+}
+
+const { repairPlan } = Astro.props;
 ---
 
 <aside class="blog-cta" aria-labelledby="blog-cta-title">
   <h2 id="blog-cta-title" class="blog-cta__title">{blogCopy.cta.title}</h2>
   <p class="blog-cta__text">{blogCopy.cta.description}</p>
   <div class="blog-cta__actions">
-    <button type="button" class="btn btn--primary open-quote-modal" data-appliance="">
+    <button type="button" class="btn btn--primary open-quote-modal" data-appliance={repairPlan?.applianceCategory ?? ''}>
       {blogCopy.cta.primary}
     </button>
     <a href={businessInfo.whatsappUrl} target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">
@@ -17,6 +24,7 @@ import { businessInfo } from '../../content/site';
       Call {businessInfo.phoneFormatted}
     </a>
   </div>
+  {repairPlan && <a class="blog-cta__service" href={repairPlan.pageHref}>See our {repairPlan.name.toLowerCase()} service</a>}
 </aside>
 
 <style>
@@ -43,6 +51,14 @@ import { businessInfo } from '../../content/site';
     flex-wrap: wrap;
     gap: var(--space-3);
     margin-top: var(--space-2);
+  }
+
+  .blog-cta__service {
+    align-self: flex-start;
+    color: var(--color-brand-teal);
+    font-weight: var(--font-weight-bold);
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
 
   @media (max-width: 479px) {

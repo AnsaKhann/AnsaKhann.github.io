@@ -6,6 +6,7 @@ import ArticleMetadata from '../components/blog/ArticleMetadata.astro';
 import BlogCTA from '../components/blog/BlogCTA.astro';
 import { blogCopy } from '../content/blog';
 import { businessInfo } from '../content/site';
+import { pricingPlans } from '../content/services';
 import ArticleList from '../components/blog/ArticleList.astro';
 import { getPublishedPosts } from '../lib/blog';
 import { blogIndexURL, postURL, relatedPosts, searchTitle, siteUrl } from '../lib/blog-posts';
@@ -17,6 +18,7 @@ interface Props {
 
 const { post } = Astro.props;
 const { data } = post;
+const repairPlan = pricingPlans.find((plan) => plan.applianceCategory === data.category);
 const canonicalUrl = `${siteUrl}${postURL(post)}`;
 const related = relatedPosts(post, await getPublishedPosts());
 // Social networks handle JPEG most reliably, so the sharing image is exported separately.
@@ -131,7 +133,7 @@ const structuredData = [
         {data.tags.length > 0 && (
           <p class="blog-article__tags">{blogCopy.tags}: {data.tags.join(' · ')}</p>
         )}
-        <BlogCTA />
+        <BlogCTA repairPlan={repairPlan} />
         {related.length > 0 && (
           <section class="blog-related" aria-labelledby="blog-related-title">
             <h2 id="blog-related-title" class="blog-related__title">{blogCopy.related}</h2>

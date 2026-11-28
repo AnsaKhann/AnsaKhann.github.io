@@ -1,5 +1,6 @@
 import { businessInfo } from './site';
 import { pricingPlans } from './services';
+import { routes } from './pages';
 
 export interface PageSeo {
   title: string;
@@ -66,7 +67,9 @@ export function generateLocalBusinessSchema(): Record<string, unknown> {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
+          "@id": `https://askappliancerepairs.com${plan.pageHref}#service`,
           "name": plan.name,
+          "url": `https://askappliancerepairs.com${plan.pageHref}`,
           "description": plan.description
         },
         "priceSpecification": {
@@ -96,10 +99,10 @@ export function generateLlmsText(): string {
 - **Offer:** New customers get 10% off their first repair (mention code "NEW10" when booking).
 
 ## Priority Repair Services
-- [Cooker & Oven Repairs](https://askappliancerepairs.com/oven-repair/): Diagnostic troubleshooting and repairs for electric ovens, fan elements, thermostats, and cookers.
-- [Tumble Dryer Repairs](https://askappliancerepairs.com/#services): Belt replacements, heating elements, drum bearings, and pump repairs for condenser, vented, and heat-pump dryers.
-- [Washing Machine Repairs](https://askappliancerepairs.com/#services): Drainage faults, motor brushes, bearing rumblings, door seal leaks, and spin problems.
-- [Dishwasher Repairs](https://askappliancerepairs.com/#services): Water leakage, pump blockages, wash element failures, and electronic error clearing.
+- [Cooker & Oven Repairs](https://askappliancerepairs.com${routes.ovenRepair}): Diagnostic troubleshooting and repairs for electric ovens, fan elements, thermostats, and cookers.
+- [Tumble Dryer Repairs](https://askappliancerepairs.com${routes.tumbleDryerRepair}): Belt, drum and heating faults on condenser, vented and heat pump dryers.
+- [Washing Machine Repairs](https://askappliancerepairs.com${routes.washingMachineRepair}): Fill, drain, spin and leak faults on freestanding and integrated washing machines and washer-dryers.
+- [Dishwasher Repairs](https://askappliancerepairs.com${routes.dishwasherRepair}): Leaks, drainage, heating and cleaning faults on freestanding and integrated dishwashers.
 
 ## Service Coverage
 - Greater London & Surrey (within 20-mile radius)

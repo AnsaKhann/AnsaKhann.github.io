@@ -1,6 +1,7 @@
 ---
 import { businessInfo, footerContent } from '../content/site';
-import { mainNavItems, legalNavItems, routes } from '../content/pages';
+import { mainNavItems, legalNavItems } from '../content/pages';
+import { pricingPlans } from '../content/services';
 import { brandAssets } from '../content/assets';
 
 const socialLinks = [
@@ -76,9 +77,9 @@ const socialLinks = [
       <div class="footer-col">
         <h3 class="footer-heading">{footerContent.servicesTitle}</h3>
         <ul class="footer-links">
-          <li>
-            <a href={routes.ovenRepair} class="footer-link">Oven &amp; Cooker Repair</a>
-          </li>
+          {pricingPlans.map((plan) => (
+            <li><a href={plan.pageHref} class="footer-link">{plan.name}</a></li>
+          ))}
           {mainNavItems.map((item) => (
             <li>
               <a href={item.href} class="footer-link">

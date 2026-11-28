@@ -1,0 +1,19 @@
+---
+import RepairLayout from '../layouts/RepairLayout.astro';
+import { repairPages } from '../content/repair-pages';
+import { pricingPlans } from '../content/services';
+
+export function getStaticPaths() {
+  return repairPages.map(({ planId, ...entry }) => {
+    const plan = pricingPlans.find((item) => item.id === planId);
+    if (!plan) throw new Error(`Missing repair pricing plan: ${planId}`);
+
+    return {
+      params: { repair: plan.pageHref.slice(1, -1) },
+      props: { ...entry, plan }
+    };
+  });
+}
+---
+
+<RepairLayout {...Astro.props} />

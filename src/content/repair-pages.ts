@@ -45,7 +45,7 @@ const pricingDetails =
   'The starting price covers on-site diagnosis and labour for the repair you approve. If you need a part, we quote it separately. The return visit to fit an ordered part is included.';
 const costAnswer = `Repairs start from ${price}. ${pricingDetails}`;
 const coverageAnswer =
-  'We visit homes across Greater London and Surrey, including Twickenham, Richmond, Kingston and Guildford. Use the postcode checker on this page to confirm whether we cover your address.';
+  'Call or message us on WhatsApp to book. We visit homes across Greater London and Surrey, including Twickenham, Richmond, Kingston and Guildford. Use the postcode checker to confirm coverage.';
 const ctaSubtitle =
   'Call or WhatsApp with your postcode, appliance model and what happens when you run it. We’ll confirm coverage and check available visits.';
 
