@@ -1,11 +1,13 @@
-// Manually checked on the linked public profiles on 14 October 2026.
+// Manually checked on the linked public profiles on 28 November 2026.
 // These are selected review excerpts, not a live feed or an overall five-star claim.
 export const reviewSources = {
-  checkedOn: "14 October 2026",
+  checkedOn: "28 November 2026",
   google: {
     url: "https://maps.app.goo.gl/Zn9xq5vxg7qYB4429",
+    // Stable Google Maps link for the Business Profile, used in structured data (sameAs / hasMap).
+    profileUrl: "https://www.google.com/maps?cid=7487604982753808883",
     rating: "4.9",
-    count: 53
+    count: 54
   },
   checkatrade: {
     url: "https://www.checkatrade.com/trades/usmansrepairs",

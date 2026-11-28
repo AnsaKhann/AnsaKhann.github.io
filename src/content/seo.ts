@@ -2,6 +2,7 @@ import { businessInfo } from './site';
 import { areaServedSchema, coverageSummary, serviceAreaGroups } from './service-areas';
 import { pricingPlans } from './services';
 import { routes } from './pages';
+import { reviewSources } from './reviews';
 
 export interface PageSeo {
   title: string;
@@ -32,13 +33,16 @@ export function generateLocalBusinessSchema(): Record<string, unknown> {
     "name": businessInfo.name,
     "legalName": businessInfo.legalName,
     "url": "https://askappliancerepairs.com",
-    "sameAs": [businessInfo.facebookUrl, businessInfo.instagramUrl, businessInfo.tiktokUrl],
+    "sameAs": [reviewSources.google.profileUrl, businessInfo.facebookUrl, businessInfo.instagramUrl, businessInfo.tiktokUrl],
+    "hasMap": reviewSources.google.profileUrl,
     "telephone": businessInfo.phone,
     "email": businessInfo.email,
     "priceRange": "From £75",
+    "paymentAccepted": "Cash, Bank transfer",
+    "currenciesAccepted": "GBP",
     "image": "https://askappliancerepairs.com/images/ask-appliance-repairs-ltd-logo-primary.png",
     "logo": "https://askappliancerepairs.com/images/ask-appliance-repairs-ltd-logo-primary.png",
-    "description": "Domestic appliance repairs in West London and Surrey for cookers, tumble dryers, washing machines, and dishwashers.",
+    "description": "Domestic appliance repairs in West London and Surrey for cookers, ovens, hobs, tumble dryers, washing machines, dishwashers, fridges and freezers.",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "London",
@@ -97,6 +101,8 @@ export function generateLlmsText(): string {
 - **Email:** info@askappliancerepairs.com
 - **Website:** https://askappliancerepairs.com/
 - **Starting Price:** From £75 (includes on-site fault diagnosis and labour for approved repairs; parts charged separately if needed)
+- **Payment:** Cash or bank transfer (card payments are not accepted)
+- **Booking:** Appointment needed; same-day visits are sometimes available. Open every day, including bank holidays.
 - **Offer:** New customers get 10% off their first repair (mention code "NEW10" when booking).
 
 ## Priority Repair Services
@@ -104,6 +110,10 @@ export function generateLlmsText(): string {
 - [Tumble Dryer Repairs](https://askappliancerepairs.com${routes.tumbleDryerRepair}): Belt, drum and heating faults on condenser, vented and heat pump dryers.
 - [Washing Machine Repairs](https://askappliancerepairs.com${routes.washingMachineRepair}): Fill, drain, spin and leak faults on freestanding and integrated washing machines and washer-dryers.
 - [Dishwasher Repairs](https://askappliancerepairs.com${routes.dishwasherRepair}): Leaks, drainage, heating and cleaning faults on freestanding and integrated dishwashers.
+
+## Other Repairs
+- Fridge and freezer repairs: cooling faults, frost build-up, compressor noise and leaks.
+- Hob repairs: electric, ceramic and induction hobs, including error codes and touch controls.
 
 ## Service Coverage
 ${coverageSummary}
@@ -119,7 +129,8 @@ ${serviceAreaGroups
 - Telephone: 07340 002079
 - Hours: 8:00 AM – 8:00 PM Every Day
 
-## Social
+## Social & Reviews
+- Google Business Profile: ${reviewSources.google.profileUrl} (${reviewSources.google.rating}/5 from ${reviewSources.google.count} Google reviews, checked ${reviewSources.checkedOn})
 - Facebook: https://www.facebook.com/askappliancerepairs
 - Instagram: https://www.instagram.com/askappliancerepairs/
 - TikTok: https://www.tiktok.com/@ask.appliance.rep
