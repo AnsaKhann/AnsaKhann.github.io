@@ -19,7 +19,7 @@ export const blogCopy = {
   cta: {
     title: 'Still not working? Book an engineer.',
     description:
-      'Our engineers repair washing machines, cookers, tumble dryers and dishwashers across London and Surrey, 8am to 8pm every day. Repairs from £75 including diagnosis.',
+      'Our engineers repair washing machines, cookers, tumble dryers and dishwashers across West London and Surrey, 8am to 8pm every day. Repairs from £75 including diagnosis.',
     primary: 'Book a Repair',
     secondary: 'Chat on WhatsApp'
   }

@@ -11,10 +11,10 @@ export const GET: APIRoute = async () => {
   const blogLastmod = posts[0] ? isoDate(posts[0].data.updatedDate ?? posts[0].data.pubDate) : lastmod;
 
   const pages = [
-    { loc: `${siteUrl}/`, lastmod, changefreq: 'weekly', priority: '1.0' },
+    { loc: `${siteUrl}/`, lastmod: '2026-11-28', changefreq: 'weekly', priority: '1.0' },
     ...pricingPlans.map((plan) => ({
       loc: `${siteUrl}${plan.pageHref}`,
-      lastmod: '2026-11-27',
+      lastmod: '2026-11-28',
       changefreq: 'monthly',
       priority: '0.9'
     })),

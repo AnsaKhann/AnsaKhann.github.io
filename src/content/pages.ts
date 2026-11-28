@@ -48,7 +48,7 @@ export const mainNavItems: NavItem[] = [
     id: "nav-coverage",
     label: "Coverage",
     href: routes.coverage,
-    ariaLabel: "Check your London postcode coverage"
+    ariaLabel: "Check whether we cover your postcode"
   },
   {
     id: "nav-about",

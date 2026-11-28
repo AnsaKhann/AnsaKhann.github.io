@@ -5,9 +5,11 @@ import BaseLayout from './BaseLayout.astro';
 import TrustStats from '../components/TrustStats.astro';
 import ProcessSection from '../components/ProcessSection.astro';
 import CoverageChecker from '../components/CoverageChecker.astro';
+import ServiceAreas from '../components/ServiceAreas.astro';
 import ReviewsSection from '../components/ReviewsSection.astro';
 import ArticleList from '../components/blog/ArticleList.astro';
 import type { RepairPageContent } from '../content/repair-pages';
+import { primaryServiceAreas } from '../content/seo';
 import { businessInfo } from '../content/site';
 import { servicesList, type PricingPlan } from '../content/services';
 import { getPublishedPosts } from '../lib/blog';
@@ -51,10 +53,7 @@ const structuredData = [
     description: seo.description,
     image: seo.ogImage,
     provider: { '@id': `${siteUrl}/#organization` },
-    areaServed: [
-      { '@type': 'AdministrativeArea', name: 'Greater London' },
-      { '@type': 'AdministrativeArea', name: 'Surrey' }
-    ],
+    areaServed: primaryServiceAreas,
     offers: {
       '@type': 'Offer',
       url: pageUrl,
@@ -64,6 +63,16 @@ const structuredData = [
         priceCurrency: 'GBP'
       }
     }
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${pageUrl}#faq`,
+    mainEntity: content.faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: { '@type': 'Answer', text: faq.answer }
+    }))
   },
   {
     '@context': 'https://schema.org',
@@ -222,6 +231,8 @@ const phoneIcon =
   <ReviewsSection />
 
   <CoverageChecker />
+
+  <ServiceAreas serviceName={plan.name} />
 
   <section class="section" aria-labelledby="faq-heading">
     <div class="container faq-container">

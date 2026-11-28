@@ -3,6 +3,7 @@ import siemensDryer from '../assets/blog/siemens-tumble-dryer-drive-belt/siemens
 import boschWasher from '../assets/blog/bosch-washing-machine-check-inlet/faulty-inlet-valve-bosch-washing-machine.jpg';
 import aegDishwasher from '../assets/blog/aeg-dishwasher-overflowing/aeg-dishwasher-overflowing.jpg';
 import { businessInfo } from './site';
+import { coverageSummary } from './service-areas';
 
 export interface RepairPageContent {
   seo: { title: string; description: string };
@@ -45,7 +46,7 @@ const pricingDetails =
   'The starting price covers on-site diagnosis and labour for the repair you approve. If you need a part, we quote it separately. The return visit to fit an ordered part is included.';
 const costAnswer = `Repairs start from ${price}. ${pricingDetails}`;
 const coverageAnswer =
-  'Call or message us on WhatsApp to book. We visit homes across Greater London and Surrey, including Twickenham, Richmond, Kingston and Guildford. Use the postcode checker to confirm coverage.';
+  `Call or message us on WhatsApp to book. ${coverageSummary} The full list of districts is on this page, and the postcode checker confirms coverage for your address.`;
 const ctaSubtitle =
   'Call or WhatsApp with your postcode, appliance model and what happens when you run it. We’ll confirm coverage and check available visits.';
 
@@ -56,13 +57,13 @@ export const repairPages: RepairPageEntry[] = [
     photoAlt: 'White Siemens iQ700 tumble dryer with its top removed during a drive belt repair',
     content: {
       seo: {
-        title: `Tumble Dryer Repair in London & Surrey | From ${price}`,
-        description: `Tumble dryer not heating or spinning? Ask Appliance Repairs visits homes in London and Surrey to fix vented, condenser and heat pump dryers from ${price}.`
+        title: `Tumble Dryer Repair in West London & Surrey | From ${price}`,
+        description: `Dryer not heating or turning? Ask Appliance Repairs fixes vented, condenser and heat pump tumble dryers in West London and Surrey from ${price}.`
       },
       hero: {
         headline: 'Tumble Dryer Repair in',
-        highlight: 'London & Surrey',
-        subheadline: 'Ask Appliance Repairs fixes tumble dryers that won’t turn, heat or dry clothes properly. We visit homes across London and Surrey and explain the fault before you approve the repair.',
+        highlight: 'West London & Surrey',
+        subheadline: 'Ask Appliance Repairs fixes tumble dryers that won’t turn, heat or dry clothes properly. We visit homes across West London and Surrey and explain the fault before you approve the repair.',
         bullets: heroBullets,
         bookCta: 'Book a Tumble Dryer Repair',
         imageCaption: 'This Siemens iQ700 was running again after our engineer replaced its broken drive belt.'
@@ -104,13 +105,13 @@ export const repairPages: RepairPageEntry[] = [
     photoAlt: 'Engineer holding the faulty water inlet valve removed from a white Bosch washing machine',
     content: {
       seo: {
-        title: `Washing Machine Repair in London & Surrey | From ${price}`,
-        description: `Washing machine won’t drain, spin or fill? Ask Appliance Repairs visits homes in London and Surrey to repair washing machines and washer-dryers from ${price}.`
+        title: `Washing Machine Repair in West London & Surrey | From ${price}`,
+        description: `Washer won’t drain, spin or fill? Ask Appliance Repairs fixes washing machines and washer-dryers in West London and Surrey from ${price}.`
       },
       hero: {
         headline: 'Washing Machine Repair in',
-        highlight: 'London & Surrey',
-        subheadline: 'Ask Appliance Repairs fixes washing machines that won’t drain, spin or fill. We come to your home in London or Surrey, find the fault and explain your repair options.',
+        highlight: 'West London & Surrey',
+        subheadline: 'Ask Appliance Repairs fixes washing machines that won’t drain, spin or fill. We come to your home in West London or Surrey, find the fault and explain your repair options.',
         bullets: heroBullets,
         bookCta: 'Book a Washing Machine Repair',
         imageCaption: 'Replacing this Bosch inlet valve cleared the machine’s “Check inlet” warning.'
@@ -152,13 +153,13 @@ export const repairPages: RepairPageEntry[] = [
     photoAlt: 'Integrated AEG dishwasher with its door open, showing the racks and tub in a customer’s kitchen',
     content: {
       seo: {
-        title: `Dishwasher Repair in London & Surrey | From ${price}`,
-        description: `Dishwasher leaking, holding water or leaving dishes dirty? Ask Appliance Repairs fixes freestanding and integrated models in London and Surrey from ${price}.`
+        title: `Dishwasher Repair in West London & Surrey | From ${price}`,
+        description: `Dishwasher leaking or not draining? Ask Appliance Repairs fixes freestanding and integrated dishwashers in West London and Surrey from ${price}.`
       },
       hero: {
         headline: 'Dishwasher Repair in',
-        highlight: 'London & Surrey',
-        subheadline: 'Ask Appliance Repairs fixes dishwashers that leak, leave standing water or stop cleaning properly. We diagnose the fault at your home in London or Surrey and quote before you approve the repair.',
+        highlight: 'West London & Surrey',
+        subheadline: 'Ask Appliance Repairs fixes dishwashers that leak, leave standing water or stop cleaning properly. We diagnose the fault at your home in West London or Surrey and quote before you approve the repair.',
         bullets: heroBullets,
         bookCta: 'Book a Dishwasher Repair',
         imageCaption: 'We cleared a blocked pressure hose on this AEG dishwasher so it could detect the correct water level.'

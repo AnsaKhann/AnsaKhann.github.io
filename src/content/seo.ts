@@ -1,4 +1,5 @@
 import { businessInfo } from './site';
+import { areaServedSchema, coverageSummary, serviceAreaGroups } from './service-areas';
 import { pricingPlans } from './services';
 import { routes } from './pages';
 
@@ -12,13 +13,16 @@ export interface PageSeo {
 }
 
 export const defaultSeo: PageSeo = {
-  title: "Ask Appliance Repairs Ltd | Appliance Repairs London & Surrey from £75",
-  description: "Prompt, reliable domestic appliance repairs in London & Surrey. Washing machines, cookers, tumble dryers & dishwashers. Transparent pricing from £75. Open 8am–8pm daily.",
+  title: "Appliance Repairs in West London & Surrey | From £75",
+  description: "Ask Appliance Repairs fixes ovens, washing machines, tumble dryers and dishwashers in West London and Surrey from £75. Open 8am–8pm every day.",
   canonicalUrl: "https://askappliancerepairs.com/",
   ogType: "website",
   ogImage: "https://askappliancerepairs.com/images/og-image.jpg?v=brand-20261014",
   noindex: false
 };
+
+// Main regions plus every town in the postcode areas we cover (see service-areas.ts).
+export const primaryServiceAreas = areaServedSchema;
 
 export function generateLocalBusinessSchema(): Record<string, unknown> {
   return {
@@ -34,7 +38,7 @@ export function generateLocalBusinessSchema(): Record<string, unknown> {
     "priceRange": "From £75",
     "image": "https://askappliancerepairs.com/images/ask-appliance-repairs-ltd-logo-primary.png",
     "logo": "https://askappliancerepairs.com/images/ask-appliance-repairs-ltd-logo-primary.png",
-    "description": "Professional domestic appliance repairs across London and Surrey for cookers, tumble dryers, washing machines, and dishwashers.",
+    "description": "Domestic appliance repairs in West London and Surrey for cookers, tumble dryers, washing machines, and dishwashers.",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "London",
@@ -56,10 +60,7 @@ export function generateLocalBusinessSchema(): Record<string, unknown> {
         "closes": "20:00"
       }
     ],
-    "areaServed": {
-      "@type": "AdministrativeArea",
-      "name": "Greater London and Surrey"
-    },
+    "areaServed": primaryServiceAreas,
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Appliance Repair Services",
@@ -85,7 +86,7 @@ export function generateLocalBusinessSchema(): Record<string, unknown> {
 export function generateLlmsText(): string {
   return `# Ask Appliance Repairs Ltd
 
-> Local domestic appliance repair service operating across Greater London and Surrey. Specialising in cookers, tumble dryers, washing machines, and dishwashers with transparent pricing from £75.
+> Local domestic appliance repair service covering West London, Surrey and nearby areas. Specialising in cookers, tumble dryers, washing machines, and dishwashers with transparent pricing from £75.
 
 ## Overview
 - **Business Name:** Ask Appliance Repairs Ltd
@@ -105,8 +106,13 @@ export function generateLlmsText(): string {
 - [Dishwasher Repairs](https://askappliancerepairs.com${routes.dishwasherRepair}): Leaks, drainage, heating and cleaning faults on freestanding and integrated dishwashers.
 
 ## Service Coverage
-- Greater London & Surrey (within 20-mile radius)
-- Postal areas covered: TW, UB, HA, SL, KT, GU, SW, W, NW, N, WC, EC, E, SE, EN, IG, RM, SM, CR, BR.
+${coverageSummary}
+
+All four repair services (ovens and cookers, tumble dryers, washing machines, dishwashers) are available in every area below.
+
+${serviceAreaGroups
+  .map((group) => `- **${group.name} (${group.code}, ${group.region}):** ${group.towns.join(', ')}. Districts: ${group.districts.join(', ')}.`)
+  .join('\n')}
 
 ## Contact & Booking
 - WhatsApp: https://wa.me/447340002079

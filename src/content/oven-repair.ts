@@ -1,5 +1,6 @@
 import { businessInfo } from './site';
 import { servicesList } from './services';
+import { coverageSummary } from './service-areas';
 
 // Copy for /oven-repair/, the landing page for Google Ads oven and cooker repair campaigns.
 // Keep claims to facts the business has confirmed (see brief.md): price, hours, area, experience.
@@ -12,14 +13,14 @@ export const ovenRepairWhatsAppUrl = `https://wa.me/${businessInfo.whatsappNumbe
 
 export const ovenRepairContent = {
   seo: {
-    title: 'Oven & Cooker Repair in London & Surrey | From £75',
+    title: 'Oven & Cooker Repair in West London & Surrey | From £75',
     description:
-      'Oven not heating, tripping the power or cooking unevenly? Local engineers repair ovens and cookers across London & Surrey from £75. Open 8am–8pm every day.'
+      'Oven not heating, tripping the power or cooking unevenly? Ask Appliance Repairs fixes ovens and cookers in West London and Surrey from £75.'
   },
   hero: {
-    badge: 'Oven & cooker repairs · London & Surrey',
+    badge: 'Oven & cooker repairs · West London & Surrey',
     headline: 'Oven & Cooker Repair in',
-    highlight: 'London & Surrey',
+    highlight: 'West London & Surrey',
     subheadline:
       'Oven not heating, tripping the power or cooking unevenly? An engineer comes to your home, finds the fault and gives you a clear quote before any work starts.',
     bullets: [
@@ -101,8 +102,7 @@ export const ovenRepairContent = {
     },
     {
       question: 'Which areas do you cover?',
-      answer:
-        'We cover Greater London and Surrey within about 20 miles, including TW, UB, HA, SL, KT, GU, SW, W, NW, N, WC, EC, E, SE, EN, IG, RM, SM, CR and BR postcodes. Use the postcode checker on this page, or message us on WhatsApp if you are not sure.'
+      answer: `${coverageSummary} The full list of districts is on this page, and the postcode checker confirms coverage for your address.`
     },
     {
       question: 'When can an engineer come out?',

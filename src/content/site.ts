@@ -97,7 +97,7 @@ export const businessInfo: BusinessInfo = {
   openingHoursSchema: [
     "Mo-Su 08:00-20:00"
   ],
-  serviceArea: "Greater London & Surrey (within 20 miles)",
+  serviceArea: "West London & Surrey (within 20 miles)",
   serviceRadiusMiles: 20,
   experienceYears: 5,
   startingPrice: 75,
@@ -141,7 +141,7 @@ export const coveredPostcodes: string[] = [
 ];
 
 export const headerContent: HeaderContent = {
-  tagline: "Local Domestic Appliance Repairs Across London & Surrey",
+  tagline: "Local Domestic Appliance Repairs Across West London & Surrey",
   hoursNotice: "Open 8:00 AM – 8:00 PM Every Day",
   phoneAriaLabel: "Call Ask Appliance Repairs Ltd directly on 07340 002079",
   whatsappAriaLabel: "Chat with an engineer on WhatsApp",
@@ -151,7 +151,7 @@ export const headerContent: HeaderContent = {
 };
 
 export const footerContent: FooterContent = {
-  companySummary: "Experienced, approachable domestic appliance repairs for cookers, tumble dryers, washing machines, and dishwashers across London and Surrey.",
+  companySummary: "Experienced, approachable domestic appliance repairs for cookers, tumble dryers, washing machines, and dishwashers across West London and Surrey.",
   servicesTitle: "Our Services",
   areasTitle: "Service Coverage",
   contactTitle: "Get in Touch",

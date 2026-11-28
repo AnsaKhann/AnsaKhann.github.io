@@ -83,17 +83,17 @@ export interface HomeContent {
 
 export const homeContent: HomeContent = {
   hero: {
-    badge: "London & Surrey Domestic Appliance Specialists",
+    badge: "West London & Surrey Domestic Appliance Specialists",
     headline: "Fast, Reliable Appliance Repairs With Pricing",
     highlightWord: "From £75",
-    subheadline: "Five years of trusted domestic appliance repair across London. We diagnose and repair cookers, tumble dryers, washing machines, and dishwashers with clear, honest pricing.",
+    subheadline: "Five years of trusted domestic appliance repair across West London and Surrey. We diagnose and repair cookers, tumble dryers, washing machines, and dishwashers with clear, honest pricing.",
     primaryCta: "Book an Engineer",
     secondaryCta: "Quote via WhatsApp",
     trustBullets: [
       "Starting from £75",
       "Full Fault Diagnosis",
       "8am – 8pm Every Day",
-      "London & Surrey Postcodes"
+      "West London & Surrey Postcodes"
     ]
   },
   stats: [
@@ -135,13 +135,13 @@ export const homeContent: HomeContent = {
   coverageSection: {
     badge: "Local Coverage",
     title: "Check If We Cover Your Postcode",
-    subtitle: "We serve households across Greater London and Surrey and nearby areas. Enter your postcode or prefix below to check our listed service districts.",
+    subtitle: "We serve households across West London, Surrey and nearby areas. Enter your postcode or prefix below to check coverage.",
     inputLabel: "Enter your postcode or prefix",
     inputPlaceholder: "e.g. TW19, SW1A, KT1, W2, UB8...",
     buttonText: "Check Coverage",
     coverageConfirmedText: "Good news! We provide appliance repair coverage in",
     coverageUnavailableText: "is not in our primary 20-mile automated zone. Please message us on WhatsApp to check engineer availability in your area.",
-    popularAreasNotice: "Serving Twickenham, Richmond, Kingston, Hounslow, Slough, Guildford, Ealing, Wimbledon, Croydon, and Central London postcodes."
+    popularAreasNotice: "Popular service areas include Twickenham, Richmond, Kingston, Hounslow, Ealing, Slough and Guildford."
   },
   processSection: {
     badge: "Simple 4-Step Process",

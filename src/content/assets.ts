@@ -19,7 +19,7 @@ export const brandAssets = {
   },
   ogImage: {
     src: "/images/og-image.jpg",
-    alt: "Ask Appliance Repairs Ltd London & Surrey Appliance Repairs",
+    alt: "Ask Appliance Repairs Ltd",
     width: 1200,
     height: 630
   },
