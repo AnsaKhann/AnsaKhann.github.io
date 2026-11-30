@@ -25,7 +25,7 @@ export function checkPostcodeCoverage(input: string): PostcodeCheckResult {
   if (!outward) {
     return {
       isValidFormat: false, isCovered: false, cleanInput: clean,
-      feedbackMessage: 'Please enter a UK postcode or prefix (e.g. TW19, SW1A, KT1 or TW19 7NG).'
+      feedbackMessage: 'Please enter a UK postcode or prefix (e.g. TW19, RG1, KT1 or TW19 7NG).'
     };
   }
 

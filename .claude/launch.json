@@ -6,6 +6,12 @@
       "runtimeExecutable": "pnpm",
       "runtimeArgs": ["dev", "--port", "4329"],
       "port": 4329
+    },
+    {
+      "name": "astro-preview",
+      "runtimeExecutable": "/Users/janshair/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "runtimeArgs": ["node_modules/astro/astro.js", "preview", "--port", "4330"],
+      "port": 4330
     }
   ]
 }

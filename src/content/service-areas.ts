@@ -37,12 +37,6 @@ const groups: Omit<ServiceAreaGroup, 'districts'>[] = [
     towns: ['Ealing', 'Acton', 'Chiswick', 'Hammersmith', 'Hanwell', 'Kensington', 'Notting Hill', "Shepherd's Bush", 'Paddington', 'Maida Vale', 'Marylebone']
   },
   {
-    code: 'HA',
-    name: 'Harrow & Wembley',
-    region: 'North West London',
-    towns: ['Harrow', 'Wembley', 'Pinner', 'Ruislip', 'Northwood', 'Stanmore', 'Edgware']
-  },
-  {
     code: 'NW',
     name: 'North West London',
     region: 'North West London',
@@ -79,10 +73,10 @@ const groups: Omit<ServiceAreaGroup, 'districts'>[] = [
     towns: ['Slough', 'Windsor', 'Maidenhead', 'Ascot', 'Marlow', 'Burnham', 'Iver', 'Gerrards Cross']
   },
   {
-    code: 'SW',
-    name: 'South West London',
-    region: 'South West London',
-    towns: ['Westminster', 'Chelsea', 'Fulham', 'Battersea', 'Clapham', 'Brixton', 'Putney', 'Wandsworth', 'Wimbledon', 'Streatham', 'Tooting', 'Balham', 'Barnes', 'Mortlake', 'Raynes Park']
+    code: 'RG',
+    name: 'Reading, Wokingham & Bracknell',
+    region: 'Berkshire & Hampshire borders',
+    towns: ['Reading', 'Wokingham', 'Bracknell', 'Woodley', 'Earley', 'Theale', 'Twyford', 'Henley-on-Thames', 'Newbury', 'Thatcham', 'Basingstoke', 'Tadley', 'Hook']
   },
   {
     code: 'WC & EC',
@@ -160,9 +154,9 @@ export const districtRange = (group: ServiceAreaGroup) =>
 
 /** Plain-English coverage answer used in FAQs, so AI answer engines get one consistent statement. */
 export const coverageSummary =
-  'We mainly serve West London and Surrey. We also cover most of Greater London and nearby parts of Berkshire, Buckinghamshire, Hertfordshire, Essex, Kent and Hampshire. ' +
+  'We mainly serve West London and Surrey. We also cover most of Greater London and nearby parts of Berkshire, Buckinghamshire, Oxfordshire, Hertfordshire, Essex, Kent and Hampshire. ' +
   `That covers ${coveredPostcodes.length} postcode districts in the ${postcodeAreaList} postcode areas, ` +
-  'including Twickenham, Richmond, Hounslow, Ealing, Kingston, Guildford, Woking, Slough, Harrow, Croydon, Bromley, Romford and Enfield.';
+  'including Twickenham, Richmond, Hounslow, Ealing, Kingston, Guildford, Woking, Slough, Reading, Croydon, Bromley, Romford and Enfield.';
 
 /** schema.org areaServed: the main regions plus every town listed above. */
 export const areaServedSchema = [

@@ -137,7 +137,7 @@ export const homeContent: HomeContent = {
     title: "Check If We Cover Your Postcode",
     subtitle: "We serve households across West London, Surrey and nearby areas. Enter your postcode or prefix below to check coverage.",
     inputLabel: "Enter your postcode or prefix",
-    inputPlaceholder: "e.g. TW19, SW1A, KT1, W2, UB8...",
+    inputPlaceholder: "e.g. TW19, RG1, KT1, W2, UB8...",
     buttonText: "Check Coverage",
     coverageConfirmedText: "Good news! We provide appliance repair coverage in",
     coverageUnavailableText: "is not in our primary 20-mile automated zone. Please message us on WhatsApp to check engineer availability in your area.",

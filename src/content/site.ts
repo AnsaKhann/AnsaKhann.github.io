@@ -109,16 +109,14 @@ export const coveredPostcodes: string[] = [
   "TW1", "TW2", "TW3", "TW4", "TW5", "TW6", "TW7", "TW8", "TW9", "TW10", "TW11", "TW12", "TW13", "TW14", "TW15", "TW16", "TW17", "TW18", "TW19", "TW20",
   // UB (Southall/Uxbridge)
   "UB1", "UB2", "UB3", "UB4", "UB5", "UB6", "UB7", "UB8", "UB9", "UB10", "UB11",
-  // HA (Harrow)
-  "HA1", "HA2", "HA3", "HA4", "HA5", "HA6", "HA7", "HA8", "HA9",
   // SL (Slough/Berkshire)
   "SL1", "SL2", "SL3", "SL4", "SL5", "SL6", "SL7", "SL8", "SL9",
+  // RG (Reading/Berkshire) up to RG42. RG3, RG11, RG13, RG15, RG16 and RG32–RG39 are not in use.
+  "RG1", "RG2", "RG4", "RG5", "RG6", "RG7", "RG8", "RG9", "RG10", "RG12", "RG14", "RG17", "RG18", "RG19", "RG20", "RG21", "RG22", "RG23", "RG24", "RG25", "RG26", "RG27", "RG28", "RG29", "RG30", "RG31", "RG40", "RG41", "RG42",
   // KT (Kingston/Surrey)
   "KT1", "KT2", "KT3", "KT4", "KT5", "KT6", "KT7", "KT8", "KT9", "KT10", "KT11", "KT12", "KT13", "KT14", "KT15", "KT16", "KT17", "KT18", "KT19", "KT20", "KT21", "KT22", "KT23", "KT24",
   // GU (Guildford/Surrey)
   "GU1", "GU2", "GU3", "GU4", "GU5", "GU6", "GU7", "GU8", "GU9", "GU10", "GU11", "GU12", "GU13", "GU14", "GU15", "GU16", "GU17", "GU18", "GU19", "GU20", "GU21", "GU22", "GU23", "GU24", "GU25", "GU26", "GU27", "GU28", "GU29", "GU30", "GU31", "GU32", "GU33", "GU34", "GU35",
-  // SW (South West London)
-  "SW1", "SW2", "SW3", "SW4", "SW5", "SW6", "SW7", "SW8", "SW9", "SW10", "SW11", "SW12", "SW13", "SW14", "SW15", "SW16", "SW17", "SW18", "SW19", "SW20",
   // W (West London)
   "W1", "W2", "W3", "W4", "W5", "W6", "W7", "W8", "W9", "W10", "W11", "W12", "W13", "W14",
   // NW (North West London)
@@ -175,7 +173,7 @@ export const quoteModalContent: QuoteModalContent = {
   faultLabel: "Describe the Issue",
   faultPlaceholder: "e.g. Washing machine not draining, cooker not heating up...",
   postcodeLabel: "Your Postcode",
-  postcodePlaceholder: "e.g. TW19 7NG, SW1A 1AA",
+  postcodePlaceholder: "e.g. TW19 7NG, RG1 1AA",
   phoneLabel: "Phone Number",
   phonePlaceholder: "e.g. 07123 456789",
   nameLabel: "Your Name",

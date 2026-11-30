@@ -10,17 +10,18 @@
 //   "send_to" value, which looks like 'AW-123456789/AbCdEfGhIjKlMnOp'.
 export const tracking = {
   /** Google Ads account tag, e.g. 'AW-123456789'. */
-  googleAdsId: '',
+  // Google Ads account 560-637-0191 (signed in as the personal Google account, UK time, GBP).
+  googleAdsId: 'AW-18604395936',
   /** Optional Google Analytics 4 measurement ID, e.g. 'G-ABC123XYZ'. */
   ga4Id: '',
   /** Google Ads conversion `send_to` values, e.g. 'AW-123456789/AbCdEfGhIjKlMnOp'. */
   conversions: {
-    /** A tap or click on any phone number link. */
-    phoneClick: '',
-    /** A click on any WhatsApp link. */
-    whatsappClick: '',
-    /** A submitted "Book a Repair" form, which opens a prepared WhatsApp message. */
-    quoteSubmit: ''
+    /** A tap or click on any phone number link. Conversion action "Ask Appliance - Phone click". */
+    phoneClick: 'AW-18604395936/0qc7CIjatcIdEKCboqdF',
+    /** A click on any WhatsApp link. Conversion action "Ask Appliance - WhatsApp click". */
+    whatsappClick: 'AW-18604395936/A7dBCIvatcIdEKCboqdF',
+    /** A submitted "Book a Repair" form, which opens a prepared WhatsApp message. Conversion action "Ask Appliance - Quote form". */
+    quoteSubmit: 'AW-18604395936/rbmuCI7atcIdEKCboqdF'
   }
 } as const;
 
