@@ -36,6 +36,7 @@ export interface FooterContent {
   areasTitle: string;
   contactTitle: string;
   legalTitle: string;
+  brandsTitle: string;
   registrationNotice: string;
   disclaimer: string;
   copyright: string;
@@ -154,6 +155,7 @@ export const footerContent: FooterContent = {
   areasTitle: "Service Coverage",
   contactTitle: "Get in Touch",
   legalTitle: "Information & Compliance",
+  brandsTitle: "Appliance Brands We Repair",
   registrationNotice: "Ask Appliance Repairs Ltd is registered in England & Wales (Company No. 16560507).",
   disclaimer: "All quotes provided upfront after comprehensive diagnostic inspection. Starting from £75. Parts charged separately where required.",
   copyright: "© 2026 Ask Appliance Repairs Ltd. All rights reserved.",

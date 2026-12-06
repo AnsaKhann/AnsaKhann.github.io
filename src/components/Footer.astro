@@ -4,6 +4,7 @@ import { mainNavItems, legalNavItems } from '../content/pages';
 import { pricingPlans } from '../content/services';
 import { postcodeAreaList } from '../content/service-areas';
 import { brandAssets } from '../content/assets';
+import { brandPages } from '../content/brand-pages';
 
 const socialLinks = [
   {
@@ -135,6 +136,17 @@ const socialLinks = [
         </p>
       </div>
     </div>
+
+    <nav class="footer-brands" aria-labelledby="footer-brands-heading">
+      <h3 id="footer-brands-heading" class="footer-heading">{footerContent.brandsTitle}</h3>
+      <ul class="footer-brands__list">
+        {brandPages.map((brand) => (
+          <li>
+            <a href={brand.pageHref} class="footer-link">{brand.name}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
 
     <!-- Bottom Legal Bar -->
     <div class="footer-bottom">
@@ -309,6 +321,18 @@ const socialLinks = [
     font-size: var(--font-size-xs);
     color: #9BB3C7;
     line-height: var(--line-height-snug);
+  }
+
+  .footer-brands {
+    margin-bottom: var(--space-10);
+  }
+
+  .footer-brands__list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: var(--space-2) var(--space-6);
+    margin-top: var(--space-3);
   }
 
   /* Bottom Bar */
