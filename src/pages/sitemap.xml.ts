@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { pricingPlans } from '../content/services';
+import { brandPages } from '../content/brand-pages';
 import { getPublishedPosts } from '../lib/blog';
 import { blogIndexURL, postURL, siteUrl } from '../lib/blog-posts';
 
@@ -17,6 +18,12 @@ export const GET: APIRoute = async () => {
       lastmod: '2026-11-28',
       changefreq: 'monthly',
       priority: '0.9'
+    })),
+    ...brandPages.map((brand) => ({
+      loc: `${siteUrl}${brand.pageHref}`,
+      lastmod: '2026-12-06',
+      changefreq: 'monthly',
+      priority: '0.8'
     })),
     { loc: `${siteUrl}${blogIndexURL}`, lastmod: blogLastmod, changefreq: 'weekly', priority: '0.7' },
     ...posts.map((post) => ({

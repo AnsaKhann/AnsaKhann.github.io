@@ -9,6 +9,7 @@ import ServiceAreas from '../components/ServiceAreas.astro';
 import ReviewsSection from '../components/ReviewsSection.astro';
 import ArticleList from '../components/blog/ArticleList.astro';
 import type { RepairPageContent } from '../content/repair-pages';
+import { brandPageFor } from '../content/brand-pages';
 import { primaryServiceAreas } from '../content/seo';
 import { businessInfo } from '../content/site';
 import { servicesList, type PricingPlan } from '../content/services';
@@ -177,7 +178,17 @@ const phoneIcon =
         </div>
         <div>
           <h3>Brands we repair</h3>
-          <p class="brands">{brands.join(', ')} and other brands.</p>
+          <p class="brands">
+            {brands.map((name, index) => {
+              const brandPage = brandPageFor(name);
+              return (
+                <Fragment>
+                  {index > 0 && ', '}
+                  {brandPage ? <a href={brandPage.pageHref}>{brandPage.name}</a> : name}
+                </Fragment>
+              );
+            })} and other brands.
+          </p>
         </div>
       </div>
     </div>
@@ -494,6 +505,12 @@ const phoneIcon =
   .brands {
     font-size: var(--font-size-sm);
     color: var(--color-text-muted);
+  }
+
+  .brands a {
+    color: var(--color-brand-teal);
+    font-weight: var(--font-weight-semibold);
+    text-underline-offset: 3px;
   }
 
   .pricing-grid {

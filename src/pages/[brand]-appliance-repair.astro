@@ -1,0 +1,13 @@
+---
+import BrandLayout from '../layouts/BrandLayout.astro';
+import { brandPages } from '../content/brand-pages';
+
+export function getStaticPaths() {
+  return brandPages.map((brand) => ({
+    params: { brand: brand.slug },
+    props: { brand }
+  }));
+}
+---
+
+<BrandLayout {...Astro.props} />
