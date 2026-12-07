@@ -1,6 +1,6 @@
 ---
 import { homeContent } from '../content/home';
-import { googleReviews, reviewSources } from '../content/reviews';
+import { fiveStarReviews, googleReviewUrl, reviewDateLabel, reviewInitials, reviewSources } from '../content/reviews';
 ---
 
 <section id="reviews" class="reviews-section" aria-labelledby="reviews-heading">
@@ -26,21 +26,53 @@ import { googleReviews, reviewSources } from '../content/reviews';
       </a>
     </div>
 
-    <h3 class="selected-heading">{homeContent.reviewsSection.selectedTitle}</h3>
-    <div class="reviews-grid">
-      {googleReviews.map((review) => (
-        <figure class="review-card">
-          <div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
-          <blockquote><p>“{review.excerpt}”</p></blockquote>
-          <figcaption>
-            <span class="review-avatar" aria-hidden="true">{review.initials}</span>
-            <span><strong>{review.author}</strong><span class="review-service">{review.service} · Google review excerpt</span></span>
-          </figcaption>
-          <a class="review-original" href={reviewSources.google.url} target="_blank" rel="noopener noreferrer" aria-label={`Read ${review.author}'s review on Google Maps`}>Read on Google <span aria-hidden="true">↗</span></a>
-        </figure>
-      ))}
+    <div class="slider-head">
+      <h3 class="selected-heading" id="review-slider-heading">{homeContent.reviewsSection.selectedTitle}</h3>
+      <div class="slider-controls">
+        <button type="button" class="slider-btn" data-slider-prev aria-controls="review-track" aria-label="Previous reviews" disabled>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6" /></svg>
+        </button>
+        <button type="button" class="slider-btn" data-slider-next aria-controls="review-track" aria-label="Next reviews">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6" /></svg>
+        </button>
+      </div>
     </div>
-    <p class="review-note">Selected excerpts from Google Maps. Rating and review count checked on {reviewSources.checkedOn}; these may change.</p>
+
+    <ul
+      id="review-track"
+      class="review-track"
+      tabindex="0"
+      aria-labelledby="review-slider-heading"
+      aria-roledescription="carousel"
+    >
+      {fiveStarReviews.map((review, index) => (
+        <li class="review-card" aria-roledescription="slide" aria-label={`${index + 1} of ${fiveStarReviews.length}`}>
+          <div class="review-top">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <span class="review-date">{reviewDateLabel(review)}</span>
+          </div>
+          <blockquote class="review-text">
+            {review.text.split('\n').map((paragraph) => <p>{paragraph}</p>)}
+          </blockquote>
+          <div class="review-footer">
+            <span class="review-avatar" aria-hidden="true">{reviewInitials(review.author)}</span>
+            <span class="review-author">{review.author}<span class="review-service">Google review</span></span>
+          </div>
+          <a
+            class="review-original"
+            href={googleReviewUrl(review)}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Read ${review.author}'s review on Google Maps (opens in a new tab)`}
+          >
+            Read on Google <span aria-hidden="true">↗</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="review-note">
+      {fiveStarReviews.length} five-star reviews from Google Maps, newest first. Months are approximate. Rating and review count checked on {reviewSources.checkedOn}; these may change.
+    </p>
   </div>
 </section>
 
@@ -58,17 +90,57 @@ import { googleReviews, reviewSources } from '../content/reviews';
   .rating-scale { font-size: var(--font-size-lg); color: var(--color-text-muted); }
   .checkatrade-headline { font-size: var(--font-size-xl); line-height: var(--line-height-snug); color: var(--color-brand-navy); }
   .source-link { color: var(--color-brand-teal); font-weight: var(--font-weight-bold); font-size: var(--font-size-sm); margin-top: auto; padding-top: var(--space-2); }
-  .selected-heading { text-align: center; font-size: var(--font-size-lg); margin-bottom: var(--space-5); }
-  .reviews-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-5); }
-  .review-card { min-width: 0; display: flex; flex-direction: column; gap: var(--space-5); background: var(--color-white); border: 1px solid var(--color-brand-mist-border); border-radius: var(--radius-lg); padding: var(--space-6); box-shadow: var(--shadow-sm); }
-  .review-stars { color: #946200; font-size: var(--font-size-xl); letter-spacing: 3px; }
-  blockquote { font-size: var(--font-size-md); font-weight: var(--font-weight-medium); flex-grow: 1; }
-  figcaption { display: flex; align-items: center; gap: var(--space-3); }
-  figcaption strong { font-size: var(--font-size-sm); }
+  .slider-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-5); }
+  .selected-heading { font-size: var(--font-size-lg); }
+  .slider-controls { display: flex; gap: var(--space-2); flex-shrink: 0; }
+  .slider-btn { display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--radius-full); border: 1px solid var(--color-brand-mist-border); background: var(--color-white); color: var(--color-brand-navy); cursor: pointer; box-shadow: var(--shadow-sm); transition: border-color var(--transition-fast), color var(--transition-fast); }
+  .slider-btn:hover:not(:disabled) { border-color: var(--color-brand-teal); color: var(--color-brand-teal); }
+  .slider-btn:disabled { opacity: .4; cursor: default; box-shadow: none; }
+  .review-track { list-style: none; display: flex; gap: var(--space-4); overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; overscroll-behavior-x: contain; padding: var(--space-1) var(--space-1) var(--space-3); margin: 0 calc(var(--space-1) * -1); scrollbar-width: thin; scrollbar-color: var(--color-brand-mist-border) transparent; }
+  .review-track:focus-visible { outline: 2px solid var(--color-brand-teal); outline-offset: 4px; border-radius: var(--radius-lg); }
+  .review-card { flex: 0 0 min(86%, 340px); scroll-snap-align: start; min-width: 0; display: flex; flex-direction: column; gap: var(--space-4); background: var(--color-white); border: 1px solid var(--color-brand-mist-border); border-radius: var(--radius-lg); padding: var(--space-6); box-shadow: var(--shadow-sm); }
+  .review-top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
+  .review-stars { color: #946200; font-size: var(--font-size-lg); letter-spacing: 3px; }
+  .review-date { font-size: var(--font-size-xs); color: var(--color-text-muted); white-space: nowrap; }
+  .review-text { flex-grow: 1; font-size: var(--font-size-sm); line-height: var(--line-height-normal); color: var(--color-brand-navy); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 8; line-clamp: 8; overflow: hidden; }
+  .review-text p + p { margin-top: var(--space-2); }
+  .review-footer { display: flex; align-items: center; gap: var(--space-3); }
+  .review-author { font-size: var(--font-size-sm); font-weight: var(--font-weight-bold); color: var(--color-brand-navy); min-width: 0; overflow-wrap: anywhere; }
   .review-avatar { flex-shrink: 0; display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--radius-full); background: var(--color-brand-teal-light); color: var(--color-brand-teal); font-size: var(--font-size-sm); font-weight: var(--font-weight-bold); }
-  .review-service { display: block; font-size: var(--font-size-xs); color: var(--color-text-muted); }
+  .review-service { display: block; font-size: var(--font-size-xs); font-weight: var(--font-weight-regular, 400); color: var(--color-text-muted); }
   .review-original { align-self: flex-start; font-size: var(--font-size-sm); font-weight: var(--font-weight-semibold); }
+  @media (prefers-reduced-motion: reduce) { .review-track { scroll-behavior: auto; } }
   .review-note { text-align: center; margin-top: var(--space-6); color: var(--color-text-muted); font-size: var(--font-size-xs); }
   @media (min-width: 640px) { .review-sources { grid-template-columns: repeat(2, 1fr); } }
-  @media (min-width: 768px) { h2 { font-size: var(--font-size-3xl); } .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 768px) { h2 { font-size: var(--font-size-3xl); } }
 </style>
+
+<script>
+  function setUpReviewSlider(section: Element) {
+    const track = section.querySelector<HTMLElement>('.review-track');
+    const prev = section.querySelector<HTMLButtonElement>('[data-slider-prev]');
+    const next = section.querySelector<HTMLButtonElement>('[data-slider-next]');
+    if (!track || !prev || !next) return;
+
+    const step = () => {
+      const card = track.querySelector<HTMLElement>('.review-card');
+      const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      const cardWidth = card ? card.offsetWidth + gap : track.clientWidth;
+      // Move by as many whole cards as fit in view, at least one.
+      return Math.max(1, Math.floor((track.clientWidth + gap) / cardWidth)) * cardWidth;
+    };
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth - 2;
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft >= max;
+    };
+
+    prev.addEventListener('click', () => track.scrollBy({ left: -step() }));
+    next.addEventListener('click', () => track.scrollBy({ left: step() }));
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  }
+
+  document.querySelectorAll('.reviews-section').forEach(setUpReviewSlider);
+</script>

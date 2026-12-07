@@ -198,7 +198,7 @@ export const homeContent: HomeContent = {
     badge: "Customer Feedback",
     title: "Trusted by Thousands of Happy Customers",
     subtitle: "Real feedback from customers who trust us to get their appliances working again.",
-    selectedTitle: "Selected five-star Google reviews"
+    selectedTitle: "Five-star Google reviews"
   },
   ctaBanner: {
     title: "Have an Appliance That Needs Repairing Today?",
