@@ -1,0 +1,924 @@
+{
+  "about": "Ask Appliance Repairs daily blog plan. The scheduled routine 'Ask Appliance daily blog article' publishes the first unpublished entry each weekday at 12:00 GMT (skipping weekends and England and Wales bank holidays), then sets its status to published. When 5 or fewer entries are unpublished, the owner refreshes the list with Claude, always starting again from competitor research.",
+  "updated": "2026-12-17",
+  "schedule": {
+    "time": "12:00 GMT",
+    "days": "Monday to Friday",
+    "skip": "England and Wales bank holidays from https://www.gov.uk/bank-holidays.json"
+  },
+  "refreshWhenUnpublishedAtOrBelow": 5,
+  "media": {
+    "rule": "Every article has at least 3 media. The hero is a real stock photo from a free-licence library (Pexels), already downloaded to the repo. The other two are AI-generated SVG graphics (one animated, one static) created by the routine when it publishes.",
+    "stockLibrary": "Pexels",
+    "stockLicenseUrl": "https://www.pexels.com/license/"
+  },
+  "competitorResearch": {
+    "date": "2026-12-17",
+    "sites": [
+      {
+        "name": "Whitegoods Help (UK)",
+        "url": "https://www.whitegoodshelp.co.uk/",
+        "notable": [
+          "Faulty Appliance? What the Consumer Rights Act 2015 Actually Gives You",
+          "Who Really Makes Your Appliance?",
+          "Is it worth repairing? Real repair data answers!",
+          "Oven Not Heating Up: Causes and How to Fix It",
+          "Dishwasher Not Draining: Causes and How to Fix It",
+          "Tumble Dryer Tripping The Electrics"
+        ]
+      },
+      {
+        "name": "Checkatrade (UK)",
+        "url": "https://www.checkatrade.com/blog/hub/appliances/",
+        "notable": [
+          "Dishwasher repair cost UK: 2026 price guide",
+          "Appliance maintenance guide: How to look after the appliances you rely on",
+          "How to fix a washing machine: common problems and what to try",
+          "How to extend a dishwasher waste pipe or drain hose"
+        ]
+      },
+      {
+        "name": "Which? (UK)",
+        "url": "https://www.which.co.uk/news/article/repair-or-replace-what-to-do-when-common-appliance-faults-happen-ar3aR4g4HJMj",
+        "notable": [
+          "Repair or replace: what to do when common appliance faults happen",
+          "Cost guide: domestic appliance repairs (Which? Trusted Traders)"
+        ]
+      },
+      {
+        "name": "eSpares (UK)",
+        "url": "https://www.espares.co.uk/advice",
+        "notable": [
+          "800+ step-by-step repair advice articles by appliance type"
+        ]
+      },
+      {
+        "name": "Mr. Appliance (US)",
+        "url": "https://www.mrappliance.com/blog/",
+        "notable": [
+          "15 Common Reasons Your Dryer Is Not Drying",
+          "Washing Machine Smells and How To Get Rid of Them",
+          "4 Reasons Why Your Breaker Keeps Tripping",
+          "4 Reasons Appliances Break Down Frequently or Prematurely"
+        ]
+      },
+      {
+        "name": "Frontdoor (US)",
+        "url": "https://frontdoor.com/blog/appliances",
+        "notable": [
+          "The Great Debate: To Repair or Replace Your Appliances?",
+          "Why Isn't My Dryer Drying My Clothes? How to Fix It",
+          "Why is My Oven Smoking?",
+          "Tips for Proper Washer and Dryer Maintenance"
+        ]
+      },
+      {
+        "name": "Yale Appliance (US)",
+        "url": "https://blog.yaleappliance.com/topic/appliance-repair",
+        "notable": [
+          "The Most Reliable Appliance Brands for 2027",
+          "How Much Does an Appliance Service Call Cost?",
+          "Appliances Are Made to Break: Fact or Fiction?"
+        ]
+      }
+    ]
+  },
+  "blogs": [
+    {
+      "order": 1,
+      "slug": "repair-or-replace-appliance",
+      "title": "Repair or Replace? How to Decide When a Home Appliance Breaks",
+      "category": "Appliance Advice",
+      "targetKeyword": "repair or replace washing machine",
+      "angle": "A simple way to decide: age of the appliance, cost of the repair against a new one, the fault itself, energy use and waste. Honest that some repairs are not worth it.",
+      "inspiredBy": [
+        "Which?: Repair or replace: what to do when common appliance faults happen",
+        "Whitegoods Help: Is it worth repairing? Real repair data answers!",
+        "Frontdoor: The Great Debate: To Repair or Replace Your Appliances?"
+      ],
+      "sourcesToCite": [
+        "Which? repair-or-replace guidance (which.co.uk)",
+        "UK government guidance on recycling electrical items (gov.uk) or Recycle Your Electricals"
+      ],
+      "internalLinks": [
+        "/washing-machine-repair/",
+        "/oven-repair/",
+        "/dishwasher-repair/",
+        "/tumble-dryer-repair/",
+        "/blog/bosch-washing-machine-wont-spin-motor-brushes/"
+      ],
+      "plannedDate": "2026-12-18",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 213162,
+          "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-dishwasher-213162/",
+          "photographer": "AS Photography",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/repair-or-replace-appliance/repair-or-replace-appliance-hero.jpg",
+          "imageAlt": "Close-up of stainless steel built-in kitchen appliances with their control knobs and buttons",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/repair-or-replace-appliance/repair-or-replace-decision.svg",
+          "brief": "Animated decision flow: appliance breaks, check its age, compare repair cost with replacement, then repair or replace",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/repair-or-replace-appliance/repair-or-replace-checklist.svg",
+          "brief": "Checklist card of the questions to ask before replacing an appliance",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 2,
+      "slug": "tumble-dryer-not-heating",
+      "title": "Tumble Dryer Not Heating? Causes and Safe Checks to Try First",
+      "category": "Tumble Dryers",
+      "targetKeyword": "tumble dryer not heating",
+      "angle": "Why a dryer runs but blows cold: blocked filters and condenser, full water tank, heater or thermostat faults, thermal cut-out. Safety first: fluff and fire risk.",
+      "inspiredBy": [
+        "Mr Appliance: 15 Common Reasons Your Dryer Is Not Drying",
+        "Frontdoor: Why Isn't My Dryer Drying My Clothes? How to Fix It"
+      ],
+      "sourcesToCite": [
+        "A manufacturer support page on a tumble dryer not heating or drying (for example Bosch, Beko or Hotpoint UK)",
+        "Electrical Safety First tumble dryer safety advice"
+      ],
+      "internalLinks": [
+        "/tumble-dryer-repair/",
+        "/blog/siemens-tumble-dryer-drive-belt/",
+        "/blog/zanussi-washer-dryer-not-heating/"
+      ],
+      "plannedDate": "2026-12-21",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 3935334,
+          "pageUrl": "https://www.pexels.com/photo/front-load-washing-machine-beside-white-window-blinds-3935334/",
+          "photographer": "Curtis Adams",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/tumble-dryer-not-heating/tumble-dryer-not-heating-hero.jpg",
+          "imageAlt": "A front-loading washing machine and tumble dryer side by side in a laundry room",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/tumble-dryer-not-heating/how-a-tumble-dryer-heats.svg",
+          "brief": "Animated airflow: air drawn in, warmed by the heater, through the drum, out through the filter",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/tumble-dryer-not-heating/tumble-dryer-cold-checklist.svg",
+          "brief": "Diagram of the parts to check first: lint filter, condenser or heat exchanger, water tank, vent hose",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 3,
+      "slug": "dishwasher-not-draining",
+      "title": "Dishwasher Not Draining? Safe Checks Before You Call an Engineer",
+      "category": "Dishwashers",
+      "targetKeyword": "dishwasher not draining",
+      "angle": "Standing water in the tub: blocked filter, kinked drain hose, sink waste or new sink trap blanking plug, then drain pump faults.",
+      "inspiredBy": [
+        "Whitegoods Help: Dishwasher Not Draining: Causes and How to Fix It",
+        "Checkatrade: How to extend a dishwasher waste pipe or drain hose"
+      ],
+      "sourcesToCite": [
+        "A manufacturer support page on a dishwasher not draining (for example Bosch or Hotpoint UK)"
+      ],
+      "internalLinks": [
+        "/dishwasher-repair/",
+        "/blog/lamona-dishwasher-wont-start/",
+        "/blog/aeg-dishwasher-overflowing/",
+        "/blog/washing-machine-not-draining/"
+      ],
+      "plannedDate": "2026-12-22",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 3829549,
+          "pageUrl": "https://www.pexels.com/photo/empty-dishwasher-3829549/",
+          "photographer": "Castorly Stock",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/dishwasher-not-draining/dishwasher-not-draining-hero.jpg",
+          "imageAlt": "An empty stainless steel dishwasher standing open in a modern kitchen",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/dishwasher-not-draining/dishwasher-drain-path.svg",
+          "brief": "Animated water path: tub, filter, drain pump, drain hose, sink waste",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/dishwasher-not-draining/dishwasher-drain-checks.svg",
+          "brief": "Numbered diagram of the safe checks: filter, hose, sink waste, then call an engineer",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 4,
+      "slug": "oven-not-heating-up",
+      "title": "Electric Oven Not Heating Up? Common Causes and What to Check",
+      "category": "Cookers & Ovens",
+      "targetKeyword": "oven not heating up",
+      "angle": "Electric ovens only: clock or timer set to auto, demo mode, wrong function, then element, fan motor, thermostat or selector switch faults. Gas ovens need a Gas Safe engineer.",
+      "inspiredBy": [
+        "Whitegoods Help: Oven Not Heating Up: Causes and How to Fix It",
+        "Mr Appliance: Gas Stove Not Working?"
+      ],
+      "sourcesToCite": [
+        "A manufacturer support page on an oven not heating (for example Bosch UK)",
+        "Gas Safe Register (for the gas safety note)"
+      ],
+      "internalLinks": [
+        "/oven-repair/",
+        "/blog/kenwood-cooker-oven-not-working/",
+        "/blog/kenwood-oven-taking-too-long-to-cook/"
+      ],
+      "plannedDate": "2026-12-23",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 7525215,
+          "pageUrl": "https://www.pexels.com/photo/hand-turning-on-oven-7525215/",
+          "photographer": "SHVETS production",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/oven-not-heating-up/oven-not-heating-up-hero.jpg",
+          "imageAlt": "A hand turning the temperature dial on a built-in stainless steel oven",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/oven-not-heating-up/how-an-electric-oven-heats.svg",
+          "brief": "Animated oven cross-section: top, bottom and fan elements warming in turn",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/oven-not-heating-up/oven-not-heating-checks.svg",
+          "brief": "Flow diagram: clock and settings, then element, fan and thermostat faults for an engineer",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 5,
+      "slug": "washing-machine-smells",
+      "title": "Smelly Washing Machine? How to Clean It and Stop the Smell Coming Back",
+      "category": "Washing Machines",
+      "targetKeyword": "washing machine smells",
+      "angle": "Where the smell comes from: low-temperature washes, too much detergent or softener, the door seal, drawer and pump filter. A step-by-step clean and habits that stop it returning.",
+      "inspiredBy": [
+        "Mr Appliance: Washing Machine Smells and How To Get Rid of Them",
+        "Frontdoor: Tips for Proper Washer and Dryer Maintenance"
+      ],
+      "sourcesToCite": [
+        "A manufacturer support page on washing machine odours or maintenance washes (for example Bosch, Hotpoint or Samsung UK)"
+      ],
+      "internalLinks": [
+        "/washing-machine-repair/",
+        "/blog/washing-machine-not-draining/"
+      ],
+      "plannedDate": "2026-12-24",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 5591581,
+          "pageUrl": "https://www.pexels.com/photo/a-person-pouring-detergent-in-a-washing-machine-5591581/",
+          "photographer": "RDNE Stock project",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/washing-machine-smells/washing-machine-smells-hero.jpg",
+          "imageAlt": "A person pouring detergent into the drawer of a front-loading washing machine",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/washing-machine-smells/washing-machine-smell-hotspots.svg",
+          "brief": "Animated washing machine outline highlighting the drawer, door seal and pump filter in turn",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/washing-machine-smells/washing-machine-cleaning-routine.svg",
+          "brief": "Weekly and monthly cleaning routine card",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 6,
+      "slug": "appliance-keeps-tripping-electrics",
+      "title": "Appliance Keeps Tripping the Electrics? How to Find the Culprit Safely",
+      "category": "Appliance Advice",
+      "targetKeyword": "appliance tripping electrics",
+      "angle": "How to tell which appliance trips the RCD, what usually causes it (heating elements, leaks onto wiring, damaged cables), and why you should not keep resetting it.",
+      "inspiredBy": [
+        "Mr Appliance: 4 Reasons Why Your Breaker Keeps Tripping (And What To Do About It)",
+        "Whitegoods Help: Tumble Dryer Tripping The Electrics"
+      ],
+      "sourcesToCite": [
+        "Electrical Safety First advice on RCDs and tripping"
+      ],
+      "internalLinks": [
+        "/oven-repair/",
+        "/washing-machine-repair/",
+        "/blog/delonghi-cooker-tripping-electrics/",
+        "/blog/commercial-dishwasher-tripping-electrics/"
+      ],
+      "plannedDate": "2026-12-29",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 28950842,
+          "pageUrl": "https://www.pexels.com/photo/electrical-circuit-breaker-panel-with-color-coded-wiring-28950842/",
+          "photographer": "ranjeet .",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/appliance-keeps-tripping-electrics/appliance-keeps-tripping-electrics-hero.jpg",
+          "imageAlt": "A row of circuit breakers in an open electrical panel with colour-coded wiring",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/appliance-keeps-tripping-electrics/how-an-rcd-trips.svg",
+          "brief": "Animated circuit: current flows to the appliance, a fault leaks current to earth and the RCD switch flips off",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/appliance-keeps-tripping-electrics/find-the-tripping-appliance.svg",
+          "brief": "Step diagram: switch everything off, reset, plug appliances back in one at a time",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 7,
+      "slug": "dishwasher-not-cleaning-properly",
+      "title": "Dishwasher Not Cleaning Properly? Why Dishes Come Out Dirty",
+      "category": "Dishwashers",
+      "targetKeyword": "dishwasher not cleaning properly",
+      "angle": "Gritty or dirty dishes: blocked filter and spray arms, loading, salt and rinse aid, water hardness, short eco programmes, then heater or circulation pump faults.",
+      "inspiredBy": [
+        "Frontdoor: What is the Best Dishwasher for Your Home?",
+        "Checkatrade: Appliance maintenance guide"
+      ],
+      "sourcesToCite": [
+        "A manufacturer support page on poor dishwasher cleaning results (for example Bosch or Miele UK)"
+      ],
+      "internalLinks": [
+        "/dishwasher-repair/",
+        "/blog/bosch-dishwasher-e31-00/"
+      ],
+      "plannedDate": "2026-12-30",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 1447956,
+          "pageUrl": "https://www.pexels.com/photo/fish-eye-photography-of-man-pulling-the-dishwasher-rack-1447956/",
+          "photographer": "Wendelin Jacober",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/dishwasher-not-cleaning-properly/dishwasher-not-cleaning-properly-hero.jpg",
+          "imageAlt": "A view from inside a dishwasher as a person pulls out the rack loaded with bowls and cups",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/dishwasher-not-cleaning-properly/dishwasher-spray-arms.svg",
+          "brief": "Animated spray arms turning, with a blocked jet stopping one spray",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/dishwasher-not-cleaning-properly/dishwasher-loading-guide.svg",
+          "brief": "Diagram of good loading: plates, bowls and glasses facing the spray arms",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 8,
+      "slug": "washing-machine-leaking",
+      "title": "Washing Machine Leaking? How to Find Where the Water Is Coming From",
+      "category": "Washing Machines",
+      "targetKeyword": "washing machine leaking",
+      "angle": "Trace the leak by where it appears: front (door seal, pump filter cap, drawer), underneath (hoses, pump, tub seal) or behind (inlet hose, waste). Safety: switch off at the wall.",
+      "inspiredBy": [
+        "Checkatrade: How to fix a washing machine: common problems and what to try",
+        "Whitegoods Help: Washing Machine Fills With Water When Off"
+      ],
+      "sourcesToCite": [
+        "A manufacturer support page on a washing machine leaking (for example Bosch or Hotpoint UK)"
+      ],
+      "internalLinks": [
+        "/washing-machine-repair/",
+        "/blog/bosch-washing-machine-check-inlet/",
+        "/blog/washing-machine-not-draining/"
+      ],
+      "plannedDate": "2026-12-31",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 7513165,
+          "pageUrl": "https://www.pexels.com/photo/faceless-housewife-preparing-to-wash-floor-at-home-7513165/",
+          "photographer": "SHVETS production",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/washing-machine-leaking/washing-machine-leaking-hero.jpg",
+          "imageAlt": "A person standing beside a mop and yellow bucket on a wooden floor at home",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/washing-machine-leaking/washing-machine-leak-points.svg",
+          "brief": "Animated washing machine outline with drips appearing at the door seal, pump filter and hoses",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/washing-machine-leaking/leak-location-guide.svg",
+          "brief": "Diagram: where the water appears and what it usually points to",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 9,
+      "slug": "how-to-clean-tumble-dryer-filters",
+      "title": "How to Clean Tumble Dryer Filters and the Condenser",
+      "category": "Tumble Dryers",
+      "targetKeyword": "how to clean tumble dryer filter",
+      "angle": "Lint filter after every load, condenser or heat-pump filters and heat exchanger, water tank and vent hose. Why it matters for drying time and fire safety.",
+      "inspiredBy": [
+        "Mr Appliance: 15 Common Reasons Your Dryer Is Not Drying",
+        "Frontdoor: How to Keep Your Washer and Dryer in Great Working Condition"
+      ],
+      "sourcesToCite": [
+        "A manufacturer guide to cleaning tumble dryer filters (for example Bosch, Beko or Hotpoint UK)",
+        "Electrical Safety First tumble dryer safety advice"
+      ],
+      "internalLinks": [
+        "/tumble-dryer-repair/",
+        "/blog/siemens-tumble-dryer-drive-belt/"
+      ],
+      "plannedDate": "2027-01-04",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 41475355,
+          "pageUrl": "https://www.pexels.com/photo/modern-laundry-room-with-stackable-washer-and-dryer-41475355/",
+          "photographer": "William Lemmon Broadway Insurance Services",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/how-to-clean-tumble-dryer-filters/how-to-clean-tumble-dryer-filters-hero.jpg",
+          "imageAlt": "A stacked washing machine and tumble dryer in a laundry cupboard with empty shelves",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/how-to-clean-tumble-dryer-filters/lint-filter-clogging.svg",
+          "brief": "Animated lint filter filling with fluff while the airflow arrows get weaker",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/how-to-clean-tumble-dryer-filters/dryer-cleaning-schedule.svg",
+          "brief": "Cleaning schedule card: every load, monthly and yearly",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 10,
+      "slug": "why-is-my-oven-smoking",
+      "title": "Why Is My Oven Smoking? Causes and When to Stop Using It",
+      "category": "Cookers & Ovens",
+      "targetKeyword": "why is my oven smoking",
+      "angle": "Normal burn-off on a new oven, spills and grease, cleaning residue, pyrolytic cleaning, then electrical smells that mean switch off. When smoke means stop.",
+      "inspiredBy": [
+        "Frontdoor: Why is My Oven Smoking?",
+        "Frontdoor: How to Clean Your Oven Naturally"
+      ],
+      "sourcesToCite": [
+        "A manufacturer page on first use or smoke from an oven (for example Bosch or Neff UK)"
+      ],
+      "internalLinks": [
+        "/oven-repair/",
+        "/blog/delonghi-cooker-tripping-electrics/"
+      ],
+      "plannedDate": "2027-01-05",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 4253431,
+          "pageUrl": "https://www.pexels.com/photo/delicious-spicy-potatoes-in-glass-dish-in-oven-4253431/",
+          "photographer": "Alexander Zvir",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/why-is-my-oven-smoking/why-is-my-oven-smoking-hero.jpg",
+          "imageAlt": "Potatoes roasting in a glass dish inside a lit home oven",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/why-is-my-oven-smoking/oven-smoke-causes.svg",
+          "brief": "Animated oven with smoke rising from a spill on the oven floor",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/why-is-my-oven-smoking/oven-smoke-safe-or-stop.svg",
+          "brief": "Two-column card: usually harmless versus switch off and call an engineer",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 11,
+      "slug": "washing-machine-noisy-on-spin",
+      "title": "Washing Machine Noisy or Banging on Spin? What the Noise Means",
+      "category": "Washing Machines",
+      "targetKeyword": "washing machine noisy on spin",
+      "angle": "Match the noise to the cause: banging (unbalanced load, feet, transit bolts on a new install), rumbling (bearings), scraping (coin or bra wire), squealing (belt).",
+      "inspiredBy": [
+        "Mr Appliance: 4 Reasons Appliances Break Down Frequently or Prematurely",
+        "Checkatrade: Washing machine installation: DIY or hire a professional?"
+      ],
+      "sourcesToCite": [
+        "A manufacturer support page on a noisy washing machine (for example Bosch or Hotpoint UK)"
+      ],
+      "internalLinks": [
+        "/washing-machine-repair/",
+        "/blog/bosch-washing-machine-wont-spin-motor-brushes/"
+      ],
+      "plannedDate": "2027-01-06",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 27376258,
+          "pageUrl": "https://www.pexels.com/photo/the-washing-machine-washes-dirty-colored-clothes-27376258/",
+          "photographer": "Engin Akyurt",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/washing-machine-noisy-on-spin/washing-machine-noisy-on-spin-hero.jpg",
+          "imageAlt": "Clothes tumbling behind the glass door of a front-loading washing machine",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/washing-machine-noisy-on-spin/unbalanced-drum.svg",
+          "brief": "Animated drum spinning with one heavy towel pulling it off balance",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/washing-machine-noisy-on-spin/washing-machine-noise-guide.svg",
+          "brief": "Noise guide card: banging, rumbling, scraping and squealing with likely causes",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 12,
+      "slug": "appliance-repair-cost-uk",
+      "title": "How Much Does Appliance Repair Cost in the UK?",
+      "category": "Appliance Advice",
+      "targetKeyword": "appliance repair cost uk",
+      "angle": "What makes up a repair bill (call-out or diagnosis, labour, parts), typical parts that cost more, how to get a fair quote, and Ask Appliance's own starting price as stated on the site.",
+      "inspiredBy": [
+        "Checkatrade: Dishwasher repair cost UK: 2026 price guide",
+        "Which? Trusted Traders: Cost guide: domestic appliance repairs",
+        "Yale Appliance: How Much Does an Appliance Service Call Cost?"
+      ],
+      "sourcesToCite": [
+        "Which? Trusted Traders cost guide for domestic appliance repairs"
+      ],
+      "internalLinks": [
+        "/washing-machine-repair/",
+        "/oven-repair/",
+        "/dishwasher-repair/",
+        "/tumble-dryer-repair/",
+        "/blog/repair-or-replace-appliance/"
+      ],
+      "plannedDate": "2027-01-07",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 7680696,
+          "pageUrl": "https://www.pexels.com/photo/a-close-up-shot-of-a-person-using-a-calculator-7680696/",
+          "photographer": "kaboompics",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/appliance-repair-cost-uk/appliance-repair-cost-uk-hero.jpg",
+          "imageAlt": "A person using a pink calculator over printed bills and receipts",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/appliance-repair-cost-uk/repair-bill-breakdown.svg",
+          "brief": "Animated stacked bar: diagnosis and labour, then parts added on top",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/appliance-repair-cost-uk/fair-quote-checklist.svg",
+          "brief": "Checklist card of what a clear repair quote should include",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 13,
+      "slug": "who-makes-your-appliance",
+      "title": "Who Really Makes Your Appliance? UK Brand Families Explained",
+      "category": "Appliance Advice",
+      "targetKeyword": "who makes my appliance",
+      "angle": "Which brands share a parent company (for example Bosch, Siemens and Neff; AEG and Zanussi) and why it matters for parts, repairs and buying. Every ownership fact verified on the companies' own sites on the day.",
+      "inspiredBy": [
+        "Whitegoods Help: Who Really Makes Your Appliance?",
+        "Yale Appliance: The Most Reliable Appliance Brands for 2027"
+      ],
+      "sourcesToCite": [
+        "The parent companies' own brand pages (for example BSH Group, Electrolux Group, Whirlpool Corporation, Beko Europe)"
+      ],
+      "internalLinks": [
+        "/bosch-appliance-repair/",
+        "/siemens-appliance-repair/",
+        "/neff-appliance-repair/",
+        "/aeg-appliance-repair/",
+        "/zanussi-appliance-repair/",
+        "/hotpoint-appliance-repair/",
+        "/indesit-appliance-repair/",
+        "/beko-appliance-repair/"
+      ],
+      "plannedDate": "2027-01-08",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 7534297,
+          "pageUrl": "https://www.pexels.com/photo/mounted-appliances-in-the-kitchen-7534297/",
+          "photographer": "Max Vakhtbovych",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/who-makes-your-appliance/who-makes-your-appliance-hero.jpg",
+          "imageAlt": "A built-in stainless steel oven under a ceramic hob and cooker hood in a white kitchen",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/who-makes-your-appliance/brand-family-tree.svg",
+          "brief": "Animated family tree: parent companies appearing, then their brands branching out",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/who-makes-your-appliance/why-brand-families-matter.svg",
+          "brief": "Card: shared parts, shared fault patterns, what to tell your engineer",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 14,
+      "slug": "faulty-appliance-consumer-rights",
+      "title": "Faulty Appliance? Your Rights Under the Consumer Rights Act",
+      "category": "Appliance Advice",
+      "targetKeyword": "faulty appliance consumer rights",
+      "angle": "The 30-day right to reject, repair or replacement within six months, and what happens after. Plain English, not legal advice; links to the Act and Citizens Advice. When to use the retailer and when a repair makes sense.",
+      "inspiredBy": [
+        "Whitegoods Help: Faulty Appliance? What the Consumer Rights Act 2015 Actually Gives You"
+      ],
+      "sourcesToCite": [
+        "Consumer Rights Act 2015 on legislation.gov.uk",
+        "Citizens Advice guidance on faulty goods"
+      ],
+      "internalLinks": [
+        "/blog/repair-or-replace-appliance/",
+        "/blog/appliance-repair-cost-uk/"
+      ],
+      "plannedDate": "2027-01-11",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 4968388,
+          "pageUrl": "https://www.pexels.com/photo/a-person-holding-a-wallet-4968388/",
+          "photographer": "kaboompics",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/faulty-appliance-consumer-rights/faulty-appliance-consumer-rights-hero.jpg",
+          "imageAlt": "A person holding a long paper receipt while taking it out of a black wallet",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/faulty-appliance-consumer-rights/consumer-rights-timeline.svg",
+          "brief": "Animated timeline: 30 days, 6 months, up to 6 years, with the right at each stage",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/faulty-appliance-consumer-rights/faulty-appliance-steps.svg",
+          "brief": "Step card: gather proof of purchase, contact the retailer, keep records",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    },
+    {
+      "order": 15,
+      "slug": "washing-machine-door-wont-open",
+      "title": "Washing Machine Door Won’t Open? Safe Ways to Get It Open",
+      "category": "Washing Machines",
+      "targetKeyword": "washing machine door won't open",
+      "angle": "Normal door-lock delay after a wash, water left in the drum, power cut, child lock, then door lock or handle faults. Safe emergency release only as the manual describes.",
+      "inspiredBy": [
+        "Checkatrade: How to fix a washing machine: common problems and what to try",
+        "Whitegoods Help: How to disconnect a washing machine (and unplumb it safely)"
+      ],
+      "sourcesToCite": [
+        "A manufacturer support page on a washing machine door that will not open (for example Bosch, Hotpoint or Samsung UK)"
+      ],
+      "internalLinks": [
+        "/washing-machine-repair/",
+        "/blog/washing-machine-not-draining/",
+        "/blog/bosch-washing-machine-check-inlet/"
+      ],
+      "plannedDate": "2027-01-12",
+      "status": "unpublished",
+      "publishedDate": null,
+      "media": [
+        {
+          "role": "hero",
+          "type": "stock-photo",
+          "provider": "Pexels",
+          "pexelsId": 8774382,
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-washing-machine-8774382/",
+          "photographer": "Tima Miroshnichenko",
+          "license": "Pexels License: free to use, including commercially, no attribution required; photos may not be sold unaltered or used to imply endorsement",
+          "licenseUrl": "https://www.pexels.com/license/",
+          "file": "src/assets/blog/washing-machine-door-wont-open/washing-machine-door-wont-open-hero.jpg",
+          "imageAlt": "Close-up of a washing machine door handle with blue towels inside the drum",
+          "status": "downloaded"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-animation",
+          "format": "animated SVG (CSS or SMIL animation, no scripts)",
+          "file": "public/images/blog/washing-machine-door-wont-open/door-lock-sequence.svg",
+          "brief": "Animated door lock: wash ends, water drains, the lock waits, then the door releases",
+          "status": "to-create-on-publish"
+        },
+        {
+          "role": "inline",
+          "type": "ai-generated-illustration",
+          "format": "SVG",
+          "file": "public/images/blog/washing-machine-door-wont-open/door-wont-open-checks.svg",
+          "brief": "Check card: wait, drain, power, child lock, then call an engineer",
+          "status": "to-create-on-publish"
+        }
+      ],
+      "url": null
+    }
+  ]
+}
