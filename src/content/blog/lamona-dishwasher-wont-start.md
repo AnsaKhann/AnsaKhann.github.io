@@ -20,7 +20,7 @@ faqs:
   - question: 'Do you carry dishwasher parts on the van?'
     answer: 'We carry a range of common parts, which is how we fitted this drain pump on the first visit. Parts differ between makes and models, so we cannot carry everything. If a part has to be ordered, we fit it on a return visit, which is included in the price.'
   - question: 'How much does a dishwasher drain pump replacement cost?'
-    answer: 'Ask Appliance Repairs dishwasher repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. The replacement pump is charged separately, and we give you a clear quote for the part before any work goes ahead.'
+    answer: 'Ask Appliance Repairs dishwasher repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. The replacement pump is charged separately, and we give you a clear quote for the part before any work goes ahead.'
 draft: false
 ---
 
@@ -94,7 +94,7 @@ If none of that helps, the fault is likely to be inside the dishwasher. Reaching
 
 ## Book a dishwasher repair
 
-Our dishwasher repairs start from **£75**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as a drain pump is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
+Our dishwasher repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as a drain pump is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
 If your Lamona dishwasher won't start, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage. See our [dishwasher repair service](/dishwasher-repair/) for more on what we fix.
 

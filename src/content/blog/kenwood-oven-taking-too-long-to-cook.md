@@ -20,7 +20,7 @@ faqs:
   - question: 'How long before Christmas should I book an oven repair?'
     answer: 'As soon as you notice a problem. If a part has to be ordered, it can take a few days to arrive, and December is a busy time for oven repairs. Booking early gives the best chance of the oven being fixed before you need it for Christmas dinner.'
   - question: 'How much does it cost to replace a bottom oven element?'
-    answer: 'Ask Appliance Repairs cooker and oven repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. The replacement element is charged separately, and we give you a clear quote for the part before any work goes ahead.'
+    answer: 'Ask Appliance Repairs cooker and oven repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. The replacement element is charged separately, and we give you a clear quote for the part before any work goes ahead.'
 draft: false
 ---
 
@@ -104,7 +104,7 @@ If it's still slow, the fault is likely to be inside the cooker. Elements, therm
 
 ## Book an oven repair before Christmas
 
-Our cooker and oven repairs start from **£75**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as an element is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
+Our cooker and oven repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as an element is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
 If your oven is taking too long to cook and you want it fixed before Christmas, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage. See our [oven repair service](/oven-repair/) for more on what we fix.
 

@@ -20,7 +20,7 @@ faqs:
   - question: 'Can too much foam cause a dishwasher leak?'
     answer: 'It can. Washing-up liquid or the wrong detergent makes far more foam than dishwasher detergent, and foam can push past seals and into the base. Only use detergent made for dishwashers, and rinse off any washing-up liquid before loading.'
   - question: 'How much does it cost to repair a leaking Bosch dishwasher?'
-    answer: 'Ask Appliance Repairs dishwasher repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, it is charged separately, and we give you a clear quote for the part before any work goes ahead.'
+    answer: 'Ask Appliance Repairs dishwasher repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, it is charged separately, and we give you a clear quote for the part before any work goes ahead.'
 draft: false
 ---
 
@@ -103,7 +103,7 @@ If there's no obvious cause, the leak is inside the dishwasher. Finding it means
 
 ## Book a dishwasher repair
 
-Our dishwasher repairs start from **£75**, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
+Our dishwasher repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
 If your Bosch dishwasher is showing E31-00 or leaking, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage. See our [dishwasher repair service](/dishwasher-repair/) for more on what we fix.
 

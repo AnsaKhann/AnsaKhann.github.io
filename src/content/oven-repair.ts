@@ -13,9 +13,9 @@ export const ovenRepairWhatsAppUrl = `https://wa.me/${businessInfo.whatsappNumbe
 
 export const ovenRepairContent = {
   seo: {
-    title: 'Oven & Cooker Repair in West London & Surrey | From £75',
+    title: 'Oven & Cooker Repair in West London & Surrey | From £49',
     description:
-      'Oven not heating, tripping the power or cooking unevenly? Ask Appliance Repairs fixes ovens and cookers in West London and Surrey from £75.'
+      'Oven not heating, tripping the power or cooking unevenly? Ask Appliance Repairs fixes ovens and cookers in West London and Surrey from £49.'
   },
   hero: {
     badge: 'Oven & cooker repairs · West London & Surrey',

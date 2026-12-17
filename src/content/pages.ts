@@ -36,7 +36,7 @@ export const mainNavItems: NavItem[] = [
     id: "nav-pricing",
     label: "Pricing",
     href: routes.pricing,
-    ariaLabel: "View transparent repair pricing starting from £75"
+    ariaLabel: "View transparent repair pricing starting from £49"
   },
   {
     id: "nav-how-it-works",

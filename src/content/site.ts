@@ -101,8 +101,8 @@ export const businessInfo: BusinessInfo = {
   serviceArea: "West London & Surrey (within 20 miles)",
   serviceRadiusMiles: 20,
   experienceYears: 5,
-  startingPrice: 75,
-  startingPriceFormatted: "£75"
+  startingPrice: 49,
+  startingPriceFormatted: "£49"
 };
 
 export const coveredPostcodes: string[] = [
@@ -157,7 +157,7 @@ export const footerContent: FooterContent = {
   legalTitle: "Information & Compliance",
   brandsTitle: "Appliance Brands We Repair",
   registrationNotice: "Ask Appliance Repairs Ltd is registered in England & Wales (Company No. 16560507).",
-  disclaimer: "All quotes provided upfront after comprehensive diagnostic inspection. Starting from £75. Parts charged separately where required.",
+  disclaimer: "All quotes provided upfront after comprehensive diagnostic inspection. Starting from £49. Parts charged separately where required.",
   copyright: "© 2026 Ask Appliance Repairs Ltd. All rights reserved.",
   facebookLinkText: "Follow us on Facebook",
   instagramLinkText: "Follow us on Instagram",

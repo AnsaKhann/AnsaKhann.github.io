@@ -20,7 +20,7 @@ faqs:
   - question: 'Does a squeaking tumble dryer mean the belt is about to break?'
     answer: 'It can. A worn belt can squeal or slip before it fails. Squeaking and rumbling can also come from worn drum support rollers or the tension pulley. An engineer can check which part is worn and replace it before it causes a breakdown.'
   - question: 'How much does a tumble dryer belt replacement cost?'
-    answer: 'Ask Appliance Repairs tumble dryer repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. The replacement belt is charged separately, and we give you a clear quote for the part before any work goes ahead.'
+    answer: 'Ask Appliance Repairs tumble dryer repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. The replacement belt is charged separately, and we give you a clear quote for the part before any work goes ahead.'
 draft: false
 ---
 
@@ -109,6 +109,6 @@ Your user manual covers the exact steps for your model, including whether it has
 
 ## Book a tumble dryer repair
 
-Our tumble dryer repairs start from **£75**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as a drive belt is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
+Our tumble dryer repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as a drive belt is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
 If your Siemens tumble dryer has stopped working or the drum won't turn, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage.

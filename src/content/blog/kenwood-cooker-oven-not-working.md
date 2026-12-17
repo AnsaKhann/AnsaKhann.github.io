@@ -20,7 +20,7 @@ faqs:
   - question: 'Is a 10-year-old cooker worth repairing?'
     answer: 'Usually, yes, when the cooker is otherwise in good condition. Most oven faults come down to one replaceable part, such as a switch, element or thermostat. That costs far less than a new range cooker, which can be close to £1,000 or more. We tell you honestly if a repair is not worth it.'
   - question: 'How much does it cost to replace an oven selector switch?'
-    answer: 'Ask Appliance Repairs cooker and oven repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. The replacement switch is charged separately, and we give you a clear quote for the part before any work goes ahead.'
+    answer: 'Ask Appliance Repairs cooker and oven repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. The replacement switch is charged separately, and we give you a clear quote for the part before any work goes ahead.'
 draft: false
 ---
 
@@ -90,7 +90,7 @@ If none of that helps, the fault is inside the cooker. Diagnosing it means takin
 
 A range cooker is an expensive appliance. When one part has failed, such as a selector switch, an element or a thermostat, a repair usually costs a fraction of a new cooker. The key is an accurate diagnosis, so you only pay for the part that has actually failed.
 
-Our cooker and oven repairs start from **£75**, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
+Our cooker and oven repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
 If your oven has stopped working, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage.
 

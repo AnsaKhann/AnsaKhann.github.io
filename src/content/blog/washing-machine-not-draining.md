@@ -19,7 +19,7 @@ faqs:
   - question: 'How often should I clean the washing machine pump filter?'
     answer: 'Every couple of months is a good routine, and straight away if the machine drains slowly or smells. Checking pockets before every wash stops most coins, hair grips and tissues reaching the filter in the first place.'
   - question: 'How much does it cost to fix a washing machine that will not drain?'
-    answer: 'Ask Appliance Repairs washing machine repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as a drain pump is needed, it is charged separately, and we give you a clear quote for the part before any work goes ahead.'
+    answer: 'Ask Appliance Repairs washing machine repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as a drain pump is needed, it is charged separately, and we give you a clear quote for the part before any work goes ahead.'
 draft: false
 ---
 
@@ -106,7 +106,7 @@ Some of these, such as a pump replacement, need the machine partly dismantled. O
 
 When you book a repair with us, we'll ask what the machine is doing, the make and model, any error code, and your postcode. An engineer visits at a time that suits you, between 8am and 8pm, any day of the week.
 
-Washing machine repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
+Washing machine repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
 Sometimes a repair isn't worth it. If the cost of the part is close to the price of a new machine, or the drum bearings and the motor have both worn, we'll tell you honestly so you can decide.
 

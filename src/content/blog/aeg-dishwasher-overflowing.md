@@ -23,7 +23,7 @@ faqs:
   - question: 'Why would a nearly new dishwasher overflow?'
     answer: 'On a newer machine it usually points to one specific fault rather than general wear. Common causes are a blocked pressure hose, a faulty pressure sensor, an inlet valve that does not close fully, or a leaking hose or seal. An engineer can test each one to find which has failed.'
   - question: 'How much does a dishwasher repair cost?'
-    answer: 'Ask Appliance Repairs dishwasher repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. Any part needed is charged separately, and we give you a clear quote for the part before any work goes ahead.'
+    answer: 'Ask Appliance Repairs dishwasher repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. Any part needed is charged separately, and we give you a clear quote for the part before any work goes ahead.'
 draft: false
 ---
 
@@ -99,6 +99,6 @@ If the dishwasher still overflows after that, the fault is likely inside the mac
 
 ## Book a dishwasher repair
 
-Our dishwasher repairs start from **£75**, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
+Our dishwasher repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
 If your dishwasher is overflowing, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and the surrounding areas, as far as Reading, 8am to 8pm every day.

@@ -85,12 +85,12 @@ export const homeContent: HomeContent = {
   hero: {
     badge: "West London & Surrey Domestic Appliance Specialists",
     headline: "Fast, Reliable Appliance Repairs With Pricing",
-    highlightWord: "From £75",
+    highlightWord: "From £49",
     subheadline: "Five years of trusted domestic appliance repair across West London and Surrey. We diagnose and repair cookers, tumble dryers, washing machines, and dishwashers with clear, honest pricing.",
     primaryCta: "Book an Engineer",
     secondaryCta: "Quote via WhatsApp",
     trustBullets: [
-      "Starting from £75",
+      "Starting from £49",
       "Full Fault Diagnosis",
       "8am – 8pm Every Day",
       "West London & Surrey Postcodes"
@@ -156,7 +156,7 @@ export const homeContent: HomeContent = {
       {
         stepNumber: "02",
         title: "Price & Arrival Slot",
-        description: "We provide a quote starting from £75 and book a convenient arrival slot between 8:00 AM and 8:00 PM."
+        description: "We provide a quote starting from £49 and book a convenient arrival slot between 8:00 AM and 8:00 PM."
       },
       {
         stepNumber: "03",
@@ -179,7 +179,7 @@ export const homeContent: HomeContent = {
       {
         badge: "01",
         title: "Transparent Price",
-        description: "We explain costs before starting work. Starting from £75, with no hidden add-ons."
+        description: "We explain costs before starting work. Starting from £49, with no hidden add-ons."
       },
       {
         badge: "02",

@@ -22,7 +22,7 @@ faqs:
   - question: 'How do I know if the water inlet valve is faulty?'
     answer: 'Common signs are a machine that fills very slowly or not at all even though the tap and hose are fine, a repeated inlet warning, or water trickling into the drum when the machine is switched off. An engineer confirms the fault by testing the valve and checking how much water it lets through, rather than guessing.'
   - question: 'How much does a washing machine inlet valve repair cost?'
-    answer: 'Ask Appliance Repairs washing machine repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. The replacement valve is charged separately, and we give you a clear quote for the part before any work goes ahead. On a machine in otherwise good condition, that costs far less than a new washing machine.'
+    answer: 'Ask Appliance Repairs washing machine repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. The replacement valve is charged separately, and we give you a clear quote for the part before any work goes ahead. On a machine in otherwise good condition, that costs far less than a new washing machine.'
 draft: false
 ---
 
@@ -101,7 +101,7 @@ If the warning comes back, stop there. The fault is likely inside the machine, a
 
 ## Book a Bosch washing machine repair
 
-Our washing machine repairs start from **£75**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as an inlet valve is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
+Our washing machine repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as an inlet valve is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
 If your Bosch washing machine is slow to fill or showing “Check inlet”, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage.
 

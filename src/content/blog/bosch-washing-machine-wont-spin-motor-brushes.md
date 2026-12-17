@@ -20,7 +20,7 @@ faqs:
   - question: 'Is it worth repairing an older Bosch washing machine?'
     answer: 'Often, yes. Bosch washing machines are built to last, and worn motor brushes are a single, relatively small part. When the rest of the machine is in good condition, replacing the brushes can get it spinning again for far less than a new machine. We tell you honestly if a repair is not worth it.'
   - question: 'How much does it cost to replace washing machine motor brushes?'
-    answer: 'Ask Appliance Repairs washing machine repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. The replacement brushes are charged separately, and we give you a clear quote for the part before any work goes ahead.'
+    answer: 'Ask Appliance Repairs washing machine repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. The replacement brushes are charged separately, and we give you a clear quote for the part before any work goes ahead.'
 draft: false
 ---
 
@@ -101,7 +101,7 @@ If the machine drains but still won't spin, the fault is likely to be inside it.
 
 ## Book a washing machine repair
 
-Our washing machine repairs start from **£75**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as motor brushes is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
+Our washing machine repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as motor brushes is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
 If your Bosch washing machine won't spin, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage. See our [washing machine repair service](/washing-machine-repair/) and our [Bosch appliance repairs](/bosch-appliance-repair/) for more on what we fix.
 

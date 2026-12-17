@@ -23,7 +23,7 @@ faqs:
   - question: 'Why does my oven only trip when it is first switched on, or after a while?'
     answer: 'Both patterns point to element insulation that is breaking down. Moisture can get into a damaged element while the oven sits unused, which causes a trip at switch-on. An engineer can confirm it with an insulation resistance test.'
   - question: 'How much does it cost to replace an oven grill element?'
-    answer: 'Ask Appliance Repairs cooker and oven repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. The replacement element is charged separately, and we give you a clear quote for the part before any work goes ahead.'
+    answer: 'Ask Appliance Repairs cooker and oven repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. The replacement element is charged separately, and we give you a clear quote for the part before any work goes ahead.'
 draft: false
 ---
 
@@ -94,6 +94,6 @@ If your own cooker has started tripping the power, here's what we'd suggest:
 
 Usually, yes. A range cooker is an expensive appliance, and a single faulty element is a far smaller cost than replacing the whole cooker. The important thing is an accurate diagnosis, so you only pay for the part that has actually failed.
 
-Our cooker and oven repairs start from **£75**, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
+Our cooker and oven repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
 If your oven, grill or hob is tripping the electrics, [book a repair](/#contact) or call us. We cover Greater London and Surrey, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage.

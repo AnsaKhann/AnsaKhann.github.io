@@ -20,7 +20,7 @@ faqs:
   - question: 'Can I clean the heater housing myself?'
     answer: 'No. On a washer dryer the heater housing sits inside the machine, so reaching it means isolating the power and removing the top and internal parts. Leave that to an engineer, who can also test the element and its safety parts while the housing is open.'
   - question: 'How much does it cost to repair a washer dryer that is not heating?'
-    answer: 'Ask Appliance Repairs washer dryer repairs start from £75, which covers the on-site fault diagnosis and labour for the approved repair. A new heating element is charged separately, and we give you a clear quote for the part before any work goes ahead.'
+    answer: 'Ask Appliance Repairs washer dryer repairs start from £49, which covers the on-site fault diagnosis and labour for the approved repair. A new heating element is charged separately, and we give you a clear quote for the part before any work goes ahead.'
 draft: false
 ---
 
@@ -106,7 +106,7 @@ If the drying cycle runs but the air stays cold, the fault is likely to be insid
 
 ## Book a washer dryer repair
 
-Our washer dryer repairs start from **£75**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as a heating element is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
+Our washer dryer repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as a heating element is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
 Need your washer dryer repaired? Call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage. See our [washing machine and washer dryer repair service](/washing-machine-repair/) and our [Zanussi appliance repairs](/zanussi-appliance-repair/) for more on what we fix.
 

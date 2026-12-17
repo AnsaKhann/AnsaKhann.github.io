@@ -14,11 +14,11 @@ export interface PageSeo {
 }
 
 export const defaultSeo: PageSeo = {
-  title: "Appliance Repairs in West London & Surrey | From £75",
-  description: "Ask Appliance Repairs fixes ovens, washing machines, tumble dryers and dishwashers in West London and Surrey from £75. Open 8am–8pm every day.",
+  title: "Appliance Repairs in West London & Surrey | From £49",
+  description: "Ask Appliance Repairs fixes ovens, washing machines, tumble dryers and dishwashers in West London and Surrey from £49. Open 8am–8pm every day.",
   canonicalUrl: "https://askappliancerepairs.com/",
   ogType: "website",
-  ogImage: "https://askappliancerepairs.com/images/og-image.jpg?v=brand-20261014",
+  ogImage: "https://askappliancerepairs.com/images/og-image.jpg?v=price49-20261217",
   noindex: false
 };
 
@@ -37,7 +37,7 @@ export function generateLocalBusinessSchema(): Record<string, unknown> {
     "hasMap": reviewSources.google.profileUrl,
     "telephone": businessInfo.phone,
     "email": businessInfo.email,
-    "priceRange": "From £75",
+    "priceRange": "From £49",
     "paymentAccepted": "Cash, Bank transfer",
     "currenciesAccepted": "GBP",
     "image": "https://askappliancerepairs.com/images/ask-appliance-repairs-ltd-logo-primary.png",
@@ -90,7 +90,7 @@ export function generateLocalBusinessSchema(): Record<string, unknown> {
 export function generateLlmsText(): string {
   return `# Ask Appliance Repairs Ltd
 
-> Local domestic appliance repair service covering West London, Surrey and nearby areas. Specialising in cookers, tumble dryers, washing machines, and dishwashers with transparent pricing from £75.
+> Local domestic appliance repair service covering West London, Surrey and nearby areas. Specialising in cookers, tumble dryers, washing machines, and dishwashers with transparent pricing from £49.
 
 ## Overview
 - **Business Name:** Ask Appliance Repairs Ltd
@@ -100,7 +100,7 @@ export function generateLlmsText(): string {
 - **Direct Phone:** +44 7340 002079
 - **Email:** info@askappliancerepairs.com
 - **Website:** https://askappliancerepairs.com/
-- **Starting Price:** From £75 (includes on-site fault diagnosis and labour for approved repairs; parts charged separately if needed)
+- **Starting Price:** From £49 (includes on-site fault diagnosis and labour for approved repairs; parts charged separately if needed)
 - **Payment:** Cash or bank transfer (card payments are not accepted)
 - **Booking:** Appointment needed; same-day visits are sometimes available. Open every day, including bank holidays.
 - **Offer:** New customers get 10% off their first repair (mention code "NEW10" when booking).
