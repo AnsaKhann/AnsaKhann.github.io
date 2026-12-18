@@ -108,8 +108,8 @@
         "/blog/bosch-washing-machine-wont-spin-motor-brushes/"
       ],
       "plannedDate": "2026-12-18",
-      "status": "unpublished",
-      "publishedDate": null,
+      "status": "published",
+      "publishedDate": "2026-12-18",
       "media": [
         {
           "role": "hero",
@@ -130,7 +130,7 @@
           "format": "animated SVG (CSS or SMIL animation, no scripts)",
           "file": "public/images/blog/repair-or-replace-appliance/repair-or-replace-decision.svg",
           "brief": "Animated decision flow: appliance breaks, check its age, compare repair cost with replacement, then repair or replace",
-          "status": "to-create-on-publish"
+          "status": "created"
         },
         {
           "role": "inline",
@@ -138,10 +138,10 @@
           "format": "SVG",
           "file": "public/images/blog/repair-or-replace-appliance/repair-or-replace-checklist.svg",
           "brief": "Checklist card of the questions to ask before replacing an appliance",
-          "status": "to-create-on-publish"
+          "status": "created"
         }
       ],
-      "url": null
+      "url": "https://askappliancerepairs.com/blog/repair-or-replace-appliance/"
     },
     {
       "order": 2,

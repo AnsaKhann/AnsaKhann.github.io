@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img" aria-labelledby="t d" font-family="Manrope, Arial, sans-serif">
+<title id="t">Repair or replace decision flow</title>
+<desc id="d">Check the guarantee, then age and condition, then compare the quote with a new appliance. The answers lead to repair or replace.</desc>
+<style>
+.step{animation:glow 9s ease-in-out infinite}
+.s2{animation-delay:2s}.s3{animation-delay:4s}.s4{animation-delay:6s}
+.dash{stroke-dasharray:8 8;animation:flow 1.2s linear infinite}
+@keyframes glow{0%,24%,100%{stroke:#C6DBDF;stroke-width:3px}6%,18%{stroke:#01797F;stroke-width:7px}}
+@keyframes flow{to{stroke-dashoffset:-16}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect width="720" height="900" rx="28" fill="#F3F7F7"/>
+<text x="360" y="78" text-anchor="middle" font-size="42" font-weight="800" fill="#01233F">Repair or replace?</text>
+<rect class="step s1" x="60" y="118" width="600" height="118" rx="20" fill="#FFFFFF" stroke="#C6DBDF" stroke-width="3"/><circle cx="120" cy="177" r="32" fill="#01797F"/><text x="120" y="188" text-anchor="middle" font-size="32" font-weight="800" fill="#FFFFFF">1</text><text x="176" y="171" font-size="29" font-weight="700" fill="#01233F">Is it under guarantee?</text><text x="176" y="206" font-size="23" fill="#4C6778">If so, contact the shop or maker first</text>
+<path class="dash" d="M360 238V274" stroke="#01797F" stroke-width="5" fill="none"/><path d="M348 268l12 14 12-14z" fill="#01797F"/>
+<rect class="step s2" x="60" y="286" width="600" height="118" rx="20" fill="#FFFFFF" stroke="#C6DBDF" stroke-width="3"/><circle cx="120" cy="345" r="32" fill="#01797F"/><text x="120" y="356" text-anchor="middle" font-size="32" font-weight="800" fill="#FFFFFF">2</text><text x="176" y="339" font-size="29" font-weight="700" fill="#01233F">How old and how worn is it?</text><text x="176" y="374" font-size="23" fill="#4C6778">Newer and well kept favours a repair</text>
+<path class="dash" d="M360 406V442" stroke="#01797F" stroke-width="5" fill="none"/><path d="M348 436l12 14 12-14z" fill="#01797F"/>
+<rect class="step s3" x="60" y="454" width="600" height="118" rx="20" fill="#FFFFFF" stroke="#C6DBDF" stroke-width="3"/><circle cx="120" cy="513" r="32" fill="#01797F"/><text x="120" y="524" text-anchor="middle" font-size="32" font-weight="800" fill="#FFFFFF">3</text><text x="176" y="507" font-size="29" font-weight="700" fill="#01233F">How does the quote compare?</text><text x="176" y="542" font-size="23" fill="#4C6778">Set it against a similar new appliance</text>
+<path class="dash" d="M220 574V632M500 574V632" stroke="#01797F" stroke-width="5" fill="none"/><path d="M208 626l12 14 12-14zM488 626l12 14 12-14z" fill="#01797F"/>
+<rect class="step s4" x="60" y="644" width="285" height="212" rx="20" fill="#01797F" stroke="#C6DBDF" stroke-width="3"/><text x="202" y="698" text-anchor="middle" font-size="34" font-weight="800" fill="#FFFFFF">Repair</text>
+<text x="202" y="744" text-anchor="middle" font-size="24" fill="#FFFFFF">Newer appliance</text>
+<text x="202" y="782" text-anchor="middle" font-size="24" fill="#FFFFFF">One clear fault</text>
+<text x="202" y="820" text-anchor="middle" font-size="24" fill="#FFFFFF">Quote well below new</text>
+<rect class="step s4" x="375" y="644" width="285" height="212" rx="20" fill="#01233F" stroke="#C6DBDF" stroke-width="3"/><text x="517" y="698" text-anchor="middle" font-size="34" font-weight="800" fill="#FFFFFF">Replace</text>
+<text x="517" y="744" text-anchor="middle" font-size="24" fill="#FFFFFF">Near end of life</text>
+<text x="517" y="782" text-anchor="middle" font-size="24" fill="#FFFFFF">Keeps breaking down</text>
+<text x="517" y="820" text-anchor="middle" font-size="24" fill="#FFFFFF">Needs a costly part</text>
+</svg>
