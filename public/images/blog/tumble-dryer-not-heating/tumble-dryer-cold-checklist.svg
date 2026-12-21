@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" font-family="Manrope, Arial, sans-serif">
+<title>Tumble dryer not heating: parts to check first</title>
+<desc>Four-step checklist: lint filter, condenser or heat exchanger, water tank and vent hose.</desc>
+<rect width="720" height="900" fill="#F3F7F7"/>
+<text x="360" y="70" text-anchor="middle" font-size="32" font-weight="700" fill="#01233F">Check these first</text>
+<text x="360" y="108" text-anchor="middle" font-size="22" fill="#4C6778">Switched off and unplugged</text>
+<g font-size="28" font-weight="700" fill="#01233F">
+<rect x="60" y="150" width="600" height="140" rx="20" fill="#fff" stroke="#01797F" stroke-width="4"/>
+<circle cx="130" cy="220" r="34" fill="#01797F"/><text x="130" y="231" text-anchor="middle" fill="#fff">1</text>
+<text x="190" y="228">Lint filter</text>
+<rect x="60" y="320" width="600" height="140" rx="20" fill="#fff" stroke="#01797F" stroke-width="4"/>
+<circle cx="130" cy="390" r="34" fill="#01797F"/><text x="130" y="401" text-anchor="middle" fill="#fff">2</text>
+<text x="190" y="398">Condenser</text>
+<rect x="60" y="490" width="600" height="140" rx="20" fill="#fff" stroke="#01797F" stroke-width="4"/>
+<circle cx="130" cy="560" r="34" fill="#01797F"/><text x="130" y="571" text-anchor="middle" fill="#fff">3</text>
+<text x="190" y="568">Water tank</text>
+<rect x="60" y="660" width="600" height="140" rx="20" fill="#fff" stroke="#01797F" stroke-width="4"/>
+<circle cx="130" cy="730" r="34" fill="#01797F"/><text x="130" y="741" text-anchor="middle" fill="#fff">4</text>
+<text x="190" y="738">Vent hose</text>
+</g>
+<text x="360" y="855" text-anchor="middle" font-size="22" fill="#4C6778">Still cold? Call an engineer</text>
+</svg>

@@ -164,8 +164,8 @@
         "/blog/zanussi-washer-dryer-not-heating/"
       ],
       "plannedDate": "2026-12-21",
-      "status": "unpublished",
-      "publishedDate": null,
+      "status": "published",
+      "publishedDate": "2026-12-21",
       "media": [
         {
           "role": "hero",
@@ -186,7 +186,7 @@
           "format": "animated SVG (CSS or SMIL animation, no scripts)",
           "file": "public/images/blog/tumble-dryer-not-heating/how-a-tumble-dryer-heats.svg",
           "brief": "Animated airflow: air drawn in, warmed by the heater, through the drum, out through the filter",
-          "status": "to-create-on-publish"
+          "status": "created"
         },
         {
           "role": "inline",
@@ -194,10 +194,10 @@
           "format": "SVG",
           "file": "public/images/blog/tumble-dryer-not-heating/tumble-dryer-cold-checklist.svg",
           "brief": "Diagram of the parts to check first: lint filter, condenser or heat exchanger, water tank, vent hose",
-          "status": "to-create-on-publish"
+          "status": "created"
         }
       ],
-      "url": null
+      "url": "https://askappliancerepairs.com/blog/tumble-dryer-not-heating/"
     },
     {
       "order": 3,

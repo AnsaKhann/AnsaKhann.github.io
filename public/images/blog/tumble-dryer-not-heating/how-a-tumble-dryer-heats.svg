@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" font-family="Manrope, Arial, sans-serif">
+<title>How a tumble dryer heats</title>
+<desc>Animated diagram: air is drawn in at the bottom, warmed by the heater, passes through the drum and leaves through the filter.</desc>
+<style>
+.flow{stroke-dasharray:14 12;animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-26}}
+.glow{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect width="720" height="900" fill="#F3F7F7"/>
+<text x="360" y="60" text-anchor="middle" font-size="32" font-weight="700" fill="#01233F">How a tumble dryer heats</text>
+<rect x="150" y="110" width="420" height="680" rx="28" fill="#fff" stroke="#01233F" stroke-width="4"/>
+<circle cx="360" cy="360" r="130" fill="#D5F1EF" stroke="#01797F" stroke-width="6"/>
+<text x="360" y="368" text-anchor="middle" font-size="24" font-weight="700" fill="#01233F">Drum</text>
+<rect x="260" y="590" width="200" height="70" rx="12" class="glow" fill="#01797F"/>
+<text x="360" y="634" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">Heater</text>
+<rect x="260" y="150" width="200" height="50" rx="12" fill="#4C6778"/>
+<text x="360" y="184" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Filter</text>
+<path class="flow" d="M360 840 V665" fill="none" stroke="#01797F" stroke-width="8"/>
+<path class="flow" d="M360 585 V495" fill="none" stroke="#01797F" stroke-width="8"/>
+<path class="flow" d="M360 230 V205" fill="none" stroke="#01797F" stroke-width="8"/>
+<path class="flow" d="M360 150 V100" fill="none" stroke="#01233F" stroke-width="8"/>
+<text x="360" y="835" text-anchor="middle" font-size="22" fill="#01233F">1 Air in</text>
+<text x="360" y="722" text-anchor="middle" font-size="22" fill="#01233F">2 Warmed</text>
+<text x="360" y="288" text-anchor="middle" font-size="22" fill="#01233F">3 Through</text>
+<text x="470" y="140" font-size="22" fill="#01233F">4 Out</text>
+</svg>
