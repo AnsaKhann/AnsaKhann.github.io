@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img" font-family="Manrope, Arial, sans-serif">
+<title>Dishwasher not draining: safe checks in order</title>
+<desc>Four numbered steps: clean the filter, check the drain hose, check the sink waste, then call an engineer.</desc>
+<rect width="720" height="900" fill="#F3F7F7"/>
+<text x="360" y="75" text-anchor="middle" font-size="38" font-weight="700" fill="#01233F">Safe checks, in order</text>
+<text x="360" y="115" text-anchor="middle" font-size="24" fill="#4C6778">Switch off and unplug first</text>
+<g font-size="32" font-weight="700" fill="#01233F">
+<rect x="50" y="160" width="620" height="140" rx="20" fill="#fff" stroke="#01797F" stroke-width="4"/>
+<circle cx="125" cy="230" r="38" fill="#01797F"/><text x="125" y="243" text-anchor="middle" fill="#fff" font-size="36">1</text>
+<text x="190" y="242">Clean the filter</text>
+<rect x="50" y="330" width="620" height="140" rx="20" fill="#fff" stroke="#01797F" stroke-width="4"/>
+<circle cx="125" cy="400" r="38" fill="#01797F"/><text x="125" y="413" text-anchor="middle" fill="#fff" font-size="36">2</text>
+<text x="190" y="412">Check the drain hose</text>
+<rect x="50" y="500" width="620" height="140" rx="20" fill="#fff" stroke="#01797F" stroke-width="4"/>
+<circle cx="125" cy="570" r="38" fill="#01797F"/><text x="125" y="583" text-anchor="middle" fill="#fff" font-size="36">3</text>
+<text x="190" y="582">Check the sink waste</text>
+<rect x="50" y="670" width="620" height="140" rx="20" fill="#01233F"/>
+<circle cx="125" cy="740" r="38" fill="#D5F1EF"/><text x="125" y="753" text-anchor="middle" fill="#01233F" font-size="36">4</text>
+<text x="190" y="752" fill="#fff">Call an engineer</text>
+</g>
+<text x="360" y="860" text-anchor="middle" font-size="22" fill="#4C6778">Still not draining? Stop here.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" font-family="Manrope, Arial, sans-serif">
+<title>How a dishwasher drains</title>
+<desc>Simplified diagram: water leaves the tub through the filter, the drain pump and the drain hose to the sink waste.</desc>
+<style>
+.flow{stroke-dasharray:14 14;animation:move 1.6s linear infinite}
+@keyframes move{to{stroke-dashoffset:-56}}
+.pulse{animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect width="1200" height="800" fill="#F3F7F7"/>
+<text x="600" y="70" text-anchor="middle" font-size="40" font-weight="700" fill="#01233F">Where the water goes</text>
+<rect x="60" y="150" width="300" height="400" rx="20" fill="#fff" stroke="#01233F" stroke-width="4"/>
+<rect x="64" y="380" width="292" height="166" rx="16" fill="#D5F1EF" class="pulse"/>
+<text x="210" y="260" text-anchor="middle" font-size="32" font-weight="700" fill="#01233F">Tub</text>
+<text x="210" y="470" text-anchor="middle" font-size="26" fill="#01797F">Dirty water</text>
+<rect x="430" y="400" width="200" height="90" rx="16" fill="#fff" stroke="#01797F" stroke-width="4"/>
+<text x="530" y="457" text-anchor="middle" font-size="32" font-weight="700" fill="#01233F">Filter</text>
+<rect x="700" y="400" width="200" height="90" rx="16" fill="#fff" stroke="#01797F" stroke-width="4"/>
+<text x="800" y="457" text-anchor="middle" font-size="32" font-weight="700" fill="#01233F">Pump</text>
+<path d="M360 445H430M630 445H700M900 445H1000V300H1100" fill="none" stroke="#01797F" stroke-width="8" class="flow"/>
+<rect x="1000" y="190" width="150" height="220" rx="16" fill="#fff" stroke="#01233F" stroke-width="4"/>
+<text x="1075" y="260" text-anchor="middle" font-size="26" font-weight="700" fill="#01233F">Sink</text>
+<text x="1075" y="295" text-anchor="middle" font-size="26" font-weight="700" fill="#01233F">waste</text>
+<text x="950" y="540" text-anchor="middle" font-size="28" fill="#4C6778">Drain hose</text>
+<rect x="60" y="640" width="1080" height="100" rx="20" fill="#01233F"/>
+<text x="600" y="702" text-anchor="middle" font-size="30" fill="#fff">A block at any stage can leave water behind</text>
+</svg>
