@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" font-family="Manrope, Arial, sans-serif" role="img">
+<title>Oven not heating: what to check</title>
+<desc>Flow diagram. First check the clock and settings, then power. If it still does not heat, element, fan and thermostat faults are for an engineer.</desc>
+<rect width="720" height="900" fill="#F3F7F7"/>
+<text x="360" y="70" font-size="34" font-weight="700" fill="#01233F" text-anchor="middle">Oven not heating: what to check</text>
+<g fill="#fff" stroke="#01797F" stroke-width="5">
+<rect x="140" y="120" width="440" height="100" rx="18"/>
+<rect x="140" y="270" width="440" height="100" rx="18"/>
+<rect x="140" y="420" width="440" height="100" rx="18"/>
+</g>
+<g fill="#01233F" font-size="26" text-anchor="middle">
+<text x="360" y="165">1. Clock, timer, child lock</text>
+<text x="360" y="200" font-size="22" fill="#4C6778">and demo mode</text>
+<text x="360" y="315">2. Function and temperature</text>
+<text x="360" y="350" font-size="22" fill="#4C6778">set to a heating mode</text>
+<text x="360" y="465">3. Cooker switch and fuse</text>
+<text x="360" y="500" font-size="22" fill="#4C6778">power reaches the oven</text>
+</g>
+<g stroke="#01233F" stroke-width="5" fill="#01233F">
+<path d="M360 220V262M360 370V412M360 520V582"/>
+<path d="M348 262L360 280L372 262ZM348 412L360 430L372 412ZM348 582L360 600L372 582Z" stroke="none"/>
+</g>
+<rect x="110" y="600" width="500" height="210" rx="22" fill="#01233F"/>
+<text x="360" y="660" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Still cold? Call an engineer</text>
+<text x="360" y="710" font-size="24" fill="#D5F1EF" text-anchor="middle">Element, fan or thermostat</text>
+<text x="360" y="750" font-size="24" fill="#D5F1EF" text-anchor="middle">Selector switch or wiring</text>
+</svg>

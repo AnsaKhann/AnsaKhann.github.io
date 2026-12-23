@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" font-family="Manrope, Arial, sans-serif" role="img">
+<title>How an electric oven heats</title>
+<desc>Simplified cutaway of an electric oven. The top, bottom and fan elements glow in turn.</desc>
+<style>
+.e{fill:#4C6778}
+.t{animation:g 6s infinite}
+.b{animation:g 6s infinite 2s}
+.f{animation:g 6s infinite 4s}
+@keyframes g{0%,28%{fill:#01797F}33%,60%{fill:#4C6778}100%{fill:#4C6778}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect width="720" height="900" fill="#F3F7F7"/>
+<text x="360" y="80" font-size="36" font-weight="700" fill="#01233F" text-anchor="middle">How an electric oven heats</text>
+<rect x="110" y="150" width="500" height="560" rx="24" fill="#D5F1EF" stroke="#01233F" stroke-width="8"/>
+<rect x="170" y="200" width="380" height="24" rx="12" class="e t"/>
+<rect x="170" y="636" width="380" height="24" rx="12" class="e b"/>
+<circle cx="360" cy="430" r="70" class="e f"/>
+<circle cx="360" cy="430" r="22" fill="#fff"/>
+<text x="360" y="290" font-size="24" fill="#01233F" text-anchor="middle">Top element</text>
+<text x="360" y="535" font-size="24" fill="#01233F" text-anchor="middle">Fan element</text>
+<text x="360" y="612" font-size="24" fill="#01233F" text-anchor="middle">Base element</text>
+<text x="360" y="780" font-size="22" fill="#4C6778" text-anchor="middle">Each oven function uses a different mix</text>
+<text x="360" y="820" font-size="22" fill="#4C6778" text-anchor="middle">of elements. Check your manual.</text>
+</svg>

@@ -276,8 +276,8 @@
         "/blog/kenwood-oven-taking-too-long-to-cook/"
       ],
       "plannedDate": "2026-12-23",
-      "status": "unpublished",
-      "publishedDate": null,
+      "status": "published",
+      "publishedDate": "2026-12-23",
       "media": [
         {
           "role": "hero",
@@ -298,7 +298,7 @@
           "format": "animated SVG (CSS or SMIL animation, no scripts)",
           "file": "public/images/blog/oven-not-heating-up/how-an-electric-oven-heats.svg",
           "brief": "Animated oven cross-section: top, bottom and fan elements warming in turn",
-          "status": "to-create-on-publish"
+          "status": "created"
         },
         {
           "role": "inline",
@@ -306,10 +306,10 @@
           "format": "SVG",
           "file": "public/images/blog/oven-not-heating-up/oven-not-heating-checks.svg",
           "brief": "Flow diagram: clock and settings, then element, fan and thermostat faults for an engineer",
-          "status": "to-create-on-publish"
+          "status": "created"
         }
       ],
-      "url": null
+      "url": "https://askappliancerepairs.com/blog/oven-not-heating-up/"
     },
     {
       "order": 5,
