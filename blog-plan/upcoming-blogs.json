@@ -330,8 +330,8 @@
         "/blog/washing-machine-not-draining/"
       ],
       "plannedDate": "2026-12-24",
-      "status": "unpublished",
-      "publishedDate": null,
+      "status": "published",
+      "publishedDate": "2026-12-24",
       "media": [
         {
           "role": "hero",
@@ -352,7 +352,7 @@
           "format": "animated SVG (CSS or SMIL animation, no scripts)",
           "file": "public/images/blog/washing-machine-smells/washing-machine-smell-hotspots.svg",
           "brief": "Animated washing machine outline highlighting the drawer, door seal and pump filter in turn",
-          "status": "to-create-on-publish"
+          "status": "created"
         },
         {
           "role": "inline",
@@ -360,10 +360,10 @@
           "format": "SVG",
           "file": "public/images/blog/washing-machine-smells/washing-machine-cleaning-routine.svg",
           "brief": "Weekly and monthly cleaning routine card",
-          "status": "to-create-on-publish"
+          "status": "created"
         }
       ],
-      "url": null
+      "url": "https://askappliancerepairs.com/blog/washing-machine-smells/"
     },
     {
       "order": 6,

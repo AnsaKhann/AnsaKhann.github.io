@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img" font-family="Manrope, Arial, sans-serif">
+  <title>Where washing machine smells build up</title>
+  <desc>A simplified front-loading washing machine with three highlighted areas in turn: the detergent drawer, the door seal and the pump filter.</desc>
+  <style>
+    .hot { animation: pulse 9s ease-in-out infinite; }
+    .h1 { animation-delay: 0s; }
+    .h2 { animation-delay: -6s; }
+    .h3 { animation-delay: -3s; }
+    @keyframes pulse {
+      0%, 30% { opacity: 1; }
+      38%, 92% { opacity: 0.18; }
+      100% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="720" height="900" fill="#F3F7F7"/>
+  <text x="360" y="62" text-anchor="middle" font-size="30" font-weight="700" fill="#01233F">Where smells build up</text>
+  <text x="360" y="98" text-anchor="middle" font-size="20" fill="#4C6778">Simplified front-loading washing machine</text>
+
+  <!-- machine body -->
+  <rect x="160" y="130" width="400" height="560" rx="28" fill="#FFFFFF" stroke="#01233F" stroke-width="6"/>
+  <line x1="160" y1="240" x2="560" y2="240" stroke="#01233F" stroke-width="4"/>
+  <circle cx="500" cy="185" r="26" fill="#F3F7F7" stroke="#01233F" stroke-width="4"/>
+  <!-- drawer -->
+  <rect x="190" y="160" width="150" height="50" rx="8" fill="#F3F7F7" stroke="#01233F" stroke-width="4"/>
+  <rect x="204" y="176" width="40" height="18" rx="4" fill="#D5F1EF"/>
+  <!-- door -->
+  <circle cx="360" cy="440" r="140" fill="#D5F1EF" stroke="#01233F" stroke-width="6"/>
+  <circle cx="360" cy="440" r="92" fill="#F3F7F7" stroke="#4C6778" stroke-width="4"/>
+  <!-- filter flap -->
+  <rect x="400" y="624" width="130" height="44" rx="8" fill="#F3F7F7" stroke="#01233F" stroke-width="4"/>
+  <circle cx="465" cy="646" r="10" fill="#4C6778"/>
+
+  <!-- hotspot 1: drawer -->
+  <g class="hot h1">
+    <rect x="182" y="152" width="166" height="66" rx="12" fill="none" stroke="#01797F" stroke-width="8"/>
+    <circle cx="364" cy="150" r="20" fill="#01797F"/>
+    <text x="364" y="157" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">1</text>
+  </g>
+  <!-- hotspot 2: door seal -->
+  <g class="hot h2">
+    <circle cx="360" cy="440" r="152" fill="none" stroke="#01797F" stroke-width="10"/>
+    <circle cx="500" cy="332" r="20" fill="#01797F"/>
+    <text x="500" y="339" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">2</text>
+  </g>
+  <!-- hotspot 3: pump filter -->
+  <g class="hot h3">
+    <rect x="392" y="616" width="146" height="60" rx="12" fill="none" stroke="#01797F" stroke-width="8"/>
+    <circle cx="552" cy="612" r="20" fill="#01797F"/>
+    <text x="552" y="619" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">3</text>
+  </g>
+
+  <!-- legend -->
+  <g font-size="26" font-weight="700" fill="#01233F">
+    <g class="hot h1">
+      <circle cx="190" cy="750" r="20" fill="#01797F"/>
+      <text x="190" y="757" text-anchor="middle" font-size="22" fill="#FFFFFF">1</text>
+      <text x="228" y="759">Detergent drawer</text>
+    </g>
+    <g class="hot h2">
+      <circle cx="190" cy="804" r="20" fill="#01797F"/>
+      <text x="190" y="811" text-anchor="middle" font-size="22" fill="#FFFFFF">2</text>
+      <text x="228" y="813">Rubber door seal</text>
+    </g>
+    <g class="hot h3">
+      <circle cx="190" cy="858" r="20" fill="#01797F"/>
+      <text x="190" y="865" text-anchor="middle" font-size="22" fill="#FFFFFF">3</text>
+      <text x="228" y="867">Pump filter</text>
+    </g>
+  </g>
+</svg>

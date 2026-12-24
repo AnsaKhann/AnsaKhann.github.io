@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img" font-family="Manrope, Arial, sans-serif">
+  <title>Washing machine cleaning routine</title>
+  <desc>A card listing what to do after every wash and what to do once a month to keep a washing machine smelling fresh.</desc>
+  <rect width="720" height="900" fill="#F3F7F7"/>
+  <rect x="30" y="30" width="660" height="840" rx="28" fill="#FFFFFF" stroke="#01233F" stroke-width="4"/>
+  <text x="360" y="100" text-anchor="middle" font-size="34" font-weight="700" fill="#01233F">Keep your washer fresh</text>
+
+  <rect x="60" y="140" width="600" height="60" rx="14" fill="#01797F"/>
+  <text x="90" y="180" font-size="28" font-weight="700" fill="#FFFFFF">After every wash</text>
+  <g font-size="24" fill="#01233F">
+    <circle cx="96" cy="244" r="9" fill="#01797F"/>
+    <text x="122" y="253">Wipe the door seal dry</text>
+    <circle cx="96" cy="298" r="9" fill="#01797F"/>
+    <text x="122" y="307">Leave door and drawer ajar</text>
+    <circle cx="96" cy="352" r="9" fill="#01797F"/>
+    <text x="122" y="361">Take wet washing out promptly</text>
+  </g>
+
+  <rect x="60" y="420" width="600" height="60" rx="14" fill="#01233F"/>
+  <text x="90" y="460" font-size="28" font-weight="700" fill="#FFFFFF">Every month</text>
+  <g font-size="24" fill="#01233F">
+    <circle cx="96" cy="524" r="9" fill="#01233F"/>
+    <text x="122" y="533">Soak and rinse the drawer</text>
+    <circle cx="96" cy="578" r="9" fill="#01233F"/>
+    <text x="122" y="587">Wipe the seal and drum</text>
+    <circle cx="96" cy="632" r="9" fill="#01233F"/>
+    <text x="122" y="641">Clean the pump filter</text>
+    <circle cx="96" cy="686" r="9" fill="#01233F"/>
+    <text x="122" y="695">Run a hot empty wash</text>
+  </g>
+
+  <rect x="60" y="740" width="600" height="96" rx="14" fill="#D5F1EF"/>
+  <text x="90" y="782" font-size="22" fill="#01233F">Switch off and unplug before</text>
+  <text x="90" y="814" font-size="22" fill="#01233F">cleaning. Follow your manual.</text>
+</svg>
