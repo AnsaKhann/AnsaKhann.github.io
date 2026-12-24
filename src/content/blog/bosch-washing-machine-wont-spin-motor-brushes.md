@@ -1,10 +1,11 @@
 ---
-title: 'Bosch Washing Machine Won’t Spin and No Error Code? Worn Motor Brushes'
-seoTitle: 'Bosch Washing Machine Won’t Spin? Worn Motor Brushes Fixed'
-description: 'Bosch washing machine won’t spin and shows no error code? See how worn motor brushes stop the drum, the checks to try first, and how we fixed it.'
-summary: 'If your Bosch washing machine will not spin, first check the drain pump filter, the drain hose and that the load is not unbalanced. If the drum still will not spin, worn motor brushes are a common cause, and they may not show an error code. On this Bosch Logixx 7, our engineer traced the fault to worn motor brushes, fitted genuine replacements from the van on the same visit and tested the spin cycle, and the drum was spinning properly again.'
+title: 'Bosch Washing Machine Not Spinning and No Error Code? Worn Motor Brushes'
+seoTitle: 'Bosch Washing Machine Not Spinning, No Error Code? Causes'
+description: 'Bosch washing machine not spinning, with no error code? See the safe checks to try first, why worn motor brushes stop the drum, and how we fixed one.'
+summary: 'If your Bosch washing machine is not spinning, first check the drain pump filter, the drain hose and that the load is not unbalanced. If the drum still will not spin, worn motor brushes are a common cause, and they may not show an error code. On this Bosch Logixx 7, our engineer traced the fault to worn motor brushes, fitted genuine replacements from the van on the same visit and tested the spin cycle, and the drum was spinning properly again.'
 slug: bosch-washing-machine-wont-spin-motor-brushes
 pubDate: 2026-12-11
+updatedDate: 2026-12-24
 author: Ask Appliance Repairs Ltd
 category: Washing Machines
 tags: [Bosch washing machine, Washing machine won't spin, Motor brushes, Washing machine repair]
@@ -45,7 +46,7 @@ The motor turns the drum through a drive belt and a large pulley on the back of 
 
 Every time the motor runs, the carbon wears down a little. After years of washes, the brushes can become too short to press firmly against the rotating contact. The motor then struggles or stops turning, and the drum won't spin.
 
-## Why a washing machine won't spin with no error code
+## Why is my Bosch washing machine not spinning with no error code?
 
 When the motor brushes wear out, the machine doesn't always know anything is wrong. It may fill, wash and drain as normal, but the drum **won't spin**, or it turns weakly and the clothes come out soaking wet. Often the display shows **no error code** at all.
 

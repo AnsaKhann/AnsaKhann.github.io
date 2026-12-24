@@ -51,6 +51,7 @@ export interface HomeContent {
     coverageConfirmedText: string;
     coverageUnavailableText: string;
     popularAreasNotice: string;
+    townsSummary: string;
   };
   processSection: {
     badge: string;
@@ -83,8 +84,8 @@ export interface HomeContent {
 
 export const homeContent: HomeContent = {
   hero: {
-    badge: "West London & Surrey Domestic Appliance Specialists",
-    headline: "Fast, Reliable Appliance Repairs With Pricing",
+    badge: "Domestic Appliance Specialists",
+    headline: "Appliance Repairs in West London & Surrey",
     highlightWord: "From £49",
     subheadline: "Five years of trusted domestic appliance repair across West London and Surrey. We diagnose and repair cookers, tumble dryers, washing machines, and dishwashers with clear, honest pricing.",
     primaryCta: "Book an Engineer",
@@ -141,7 +142,8 @@ export const homeContent: HomeContent = {
     buttonText: "Check Coverage",
     coverageConfirmedText: "Good news! We provide appliance repair coverage in",
     coverageUnavailableText: "is not in our primary 20-mile automated zone. Please message us on WhatsApp to check engineer availability in your area.",
-    popularAreasNotice: "Popular service areas include Twickenham, Richmond, Kingston, Hounslow, Ealing, Slough and Guildford."
+    popularAreasNotice: "Our service areas include Staines, Twickenham, Richmond, Kingston, Hounslow, Ealing, Hillingdon, Slough and Guildford.",
+    townsSummary: "See all the towns we cover"
   },
   processSection: {
     badge: "Simple 4-Step Process",

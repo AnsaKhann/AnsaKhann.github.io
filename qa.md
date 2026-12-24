@@ -93,3 +93,19 @@ Preview indexing safeguards remain enabled. Production publication and a live re
 - Verified favicon opacity, six ICO sizes, image dimensions, original logo checksum, built asset URLs, asset board appearance and the refreshed browser preview.
 - Astro check and build passed with zero errors, warnings or hints.
 - Source prompts and editable social layout saved in assets/. Original bitmap assets are backed up in the chat workspace.
+
+## Search optimisation checks, 24 December 2026 (local build, not deployed)
+
+| Check | Result | Evidence |
+|---|---|---|
+| Type check and production build | PASS | `astro check` 0 errors, 0 warnings; 40 pages built |
+| Titles, descriptions, H1 | PASS | No duplicate titles; one H1 on every page; changed titles 52 to 60 characters |
+| Internal links and anchors | PASS | No broken internal links, assets or anchors; no duplicate element IDs |
+| Sitemap | PASS | 39 URLs, each with a built page; dates updated for changed pages |
+| Structured data | PASS | All JSON-LD parses; `dateModified` updated on the four edited articles. Not run through Google's Rich Results Test |
+| Desktop 1280px and mobile 375px | PASS | Homepage: no sideways scroll or console errors; town list opens and takes keyboard focus |
+| Live site before changes | PASS | 39 URLs return 200 with matching canonicals; HTTP and www redirect to HTTPS; unknown URLs return 404 |
+| Core Web Vitals | NOT VERIFIED | Not measured in this run |
+| Search Console sitemap | FAIL | No sitemap submitted; needs the owner's go-ahead |
+
+Changed pages: `/`, four articles (Bosch E17, Bosch not spinning, Lamona, Bosch E31-00), and the area list on service and brand pages.

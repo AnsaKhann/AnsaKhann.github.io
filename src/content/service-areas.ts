@@ -28,7 +28,7 @@ const groups: Omit<ServiceAreaGroup, 'districts'>[] = [
     code: 'UB',
     name: 'Southall, Hayes & Uxbridge',
     region: 'West London',
-    towns: ['Southall', 'Hayes', 'Northolt', 'Greenford', 'Uxbridge', 'West Drayton', 'Yiewsley']
+    towns: ['Southall', 'Hayes', 'Northolt', 'Greenford', 'Uxbridge', 'Hillingdon', 'West Drayton', 'Yiewsley']
   },
   {
     code: 'W',

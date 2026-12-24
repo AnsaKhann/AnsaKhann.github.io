@@ -1,18 +1,17 @@
 ---
-title: 'Bosch Dishwasher Flashing E31-00? How We Found the Leak'
-seoTitle: 'Bosch Dishwasher E31-00? Leaking Sump Seal Found and Fixed'
-description: 'Bosch dishwasher flashing E31-00? See what the code means, what to do first, and how our engineer found and repaired a leaking sump seal.'
+title: 'Bosch Dishwasher E31-00 Error Code: What It Means and How We Found the Leak'
+seoTitle: 'Bosch Dishwasher E31-00 Error Code: Meaning and What to Do'
+description: 'Bosch dishwasher showing error code E31-00? It has detected a leak. See what to do first, whether a reset helps, and how we repaired a leaking sump seal.'
 summary: 'On a Bosch dishwasher, E31-00 means the flood protection system has detected a water leak inside the appliance. Turn off the water tap, switch the dishwasher off and unplug it, and do not keep resetting it. On this Bosch Serie 4, our engineer traced the leak to the seal where the sump meets the bottom of the wash tub, repaired the seal and tested several wash programmes, with no more leaks.'
 slug: bosch-dishwasher-e31-00
 pubDate: 2026-12-01
+updatedDate: 2026-12-24
 author: Ask Appliance Repairs Ltd
 category: Dishwashers
 tags: [Bosch dishwasher, E31-00 error code, Dishwasher leak, Sump seal]
 image: ../../assets/blog/bosch-dishwasher-e31-00/bosch-dishwasher-wash-tub-and-sump.jpg
 imageAlt: 'Inside the wash tub of the Bosch dishwasher, with the lower spray arm and the sump in the floor of the tub'
 faqs:
-  - question: 'Can I clear E31-00 by resetting the dishwasher?'
-    answer: 'A reset may clear the code for a while, but it does not fix the leak. If water is still getting into the base, the flood protection will trigger again. Bosch also advises against tipping the dishwasher to drain the water out of the base. Switch it off, turn off the water tap and have the leak found.'
   - question: 'Is it safe to keep using a dishwasher showing E31-00?'
     answer: 'No. The code means water has leaked inside the appliance, near its electrical parts. Turn off the water tap, switch the dishwasher off and unplug it until it has been checked. Running it again risks more water leaking onto the floor or into the kitchen units.'
   - question: 'Can a small leak trigger the flood protection?'
@@ -44,6 +43,12 @@ The flood protection works from the **base of the dishwasher**. Underneath the w
 *The flood protection switch from the base of the dishwasher, with its wiring.*
 
 So E31-00 doesn't tell you where the leak is. It tells you water has got somewhere it shouldn't. Finding the source is the real job.
+
+## Can you reset E31-00 on a Bosch dishwasher?
+
+A reset may clear the code for a while, but it **doesn't fix the leak**. If water is still getting into the base, the flood protection will trigger again.
+
+Bosch also advises against tipping the dishwasher to drain the water out of the base. Turn off the water tap, switch the dishwasher off and have the leak found.
 
 ## How water escaped past the sump seal
 
@@ -105,6 +110,6 @@ If there's no obvious cause, the leak is inside the dishwasher. Finding it means
 
 Our dishwasher repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
-If your Bosch dishwasher is showing E31-00 or leaking, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage. See our [dishwasher repair service](/dishwasher-repair/) for more on what we fix.
+If your Bosch dishwasher is showing E31-00 or leaking, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage. See our [dishwasher repair service](/dishwasher-repair/) and our [Bosch appliance repairs](/bosch-appliance-repair/) for more on what we fix.
 
 For another dishwasher water fault, read how we fixed an [AEG dishwasher that was overflowing](/blog/aeg-dishwasher-overflowing/). If your Bosch washing machine is showing an error, see our [Bosch "Check Inlet" repair](/blog/bosch-washing-machine-check-inlet/).

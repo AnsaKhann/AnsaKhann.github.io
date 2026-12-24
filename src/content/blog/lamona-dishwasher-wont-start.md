@@ -1,10 +1,11 @@
 ---
-title: 'Lamona Dishwasher Won’t Start? How a Faulty Drain Pump Stopped It'
-seoTitle: 'Lamona Dishwasher Won’t Start? Faulty Drain Pump Replaced'
-description: 'Lamona dishwasher won’t start when you select a programme? See the checks to try first and how our engineer fixed one by replacing the drain pump.'
+title: 'Lamona Dishwasher Not Working or Won’t Start? What to Check and How We Fixed One'
+seoTitle: 'Lamona Dishwasher Not Working or Won’t Start? What to Check'
+description: 'Lamona dishwasher not turning on or won’t start? Check the power, door and child lock first, then see how we fixed one by replacing the drain pump.'
 summary: 'If your dishwasher does nothing when you select a wash programme, first check the door is fully latched, the child lock is off and the dishwasher has power. If it still will not start, the fault is inside the machine. On this Lamona dishwasher, our engineer traced the fault to the drain pump, fitted a replacement from the van on the same visit and tested the dishwasher, and it was working properly again.'
 slug: lamona-dishwasher-wont-start
 pubDate: 2026-11-30
+updatedDate: 2026-12-24
 author: Ask Appliance Repairs Ltd
 category: Dishwashers
 tags: [Lamona dishwasher, Dishwasher won't start, Dishwasher drain pump, Dishwasher repair]
@@ -31,6 +32,16 @@ Our engineer traced the fault to the **drain pump**. Luckily, we had a replaceme
 ![The control panel of the Lamona dishwasher, with a wash programme selected on the red display](../../assets/blog/lamona-dishwasher-wont-start/lamona-dishwasher-control-panel.jpg)
 
 *The Lamona dishwasher's control panel, with a wash programme selected.*
+
+## Why is my Lamona dishwasher not turning on or starting?
+
+Look at the display first. It tells you which checks to try:
+
+- **No lights at all:** the dishwasher probably isn't getting power. Check the plug, the fuse and the socket or isolator switch.
+- **Lights on, but it won't start:** make sure the door has clicked shut, the child lock is off and no delay start is set.
+- **Lights on, door shut, and still nothing happens:** the fault is likely to be inside the machine. On the Lamona we repaired, it was the drain pump.
+
+If the power is on and the display stays blank, that also needs an engineer.
 
 ## What does a dishwasher drain pump do?
 

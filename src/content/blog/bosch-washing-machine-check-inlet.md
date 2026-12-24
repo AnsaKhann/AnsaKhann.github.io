@@ -1,10 +1,11 @@
 ---
-title: 'Bosch Washing Machine Showing “Check Inlet”? What It Means and How We Fixed It'
-seoTitle: 'Bosch “Check Inlet” (E17) Error: Causes and Fixes'
-description: 'Bosch washing machine showing “Check inlet” or E17? See what it means, the safe checks to try, and how our engineer fixed one with a new inlet valve.'
-summary: '“Check inlet” on a Bosch washing machine means it is not taking in water fast enough. Check that the tap is fully open, the inlet hose is not kinked and the hose filter is clear. If the warning comes back, the usual cause is a faulty water inlet valve, which an engineer can test and replace.'
+title: 'Bosch Washing Machine E17 or “Check Inlet” Error: What It Means and What to Check'
+seoTitle: 'Bosch Washing Machine E17 or “Check Inlet”: Causes and Fixes'
+description: 'Bosch washing machine showing E17, F17 or “Check inlet”? It is not filling fast enough. See the safe checks to try and how we fixed one with a new valve.'
+summary: 'E17, F17 and “Check inlet” on a Bosch washing machine mean it is not taking in water fast enough. Check that the tap is fully open, the inlet hose is not kinked and the hose filter is clear. If the warning comes back, the usual cause is a faulty water inlet valve, which an engineer can test and replace.'
 slug: bosch-washing-machine-check-inlet
 pubDate: 2026-11-15
+updatedDate: 2026-12-24
 author: Ask Appliance Repairs Ltd
 category: Washing Machines
 tags: [Bosch washing machine, Check inlet, E17 error, Washing machine not filling, Inlet valve, Washing machine repair]
@@ -13,7 +14,7 @@ imageAlt: Our engineer holding the faulty water inlet valve removed from a white
 faqs:
   - question: 'What does E17 or F17 mean on a Bosch washing machine?'
     answer: 'Bosch describes E17 and F17 as “water supply time exceeded”. It is the same type of fault as “Check inlet”: the machine did not take in enough water in the time allowed. The checks are the same too. Make sure the tap is fully open, the inlet hose is not kinked and the hose filter is clear.'
-  - question: 'How do I clear a Bosch “Check inlet” warning?'
+  - question: 'How do I reset a Bosch E17 or “Check inlet” error?'
     answer: 'There is no special reset. Fix the cause first: open the tap fully, straighten the inlet hose and clean the hose filter. Then switch the machine off, switch it back on and start the programme again. If the warning returns, the fault is still there and is likely inside the machine.'
   - question: 'Where is the inlet filter on a Bosch washing machine?'
     answer: 'It is a small mesh filter where the inlet hose screws onto the back of the machine. Many hoses have a second filter at the tap end. Turn the tap off and unplug the machine before you unscrew the hose, rinse the filter clean, then refit the hose firmly and check for leaks.'
@@ -30,9 +31,9 @@ We were recently called out to a Bosch washing machine that kept stopping with *
 
 This article covers how the warning works, the E17 and F17 codes some models show instead, the checks you can safely do yourself, and how we fixed it.
 
-## What does “Check inlet” mean on a Bosch washing machine?
+## What does E17 or “Check inlet” mean on a Bosch washing machine?
 
-When a wash starts, the washing machine fills with water up to a set level. It expects to reach that level within a certain time. If the water comes in too slowly, or not at all, the machine stops the programme and shows **“Check inlet”**.
+When a wash starts, the washing machine fills with water up to a set level. It expects to reach that level within a certain time. If the water comes in too slowly, or not at all, the machine stops the programme and shows **“Check inlet”**, or a code such as **E17** on some models.
 
 The warning doesn't tell you *why* the water isn't coming in. That's what the checks and diagnosis below are for.
 
@@ -103,6 +104,6 @@ If the warning comes back, stop there. The fault is likely inside the machine, a
 
 Our washing machine repairs start from **£49**, which covers the on-site fault diagnosis and labour for the approved repair. If a part such as an inlet valve is needed, we'll explain what has failed and give you a clear quote for the part before any work goes ahead. Parts are charged separately, and if we need to order one, the return visit to fit it is included.
 
-If your Bosch washing machine is slow to fill or showing “Check inlet”, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage.
+If your Bosch washing machine is slow to fill or showing “Check inlet”, call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage. See our [washing machine repair service](/washing-machine-repair/) and our [Bosch appliance repairs](/bosch-appliance-repair/) for more on what we fix.
 
 For other washing machine problems, read our guide to [what to do when a washing machine won't drain](/blog/washing-machine-not-draining/).
