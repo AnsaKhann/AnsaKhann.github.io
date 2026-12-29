@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="t1 d1">
+<title id="t1">How an RCD trips</title>
+<desc id="d1">Simplified diagram: current flows from the RCD to an appliance. When current leaks to earth, the RCD senses the difference and its switch flips off.</desc>
+<style>
+.f{font-family:Manrope,Arial,sans-serif}
+.flow{stroke-dasharray:14 12;animation:flow 1.6s linear infinite}
+.leak{stroke-dasharray:10 10;animation:flow 1.2s linear infinite}
+.sw{transform-box:fill-box;transform-origin:left center;animation:flip 8s ease-in-out infinite}
+.wire{animation:wire 8s ease-in-out infinite}
+.lk{animation:lk 8s ease-in-out infinite}
+.off{animation:off 8s ease-in-out infinite}
+@keyframes flow{to{stroke-dashoffset:-52}}
+@keyframes flip{0%,45%{transform:rotate(0)}55%,92%{transform:rotate(-38deg)}100%{transform:rotate(0)}}
+@keyframes wire{0%,45%{opacity:1}55%,92%{opacity:.2}100%{opacity:1}}
+@keyframes lk{0%,20%{opacity:0}30%,50%{opacity:1}60%,92%{opacity:0}100%{opacity:0}}
+@keyframes off{0%,50%{opacity:0}58%,92%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect width="1200" height="800" fill="#F3F7F7"/>
+<text class="f" x="600" y="70" text-anchor="middle" font-size="40" font-weight="700" fill="#01233F">How an RCD trips</text>
+<rect x="60" y="200" width="250" height="260" rx="18" fill="#01233F"/>
+<text class="f" x="185" y="250" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">RCD</text>
+<line x1="110" y1="340" x2="240" y2="340" stroke="#D5F1EF" stroke-width="10" stroke-linecap="round"/>
+<g class="sw"><line x1="110" y1="340" x2="240" y2="300" stroke="#D5F1EF" stroke-width="10" stroke-linecap="round"/></g>
+<circle cx="110" cy="340" r="10" fill="#D5F1EF"/>
+<g class="wire"><path d="M310 340H830" stroke="#01797F" stroke-width="10" fill="none"/>
+<path class="flow" d="M310 340H830" stroke="#fff" stroke-width="4" fill="none"/></g>
+<rect x="830" y="240" width="300" height="200" rx="18" fill="#fff" stroke="#01233F" stroke-width="5"/>
+<text class="f" x="980" y="355" text-anchor="middle" font-size="32" font-weight="700" fill="#01233F">Appliance</text>
+<text class="f" x="570" y="320" text-anchor="middle" font-size="24" fill="#4C6778">Current in</text>
+<g class="lk"><path d="M980 440V620H420" stroke="#C0392B" stroke-width="8" fill="none"/>
+<path class="leak" d="M980 440V620H420" stroke="#fff" stroke-width="3" fill="none"/>
+<text class="f" x="700" y="600" text-anchor="middle" font-size="24" font-weight="700" fill="#C0392B">Fault: current leaks to earth</text></g>
+<g><path d="M420 620H340" stroke="#4C6778" stroke-width="8"/><path d="M340 600V640M320 608V632M300 616V624" stroke="#4C6778" stroke-width="6" stroke-linecap="round"/></g>
+<text class="f" x="250" y="700" text-anchor="middle" font-size="24" fill="#4C6778">Earth</text>
+<rect x="60" y="500" width="250" height="60" rx="30" fill="#D5F1EF"/>
+<text class="f" x="185" y="540" text-anchor="middle" font-size="24" font-weight="700" fill="#01233F">Power on</text>
+<g class="off"><rect x="60" y="500" width="250" height="60" rx="30" fill="#01233F"/>
+<text class="f" x="185" y="540" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">Tripped: off</text></g>
+<text class="f" x="600" y="760" text-anchor="middle" font-size="24" fill="#01233F">A leak means a fault to find, not a trip to keep resetting.</text>
+</svg>

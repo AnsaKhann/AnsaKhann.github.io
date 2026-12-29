@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img" aria-labelledby="t2 d2">
+<title id="t2">Find the tripping appliance</title>
+<desc id="d2">Four steps: switch everything off and unplug, reset once, plug appliances back in one at a time, stop using the one that trips.</desc>
+<rect width="720" height="900" fill="#F3F7F7"/>
+<text font-family="Manrope, Arial, sans-serif" x="360" y="64" text-anchor="middle" font-size="34" font-weight="700" fill="#01233F">Find the tripping appliance</text>
+<g font-family="Manrope, Arial, sans-serif">
+<rect x="50" y="110" width="620" height="150" rx="18" fill="#fff" stroke="#01233F" stroke-width="3"/>
+<circle cx="110" cy="185" r="32" fill="#01233F"/><text x="110" y="196" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">1</text>
+<text x="165" y="178" font-size="28" font-weight="700" fill="#01233F">Switch off and unplug</text><text x="165" y="216" font-size="22" fill="#4C6778">Unplug the appliances on the circuit</text>
+<rect x="50" y="290" width="620" height="150" rx="18" fill="#fff" stroke="#01233F" stroke-width="3"/>
+<circle cx="110" cy="365" r="32" fill="#01233F"/><text x="110" y="376" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">2</text>
+<text x="165" y="358" font-size="28" font-weight="700" fill="#01233F">Reset the RCD once</text><text x="165" y="396" font-size="22" fill="#4C6778">If it will not reset, call an electrician</text>
+<rect x="50" y="470" width="620" height="150" rx="18" fill="#fff" stroke="#01233F" stroke-width="3"/>
+<circle cx="110" cy="545" r="32" fill="#01233F"/><text x="110" y="556" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">3</text>
+<text x="165" y="538" font-size="28" font-weight="700" fill="#01233F">Plug in one at a time</text><text x="165" y="576" font-size="22" fill="#4C6778">Wait and watch after each one</text>
+<rect x="50" y="650" width="620" height="150" rx="18" fill="#D5F1EF" stroke="#01797F" stroke-width="3"/>
+<circle cx="110" cy="725" r="32" fill="#01797F"/><text x="110" y="736" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">4</text>
+<text x="165" y="718" font-size="28" font-weight="700" fill="#01233F">It trips? Stop using it</text><text x="165" y="756" font-size="22" fill="#4C6778">Unplug it and get it checked</text>
+<g stroke="#01797F" stroke-width="5" fill="none" stroke-linecap="round"><path d="M360 266v18M360 446v18M360 626v18"/></g>
+<text x="360" y="855" text-anchor="middle" font-size="20" fill="#4C6778">Never hold the RCD switch up or bypass it.</text>
+</g>
+</svg>

@@ -386,8 +386,8 @@
         "/blog/commercial-dishwasher-tripping-electrics/"
       ],
       "plannedDate": "2026-12-29",
-      "status": "unpublished",
-      "publishedDate": null,
+      "status": "published",
+      "publishedDate": "2026-12-29",
       "media": [
         {
           "role": "hero",
@@ -408,7 +408,7 @@
           "format": "animated SVG (CSS or SMIL animation, no scripts)",
           "file": "public/images/blog/appliance-keeps-tripping-electrics/how-an-rcd-trips.svg",
           "brief": "Animated circuit: current flows to the appliance, a fault leaks current to earth and the RCD switch flips off",
-          "status": "to-create-on-publish"
+          "status": "created"
         },
         {
           "role": "inline",
@@ -416,10 +416,10 @@
           "format": "SVG",
           "file": "public/images/blog/appliance-keeps-tripping-electrics/find-the-tripping-appliance.svg",
           "brief": "Step diagram: switch everything off, reset, plug appliances back in one at a time",
-          "status": "to-create-on-publish"
+          "status": "created"
         }
       ],
-      "url": null
+      "url": "https://askappliancerepairs.com/blog/appliance-keeps-tripping-electrics/"
     },
     {
       "order": 7,
