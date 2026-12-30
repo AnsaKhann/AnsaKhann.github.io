@@ -440,8 +440,8 @@
         "/blog/bosch-dishwasher-e31-00/"
       ],
       "plannedDate": "2026-12-30",
-      "status": "unpublished",
-      "publishedDate": null,
+      "status": "published",
+      "publishedDate": "2026-12-30",
       "media": [
         {
           "role": "hero",
@@ -462,7 +462,7 @@
           "format": "animated SVG (CSS or SMIL animation, no scripts)",
           "file": "public/images/blog/dishwasher-not-cleaning-properly/dishwasher-spray-arms.svg",
           "brief": "Animated spray arms turning, with a blocked jet stopping one spray",
-          "status": "to-create-on-publish"
+          "status": "created"
         },
         {
           "role": "inline",
@@ -470,10 +470,10 @@
           "format": "SVG",
           "file": "public/images/blog/dishwasher-not-cleaning-properly/dishwasher-loading-guide.svg",
           "brief": "Diagram of good loading: plates, bowls and glasses facing the spray arms",
-          "status": "to-create-on-publish"
+          "status": "created"
         }
       ],
-      "url": null
+      "url": "https://askappliancerepairs.com/blog/dishwasher-not-cleaning-properly/"
     },
     {
       "order": 8,

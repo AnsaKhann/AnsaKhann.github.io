@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img">
+<title>Good dishwasher loading</title>
+<desc>Simplified diagram: cups and glasses in the upper basket, plates and bowls in the lower basket, all facing the spray arms.</desc>
+<rect width="720" height="900" fill="#F3F7F7"/>
+<text x="360" y="75" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="32" font-weight="700" fill="#01233F">Load so dirt faces the spray</text>
+<rect x="60" y="120" width="600" height="670" rx="28" fill="#fff" stroke="#01233F" stroke-width="6"/>
+<text x="90" y="170" font-family="Manrope, Arial, sans-serif" font-size="24" font-weight="700" fill="#01797F">Upper basket: cups, glasses</text>
+<g fill="#D5F1EF" stroke="#01797F" stroke-width="4"><path d="M120 210h70l-8 90h-54z"/><path d="M250 210h70l-8 90h-54z"/><path d="M380 210h70l-8 90h-54z"/><path d="M510 210h70l-8 90h-54z"/></g>
+<line x1="90" y1="330" x2="630" y2="330" stroke="#4C6778" stroke-width="5"/>
+<rect x="150" y="360" width="420" height="22" rx="11" fill="#01797F"/><circle cx="360" cy="371" r="20" fill="#01233F"/>
+<g fill="#01797F"><path d="M240 410l-10 28h20z"/><path d="M360 410l-10 28h20z"/><path d="M480 410l-10 28h20z"/></g>
+<text x="90" y="490" font-family="Manrope, Arial, sans-serif" font-size="24" font-weight="700" fill="#01797F">Lower basket: plates, bowls, pans</text>
+<g fill="none" stroke="#01233F" stroke-width="6"><path d="M130 530 L170 700"/><path d="M200 530 L240 700"/><path d="M270 530 L310 700"/></g>
+<path d="M400 700q20 40 90 40t90-40z" fill="#D5F1EF" stroke="#01797F" stroke-width="4"/>
+<line x1="90" y1="750" x2="630" y2="750" stroke="#4C6778" stroke-width="5"/>
+<rect x="60" y="815" width="600" height="56" rx="14" fill="#D5F1EF"/>
+<text x="360" y="852" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="24" fill="#01233F">Space between items, dirty side inwards</text>
+</svg>

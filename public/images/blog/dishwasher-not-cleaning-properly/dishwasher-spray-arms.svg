@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img">
+<title>Dishwasher spray arms</title>
+<desc>Simplified diagram of two spray arms turning. The lower arm has a blocked jet, so one spray is missing.</desc>
+<style>
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 8s linear infinite}
+.spin2{transform-box:fill-box;transform-origin:center;animation:spin 8s linear infinite reverse}
+.drop{animation:pulse 2s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<rect width="720" height="900" fill="#F3F7F7"/>
+<rect x="60" y="130" width="600" height="650" rx="28" fill="#fff" stroke="#01233F" stroke-width="6"/>
+<text x="360" y="85" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="32" font-weight="700" fill="#01233F">Spray arms at work</text>
+<g class="spin"><rect x="170" y="290" width="380" height="36" rx="18" fill="#01797F"/><circle cx="360" cy="308" r="26" fill="#01233F"/></g>
+<g class="drop" fill="#01797F"><circle cx="210" cy="230" r="10"/><circle cx="270" cy="210" r="10"/><circle cx="450" cy="210" r="10"/><circle cx="510" cy="230" r="10"/></g>
+<g class="spin2"><rect x="170" y="580" width="380" height="36" rx="18" fill="#01797F"/><circle cx="360" cy="598" r="26" fill="#01233F"/><circle cx="200" cy="598" r="14" fill="#4C6778"/></g>
+<g class="drop" fill="#01797F"><circle cx="280" cy="510" r="10"/><circle cx="360" cy="490" r="10"/><circle cx="440" cy="510" r="10"/></g>
+<circle cx="200" cy="505" r="14" fill="none" stroke="#4C6778" stroke-width="4" stroke-dasharray="6 6"/>
+<path d="M186 491 L214 519 M214 491 L186 519" stroke="#4C6778" stroke-width="5"/>
+<rect x="60" y="810" width="600" height="56" rx="14" fill="#D5F1EF"/>
+<text x="360" y="847" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-size="24" fill="#01233F">Blocked jet: no spray reaches that spot</text>
+</svg>
