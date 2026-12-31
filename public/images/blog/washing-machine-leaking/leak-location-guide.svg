@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img" font-family="Manrope, Arial, sans-serif">
+  <title>Where the water appears and what it usually points to</title>
+  <desc>Four rows pairing where water appears (front, underneath, behind, door) with the usual things to check.</desc>
+  <rect width="720" height="900" fill="#F3F7F7"/>
+  <rect x="0" y="0" width="720" height="130" fill="#01233F"/>
+  <text x="360" y="62" text-anchor="middle" font-size="32" font-weight="700" fill="#FFFFFF">Where is the water?</text>
+  <text x="360" y="100" text-anchor="middle" font-size="22" fill="#D5F1EF">What it usually points to</text>
+  <g font-size="26" font-weight="700" fill="#01233F">
+    <rect x="40" y="170" width="640" height="150" rx="16" fill="#FFFFFF" stroke="#01797F" stroke-width="4"/>
+    <text x="70" y="220">Around the door</text>
+    <text x="70" y="262" font-size="22" font-weight="400" fill="#4C6778">Check the seal for fluff or trapped</text>
+    <text x="70" y="294" font-size="22" font-weight="400" fill="#4C6778">clothes. Use less detergent.</text>
+    <rect x="40" y="345" width="640" height="150" rx="16" fill="#FFFFFF" stroke="#01797F" stroke-width="4"/>
+    <text x="70" y="395">Bottom front corner</text>
+    <text x="70" y="437" font-size="22" font-weight="400" fill="#4C6778">Check the pump filter is screwed</text>
+    <text x="70" y="469" font-size="22" font-weight="400" fill="#4C6778">in firmly and its seal is clean.</text>
+    <rect x="40" y="520" width="640" height="150" rx="16" fill="#FFFFFF" stroke="#01797F" stroke-width="4"/>
+    <text x="70" y="570">At the back</text>
+    <text x="70" y="612" font-size="22" font-weight="400" fill="#4C6778">Check the fill and waste hoses are</text>
+    <text x="70" y="644" font-size="22" font-weight="400" fill="#4C6778">tight at the tap and waste outlet.</text>
+    <rect x="40" y="695" width="640" height="150" rx="16" fill="#D5F1EF" stroke="#01233F" stroke-width="4"/>
+    <text x="70" y="745">Underneath, still leaking</text>
+    <text x="70" y="787" font-size="22" font-weight="400" fill="#01233F">Likely internal. Stop using it and</text>
+    <text x="70" y="819" font-size="22" font-weight="400" fill="#01233F">call an engineer.</text>
+  </g>
+</svg>

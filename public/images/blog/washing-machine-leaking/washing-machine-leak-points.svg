@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img" font-family="Manrope, Arial, sans-serif">
+  <title>Common washing machine leak points</title>
+  <desc>A simplified washing machine outline with animated drips at the door seal, the pump filter flap at the bottom front and the hoses at the back.</desc>
+  <style>
+    .drip { animation: fall 3s ease-in infinite; opacity: 0; }
+    .d2 { animation-delay: 1s; }
+    .d3 { animation-delay: 2s; }
+    .pulse { animation: pulse 3s ease-in-out infinite; }
+    @keyframes fall { 0% { opacity: 0; transform: translateY(0); } 15% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; transform: translateY(60px); } }
+    @keyframes pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .drip { opacity: 1; } }
+  </style>
+  <rect width="720" height="900" fill="#F3F7F7"/>
+  <text x="360" y="60" text-anchor="middle" font-size="30" font-weight="700" fill="#01233F">Where washing machines leak</text>
+  <rect x="190" y="110" width="340" height="520" rx="24" fill="#FFFFFF" stroke="#01233F" stroke-width="6"/>
+  <rect x="190" y="110" width="340" height="80" rx="24" fill="#D5F1EF" stroke="#01233F" stroke-width="6"/>
+  <rect x="215" y="130" width="110" height="38" rx="8" fill="#FFFFFF" stroke="#01797F" stroke-width="4"/>
+  <circle cx="360" cy="380" r="115" fill="#D5F1EF" stroke="#01233F" stroke-width="6"/>
+  <circle cx="360" cy="380" r="85" fill="#FFFFFF" stroke="#4C6778" stroke-width="4"/>
+  <circle cx="360" cy="380" r="115" fill="none" stroke="#01797F" stroke-width="8" class="pulse"/>
+  <rect x="270" y="565" width="180" height="42" rx="8" fill="#F3F7F7" stroke="#01797F" stroke-width="4" class="pulse"/>
+  <path d="M530 200 H600 V540" fill="none" stroke="#4C6778" stroke-width="10" stroke-linecap="round" stroke-dasharray="4 14"/>
+  <rect x="598" y="180" width="14" height="40" rx="4" fill="#01233F"/>
+  <rect x="598" y="520" width="14" height="40" rx="4" fill="#01233F"/>
+  <g fill="#01797F">
+    <path class="drip" d="M300 500 q-10 18 0 24 q10 -6 0 -24z"/>
+    <path class="drip d2" d="M420 500 q-10 18 0 24 q10 -6 0 -24z"/>
+    <path class="drip d3" d="M360 500 q-10 18 0 24 q10 -6 0 -24z"/>
+    <path class="drip" d="M330 610 q-10 18 0 24 q10 -6 0 -24z"/>
+    <path class="drip d2" d="M390 610 q-10 18 0 24 q10 -6 0 -24z"/>
+    <path class="drip d3" d="M605 565 q-10 18 0 24 q10 -6 0 -24z"/>
+    <path class="drip d2" d="M605 600 q-10 18 0 24 q10 -6 0 -24z"/>
+  </g>
+  <g stroke="#4C6778" stroke-width="3"><path d="M135 380 H245"/><path d="M150 586 H268"/></g>
+  <text x="30" y="372" font-size="22" font-weight="700" fill="#01233F">Door seal</text>
+  <text x="30" y="578" font-size="22" font-weight="700" fill="#01233F">Pump filter</text>
+  <text x="690" y="165" text-anchor="end" font-size="22" font-weight="700" fill="#01233F">Hoses at back</text>
+  <text x="360" y="780" text-anchor="middle" font-size="22" font-weight="700" fill="#01233F">Switch off and unplug first</text>
+  <text x="360" y="820" text-anchor="middle" font-size="18" fill="#4C6778">Simplified diagram, not a real model</text>
+</svg>

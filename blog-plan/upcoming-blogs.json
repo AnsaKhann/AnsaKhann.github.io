@@ -495,8 +495,8 @@
         "/blog/washing-machine-not-draining/"
       ],
       "plannedDate": "2026-12-31",
-      "status": "unpublished",
-      "publishedDate": null,
+      "status": "published",
+      "publishedDate": "2026-12-31",
       "media": [
         {
           "role": "hero",
@@ -517,7 +517,7 @@
           "format": "animated SVG (CSS or SMIL animation, no scripts)",
           "file": "public/images/blog/washing-machine-leaking/washing-machine-leak-points.svg",
           "brief": "Animated washing machine outline with drips appearing at the door seal, pump filter and hoses",
-          "status": "to-create-on-publish"
+          "status": "created"
         },
         {
           "role": "inline",
@@ -525,10 +525,10 @@
           "format": "SVG",
           "file": "public/images/blog/washing-machine-leaking/leak-location-guide.svg",
           "brief": "Diagram: where the water appears and what it usually points to",
-          "status": "to-create-on-publish"
+          "status": "created"
         }
       ],
-      "url": null
+      "url": "https://askappliancerepairs.com/blog/washing-machine-leaking/"
     },
     {
       "order": 9,
