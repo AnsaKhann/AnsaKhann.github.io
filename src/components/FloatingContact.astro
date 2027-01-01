@@ -4,6 +4,16 @@ import { businessInfo } from '../content/site';
 
 <div class="floating-contact" aria-label="Quick contact actions">
   <a
+    href={`tel:${businessInfo.phone}`}
+    class="floating-btn floating-btn--call"
+    aria-label={`Call now on ${businessInfo.phoneFormatted}`}
+  >
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.053 15.053 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1.01A11.36 11.36 0 0 1 8.57 3.9c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.52c0-.55-.45-1-.99-1z"/>
+    </svg>
+    <span class="floating-btn__text">Call Now</span>
+  </a>
+  <a
     href={businessInfo.whatsappUrl}
     target="_blank"
     rel="noopener noreferrer"
@@ -31,6 +41,7 @@ import { businessInfo } from '../content/site';
   .floating-btn {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: var(--space-2);
     padding: var(--space-3) var(--space-5);
     border-radius: var(--radius-full);
@@ -44,6 +55,11 @@ import { businessInfo } from '../content/site';
   .floating-btn:hover {
     transform: translateY(-2px);
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+  }
+
+  .floating-btn--call {
+    background-color: var(--color-brand-teal);
+    color: var(--color-white);
   }
 
   .floating-btn--whatsapp {
@@ -60,7 +76,6 @@ import { businessInfo } from '../content/site';
       border-radius: var(--radius-full);
       width: 48px;
       height: 48px;
-      justify-content: center;
     }
   }
 </style>

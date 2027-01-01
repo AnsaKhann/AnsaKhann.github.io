@@ -158,7 +158,7 @@ export const footerContent: FooterContent = {
   brandsTitle: "Appliance Brands We Repair",
   registrationNotice: "Ask Appliance Repairs Ltd is registered in England & Wales (Company No. 16560507).",
   disclaimer: "All quotes provided upfront after comprehensive diagnostic inspection. Starting from £49. Parts charged separately where required.",
-  copyright: "© 2026 Ask Appliance Repairs Ltd. All rights reserved.",
+  copyright: "© 2027 Ask Appliance Repairs Ltd. All rights reserved.",
   facebookLinkText: "Follow us on Facebook",
   instagramLinkText: "Follow us on Instagram",
   tiktokLinkText: "Watch us on TikTok",
