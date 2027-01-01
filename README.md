@@ -42,7 +42,7 @@ seoTitle: 'Optional shorter title for search results'
 description: 'One or two sentences used for the summary, meta description and RSS feed.'
 pubDate: 2026-10-15
 updatedDate: 2026-11-01 # optional
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [Washing machine repair, DIY checks]
 image: ../../assets/blog/<post-name>/hero.jpg # optional, relative to the Markdown file
@@ -53,7 +53,7 @@ draft: false # posts default to drafts and are not published
 
 Put a post's photos in `src/assets/blog/<post-name>/` and add them in the body with `![Description](../../assets/blog/<post-name>/photo.webp)`. Astro resizes and compresses them at build time. A line in italics straight after a photo is styled as its caption.
 
-Published posts are added automatically to `/blog`, `/rss.xml`, `/sitemap.xml` and `/llms.txt`. The schema in `src/lib/blog-schema.ts` fails the build on missing fields or duplicate slugs. Pushing to `main` deploys the site.
+Published posts are added automatically to `/blog`, `/rss.xml`, `/sitemap.xml` and `/llms.txt`. Sitemap dates come from git history. After each deployment, `scripts/indexnow.mjs` tells Bing and other IndexNow search engines (not Google) which posts changed. To credit an engineer, set `author` to a name listed in `src/content/engineers.ts`. The schema in `src/lib/blog-schema.ts` fails the build on missing fields or duplicate slugs. Pushing to `main` deploys the site.
 
 Review excerpts and counts are maintained manually. Check the original profiles before updating them; Google’s overall rating is separate from the selected five-star reviews. The “nearly 5,000 happy customers” milestone was supplied by the business owner.
 
