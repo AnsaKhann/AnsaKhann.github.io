@@ -6,7 +6,7 @@ summary: 'A washing machine that will not drain usually has a blocked pump filte
 slug: washing-machine-not-draining
 pubDate: 2026-10-15
 updatedDate: 2026-11-15
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [Washing machine repair, Drainage faults, DIY checks]
 faqs:

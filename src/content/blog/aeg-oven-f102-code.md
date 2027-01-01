@@ -5,7 +5,7 @@ description: 'F102 on an AEG oven means the door isn’t fully shut or its lock 
 summary: 'F102 often shows up when you try to start pyrolytic cleaning. Close the door, reset the power, and don’t force anything. Here’s the full process.'
 slug: aeg-oven-f102-code
 pubDate: 2026-11-19
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Cookers & Ovens
 tags: [aeg, oven, error codes, f102, pyrolytic cleaning]
 image: ../../assets/blog/aeg-oven-f102-code/aeg-oven-f102-code-hero.jpg

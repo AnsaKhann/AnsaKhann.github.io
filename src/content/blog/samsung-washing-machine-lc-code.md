@@ -5,7 +5,7 @@ description: 'LC or LC1 on a Samsung washing machine means it has sensed a leak 
 summary: 'LC and LC1 mean a Samsung washing machine is losing water. Sometimes it’s a real leak, and sometimes the drain hose has just dropped. Here’s how to tell.'
 slug: samsung-washing-machine-lc-code
 pubDate: 2026-11-23
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [samsung, washing machine, error codes, lc, leak]
 image: ../../assets/blog/samsung-washing-machine-lc-code/samsung-washing-machine-lc-code-hero.jpg
@@ -92,4 +92,4 @@ We trace leaks in washing machines at home, across West London, Slough, Surrey a
 
 [Book a repair](/#contact) online or call [07340 002079](tel:+447340002079), 8am to 8pm every day. You can [check your postcode](/#coverage) on our homepage. Find out more about [washing machine repairs](/washing-machine-repair/) and [Samsung repairs](/samsung-appliance-repair/).
 
-If the leak has tripped your electrics, read [what to do when an appliance trips the electrics](/blog/appliance-keeps-tripping-electrics/) before you touch the switch again. And if the drum is overfilling, that’s a different code: see [Samsung OC](/blog/samsung-washing-machine-oc-code/).
+If the leak has tripped your electrics, read [what to do when an appliance trips the electrics](/blog/appliance-keeps-tripping-electrics/) before you touch the switch again. And if the drum is overfilling, that’s a different code: see [Samsung OC](/blog/samsung-washing-machine-oc-code/). If you can’t tell where the water’s coming from, our guide to a [leaking washing machine](/blog/washing-machine-leaking/) will help you find it.

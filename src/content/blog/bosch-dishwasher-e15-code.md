@@ -5,7 +5,7 @@ description: 'E15 on a Bosch dishwasher means its leak protection has tripped. W
 summary: 'E15 means there’s water in the base of your Bosch dishwasher, so it has shut itself down. Here’s how to make it safe and look for the cause.'
 slug: bosch-dishwasher-e15-code
 pubDate: 2026-12-04
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [bosch, dishwasher, error codes, e15, leak]
 image: ../../assets/blog/bosch-dishwasher-e15-code/bosch-dishwasher-e15-code-hero.jpg

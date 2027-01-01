@@ -5,7 +5,7 @@ description: 'E3, E311, E312 or E313 on an AEG induction hob means it’s gettin
 summary: 'E3 is an electrical supply code, and one to take seriously. Don’t use the hob until an electrician has checked how it’s connected.'
 slug: aeg-hob-e3-code
 pubDate: 2026-12-02
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Cookers & Ovens
 tags: [aeg, hob, error codes, e3, installation]
 image: ../../assets/blog/aeg-hob-e3-code/aeg-hob-e3-code-hero.jpg

@@ -5,7 +5,7 @@ description: 'LE on an LG washing machine means the motor is locked or overloade
 summary: 'LE means the motor tried to turn the drum and couldn’t. Give it half an hour, take some washing out and try again. If it returns, stop there.'
 slug: lg-washing-machine-le-code
 pubDate: 2026-11-25
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [lg, washing machine, error codes, le, motor]
 image: ../../assets/blog/lg-washing-machine-le-code/lg-washing-machine-le-code-hero.jpg

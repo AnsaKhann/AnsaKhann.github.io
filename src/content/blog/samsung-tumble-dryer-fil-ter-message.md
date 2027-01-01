@@ -5,7 +5,7 @@ description: 'FIL then tEr on a Samsung tumble dryer spells filter. It wants its
 summary: 'FIL and tEr is one message split in two: FILTER. It means your Samsung dryer wants its heat exchanger cleaned, not just the lint filter in the door.'
 slug: samsung-tumble-dryer-fil-ter-message
 pubDate: 2026-11-22
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Tumble Dryers
 tags: [samsung, tumble dryer, heat exchanger, filter, maintenance]
 image: ../../assets/blog/samsung-tumble-dryer-fil-ter-message/samsung-tumble-dryer-fil-ter-message-hero.jpg

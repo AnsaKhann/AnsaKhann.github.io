@@ -5,7 +5,7 @@ description: 'IE on an LG washing machine means inlet error: it can’t fill in 
 summary: 'IE stands for inlet error. Your LG is waiting for water that isn’t arriving. Four quick checks will find the cause in most kitchens.'
 slug: lg-washing-machine-ie-code
 pubDate: 2026-10-26
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [lg, washing machine, error codes, ie, water supply]
 image: ../../assets/blog/lg-washing-machine-ie-code/lg-washing-machine-ie-code-hero.jpg

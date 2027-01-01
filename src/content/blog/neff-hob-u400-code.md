@@ -5,7 +5,7 @@ description: 'U400 (or E9011) on a Neff hob means it’s been connected to the e
 summary: 'U400 means the hob’s electrical connection is wrong. It often appears right after fitting. Switch it off at the wall and get the installer back.'
 slug: neff-hob-u400-code
 pubDate: 2026-11-20
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Cookers & Ovens
 tags: [neff, hob, error codes, u400, installation]
 image: ../../assets/blog/neff-hob-u400-code/neff-hob-u400-code-hero.jpg
@@ -97,4 +97,4 @@ If the wiring has been checked and U400 is still showing, we can test the hob. O
 
 Call [07340 002079](tel:+447340002079) or [book a repair](/#contact), 8am to 8pm, any day. We cover West London, Slough, Surrey and nearby areas. [Check your postcode](/#coverage), or see our [Neff appliance repairs](/neff-appliance-repair/) and [oven repairs](/oven-repair/).
 
-If the hob is tripping the electrics too, stop and read [how to deal with an appliance that keeps tripping them](/blog/appliance-keeps-tripping-electrics/).
+If the hob is tripping the electrics too, stop and read [how to deal with an appliance that keeps tripping them](/blog/appliance-keeps-tripping-electrics/). AEG hobs show [E3](/blog/aeg-hob-e3-code/) for an electrical supply problem.

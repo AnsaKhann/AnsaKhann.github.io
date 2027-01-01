@@ -5,7 +5,7 @@ description: 'E12 on a Siemens dishwasher means the heating element is dirty or 
 summary: 'E12 is a cleaning job before it’s a repair job. Limescale or grease has coated the heater. Here’s how to clean it and stop it happening again.'
 slug: siemens-dishwasher-e12-code
 pubDate: 2026-11-04
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [siemens, dishwasher, error codes, e12, limescale]
 image: ../../assets/blog/siemens-dishwasher-e12-code/siemens-dishwasher-e12-code-hero.jpg

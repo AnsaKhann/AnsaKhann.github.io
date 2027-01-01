@@ -5,7 +5,7 @@ description: 'E:01 on a Beko dishwasher means it’s overfilled or leaking. Turn
 summary: 'E:01 is Beko’s overflow warning. The dishwasher is pumping to protect your kitchen. Close the tap first, then find out where the water came from.'
 slug: beko-dishwasher-e01-code
 pubDate: 2026-10-17
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [beko, dishwasher, error codes, e01, leaking]
 image: ../../assets/blog/beko-dishwasher-e01-code/beko-dishwasher-e01-code-hero.jpg

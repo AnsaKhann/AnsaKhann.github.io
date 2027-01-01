@@ -6,7 +6,7 @@ summary: 'E17, F17 and “Check inlet” on a Bosch washing machine mean it is n
 slug: bosch-washing-machine-check-inlet
 pubDate: 2026-11-15
 updatedDate: 2026-12-24
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [Bosch washing machine, Check inlet, E17 error, Washing machine not filling, Inlet valve, Washing machine repair]
 image: ../../assets/blog/bosch-washing-machine-check-inlet/faulty-inlet-valve-bosch-washing-machine.jpg

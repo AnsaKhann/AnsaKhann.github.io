@@ -5,7 +5,7 @@ description: 'E3 on a Hoover washer dryer means the water isn’t draining. No d
 summary: 'E3, or three flashes with a pause, means your Hoover can’t empty. It also explains why it won’t dry. Here’s what to check first.'
 slug: hoover-washer-dryer-e3-code
 pubDate: 2026-10-25
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [hoover, washer dryer, error codes, e3, not draining]
 image: ../../assets/blog/hoover-washer-dryer-e3-code/hoover-washer-dryer-e3-code-hero.jpg

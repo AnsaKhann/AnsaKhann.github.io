@@ -5,7 +5,7 @@ description: 'EH0 (or EHO) on an AEG washing machine is about your electricity, 
 summary: 'EH0 means the machine doesn’t like the power it’s getting. Test the socket first. The answer may be an extension lead, not the washing machine.'
 slug: aeg-washing-machine-eh0-code
 pubDate: 2026-10-27
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [aeg, washing machine, error codes, eh0, power supply]
 image: ../../assets/blog/aeg-washing-machine-eh0-code/aeg-washing-machine-eh0-code-hero.jpg

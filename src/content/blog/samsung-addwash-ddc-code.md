@@ -5,7 +5,7 @@ description: 'DDC on a Samsung AddWash machine means the small Add Door was open
 summary: 'DDC is about the little Add Door on Samsung AddWash machines, not the main one. It’s usually quick to clear. Here’s how, and what to do if it won’t.'
 slug: samsung-addwash-ddc-code
 pubDate: 2026-10-30
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [samsung, addwash, error codes, ddc, door]
 image: ../../assets/blog/samsung-addwash-ddc-code/samsung-addwash-ddc-code-hero.jpg

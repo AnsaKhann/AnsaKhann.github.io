@@ -6,7 +6,7 @@ summary: 'If your dishwasher does nothing when you select a wash programme, firs
 slug: lamona-dishwasher-wont-start
 pubDate: 2026-11-30
 updatedDate: 2026-12-24
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [Lamona dishwasher, Dishwasher won't start, Dishwasher drain pump, Dishwasher repair]
 image: ../../assets/blog/lamona-dishwasher-wont-start/inside-base-of-lamona-dishwasher.jpg

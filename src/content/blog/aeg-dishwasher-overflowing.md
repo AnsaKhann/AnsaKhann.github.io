@@ -6,7 +6,7 @@ summary: 'A dishwasher that keeps overflowing is usually filling past its normal
 slug: aeg-dishwasher-overflowing
 pubDate: 2026-11-13
 updatedDate: 2026-11-15
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [Dishwasher repair, Dishwasher overflowing, AEG, Pressure hose, Flood protection]
 image: ../../assets/blog/aeg-dishwasher-overflowing/aeg-dishwasher-overflowing.jpg

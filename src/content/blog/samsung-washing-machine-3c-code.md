@@ -5,7 +5,7 @@ description: '3C on a Samsung washing machine points to the motor or what drives
 summary: '3C (or 3E) is Samsung’s motor code. It doesn’t always mean a new motor. Here’s what to rule out at home and what an engineer checks.'
 slug: samsung-washing-machine-3c-code
 pubDate: 2026-12-06
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [samsung, washing machine, error codes, 3c, motor]
 image: ../../assets/blog/samsung-washing-machine-3c-code/samsung-washing-machine-3c-code-hero.jpg
@@ -92,4 +92,4 @@ We’ll test the motor circuit at your home and tell you plainly what’s failed
 
 Call [07340 002079](tel:+447340002079), 8am to 8pm any day, or [book a repair](/#contact) online. We work across West London, Slough, Surrey and nearby areas, and the homepage lets you [check your postcode](/#coverage). Here’s more on our [washing machine repairs](/washing-machine-repair/) and [Samsung repairs](/samsung-appliance-repair/).
 
-A drum that shakes but does turn is more likely to be a [Samsung Ub code](/blog/samsung-washing-machine-ub-code/). For a machine that does have brushes, read about a [Bosch that wouldn’t spin](/blog/bosch-washing-machine-wont-spin-motor-brushes/).
+A drum that shakes but does turn is more likely to be a [Samsung Ub code](/blog/samsung-washing-machine-ub-code/). For a machine that does have brushes, read about a [Bosch that wouldn’t spin](/blog/bosch-washing-machine-wont-spin-motor-brushes/). On an LG, a motor that can’t turn the drum shows as [LE](/blog/lg-washing-machine-le-code/).

@@ -5,7 +5,7 @@ description: 'E16 on a Bosch washing machine means the door hasn’t locked. Fre
 summary: 'E16 stops your Bosch from starting because it can’t lock the door. It’s often a trapped sleeve or a drum that’s too full. Here’s what to try.'
 slug: bosch-washing-machine-e16-code
 pubDate: 2026-11-21
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [bosch, washing machine, error codes, e16, door lock]
 image: ../../assets/blog/bosch-washing-machine-e16-code/bosch-washing-machine-e16-code-hero.jpg

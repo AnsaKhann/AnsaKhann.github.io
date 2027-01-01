@@ -54,7 +54,7 @@ description: '<155 characters or fewer>'
 summary: '<a direct 2 to 4 sentence answer to the main question>'
 slug: <slug>
 pubDate: <today, YYYY-MM-DD>
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: <category from the plan>
 tags: [<3 to 5 tags>]
 image: ../../assets/blog/<slug>/<slug>-hero.jpg

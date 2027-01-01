@@ -5,7 +5,7 @@ description: 'LC on a Samsung dishwasher means it has found water where it shoul
 summary: 'LC is the leak code on Samsung dishwashers. It isn’t one to reset and ignore. Here’s what to do in the first five minutes, and what you can check after.'
 slug: samsung-dishwasher-lc-code
 pubDate: 2026-12-14
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [samsung, dishwasher, error codes, lc, leak]
 image: ../../assets/blog/samsung-dishwasher-lc-code/samsung-dishwasher-lc-code-hero.jpg

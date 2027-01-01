@@ -5,7 +5,7 @@ description: 'E24 on a Bosch dishwasher means the waste water can’t get away. 
 summary: 'With E24, the water in your Bosch dishwasher has nowhere to go. The hose, the sink connection and one small white cover are the things to check.'
 slug: bosch-dishwasher-e24-code
 pubDate: 2026-12-12
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [bosch, dishwasher, error codes, e24, not draining]
 image: ../../assets/blog/bosch-dishwasher-e24-code/bosch-dishwasher-e24-code-hero.jpg
@@ -108,4 +108,4 @@ If the hose, the sink and the cover are all fine, we’ll test the pump. Repairs
 
 [Book a repair](/#contact), or call [07340 002079](tel:+447340002079) from 8am to 8pm, any day. We cover West London, Slough, Surrey and nearby areas. [Check your postcode](/#coverage) or read about our [dishwasher repairs](/dishwasher-repair/) and [Bosch repairs](/bosch-appliance-repair/).
 
-Not a Bosch? Our general guide to a [dishwasher that won’t drain](/blog/dishwasher-not-draining/) applies to any make. If it’s E15 you’re seeing, the water’s in the base, so read [what E15 means](/blog/bosch-dishwasher-e15-code/).
+Not a Bosch? Our general guide to a [dishwasher that won’t drain](/blog/dishwasher-not-draining/) applies to any make. If it’s E15 you’re seeing, the water’s in the base, so read [what E15 means](/blog/bosch-dishwasher-e15-code/). On a Neff, [E22](/blog/neff-dishwasher-e22-code/) means the filters need cleaning.

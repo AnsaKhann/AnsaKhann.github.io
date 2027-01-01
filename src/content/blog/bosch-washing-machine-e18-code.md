@@ -5,7 +5,7 @@ description: 'E18 on a Bosch washing machine means the water can’t drain. How 
 summary: 'E18 is Bosch’s drain code. The cause is usually a blocked pump or a kinked hose. Here’s how to clear both, with a one-litre test to finish.'
 slug: bosch-washing-machine-e18-code
 pubDate: 2026-11-05
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [bosch, washing machine, error codes, e18, drain pump]
 image: ../../assets/blog/bosch-washing-machine-e18-code/bosch-washing-machine-e18-code-hero.jpg
@@ -96,4 +96,4 @@ If the pump’s clean, the hose is clear and E18 won’t go, we can test the pum
 
 Call [07340 002079](tel:+447340002079), 8am to 8pm every day, or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas. [Check your postcode](/#coverage) if you’re not sure. We’ve got pages on [washing machine repairs](/washing-machine-repair/) and [Bosch repairs](/bosch-appliance-repair/) as well.
 
-If the message is about water coming in and not going out, see [Bosch "Check inlet"](/blog/bosch-washing-machine-check-inlet/). For a machine that drains but won’t spin, it could be [worn motor brushes](/blog/bosch-washing-machine-wont-spin-motor-brushes/).
+If the message is about water coming in and not going out, see [Bosch "Check inlet"](/blog/bosch-washing-machine-check-inlet/). For a machine that drains but won’t spin, it could be [worn motor brushes](/blog/bosch-washing-machine-wont-spin-motor-brushes/). And if the code is E23, [water has leaked into the base](/blog/bosch-washing-machine-e23-code/).

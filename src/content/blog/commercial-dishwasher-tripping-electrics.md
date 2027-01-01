@@ -5,7 +5,7 @@ description: 'A commercial dishwasher kept tripping the power in a busy coffee s
 summary: 'A commercial dishwasher that trips the electrics has a fault that is letting current escape or short out, often in the heating circuit. Switch it off at its isolator and do not keep resetting the trip. In this coffee shop, our engineer traced the fault to the tank limit thermostat, fitted a brand-new part and tested the dishwasher, and it was working correctly again.'
 slug: commercial-dishwasher-tripping-electrics
 pubDate: 2026-11-28
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [Commercial dishwasher, Dishwasher tripping electrics, Tank limit thermostat, Commercial appliance repair]
 image: ../../assets/blog/commercial-dishwasher-tripping-electrics/tank-limit-thermostat-fitted.jpg

@@ -5,7 +5,7 @@ description: 'C-20, C-21 and C-22 on a Samsung oven point to a temperature senso
 summary: 'These three codes all mean the oven can’t trust its temperature reading. A reset might clear them. If not, the sensor or its wiring needs testing.'
 slug: samsung-oven-c-20-code
 pubDate: 2026-10-29
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Cookers & Ovens
 tags: [samsung, oven, error codes, c-21, temperature sensor]
 image: ../../assets/blog/samsung-oven-c-20-code/samsung-oven-c-20-code-hero.jpg

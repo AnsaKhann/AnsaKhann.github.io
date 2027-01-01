@@ -5,7 +5,7 @@ description: 'E03 on a Hoover condenser or heat pump dryer is about the water ta
 summary: 'Your Hoover dryer collects water, and E03 means it can’t get rid of it. Empty the tank first. If it’s already empty, the pump or float may be stuck.'
 slug: hoover-tumble-dryer-e03-code
 pubDate: 2026-11-01
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Tumble Dryers
 tags: [hoover, tumble dryer, error codes, e03, water tank]
 image: ../../assets/blog/hoover-tumble-dryer-e03-code/hoover-tumble-dryer-e03-code-hero.jpg

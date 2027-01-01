@@ -6,7 +6,7 @@ summary: "An oven that trips the electrics is usually leaking current to earth, 
 slug: delonghi-cooker-tripping-electrics
 pubDate: 2026-10-20
 updatedDate: 2026-11-15
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Cookers & Ovens
 tags: [Cooker repair, Oven tripping electrics, De'Longhi, Grill element]
 image: ../../assets/blog/delonghi-cooker-tripping-electrics/delonghi-range-cooker.webp

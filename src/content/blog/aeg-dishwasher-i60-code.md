@@ -5,7 +5,7 @@ description: 'i60, i61 and i69 on an AEG dishwasher are about water temperature.
 summary: 'The i60 group covers two opposites: water that’s too hot, and water that isn’t heating. Here’s how to work out which one you’ve got.'
 slug: aeg-dishwasher-i60-code
 pubDate: 2026-11-10
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [aeg, dishwasher, error codes, i60, heating]
 image: ../../assets/blog/aeg-dishwasher-i60-code/aeg-dishwasher-i60-code-hero.jpg
@@ -96,4 +96,4 @@ We’ll find out whether it’s the heater, the sensor or the board, and tell yo
 
 Phone [07340 002079](tel:+447340002079), 8am to 8pm any day, or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, and you can [check your postcode](/#coverage) first. More on [dishwasher repairs](/dishwasher-repair/) and [AEG repairs](/aeg-appliance-repair/).
 
-If it’s an i20 you’ve got, the water isn’t leaving at all. See our [AEG i20 guide](/blog/aeg-dishwasher-i20-code/).
+If it’s an i20 you’ve got, the water isn’t leaving at all. See our [AEG i20 guide](/blog/aeg-dishwasher-i20-code/). If the dishes are coming out dirty too, here’s [why a dishwasher doesn’t clean properly](/blog/dishwasher-not-cleaning-properly/).

@@ -5,7 +5,7 @@ description: 'E23 on a Bosch washing machine means water has collected in the ba
 summary: 'E23 means your Bosch has leaked into its own base and shut itself down to protect your floor. Here’s what to do now and which leaks you can check.'
 slug: bosch-washing-machine-e23-code
 pubDate: 2026-11-12
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [bosch, washing machine, error codes, e23, leak]
 image: ../../assets/blog/bosch-washing-machine-e23-code/bosch-washing-machine-e23-code-hero.jpg

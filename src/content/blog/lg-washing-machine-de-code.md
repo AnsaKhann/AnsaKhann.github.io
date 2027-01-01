@@ -5,7 +5,7 @@ description: 'dE, dE1 or dE2 on an LG washing machine means the door isn’t clo
 summary: 'The d is for door. Your LG won’t start because it can’t confirm the door is shut. Here’s what to look at before you order a new lock.'
 slug: lg-washing-machine-de-code
 pubDate: 2026-11-18
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [lg, washing machine, error codes, de, door lock]
 image: ../../assets/blog/lg-washing-machine-de-code/lg-washing-machine-de-code-hero.jpg

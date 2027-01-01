@@ -5,7 +5,7 @@ description: 'Washing machine, dishwasher, dryer or oven broken? Weigh up its ag
 summary: 'Repair usually makes sense when the appliance is fairly new, has one clear fault and the quote is well below the price of a similar new one. Replacing makes more sense when it is near the end of its life, keeps breaking down or needs a high-cost part. Check the guarantee first, then get a clear quote before you decide.'
 slug: repair-or-replace-appliance
 pubDate: 2026-12-18
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Appliance Advice
 tags: [Repair or replace, Appliance repair, Washing machine repair, Appliance advice]
 image: ../../assets/blog/repair-or-replace-appliance/repair-or-replace-appliance-hero.jpg

@@ -5,7 +5,7 @@ description: 'SUD, Sud or 5UD on a Samsung washing machine means too much foam. 
 summary: 'SUD means there’s too much foam in the drum. Your machine will often sort it out alone. Here’s what to do if it doesn’t, and how to dose detergent properly.'
 slug: samsung-washing-machine-sud-code
 pubDate: 2026-10-23
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [samsung, washing machine, error codes, sud, detergent]
 image: ../../assets/blog/samsung-washing-machine-sud-code/samsung-washing-machine-sud-code-hero.jpg

@@ -5,7 +5,7 @@ description: 'E40, E41 or four beeps on an AEG washing machine mean the door isn
 summary: 'Four beeps or E40 means your AEG thinks its door is open. One cause catches a lot of people out: a small child lock you turn with a coin.'
 slug: aeg-washing-machine-e40-code
 pubDate: 2026-10-19
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [aeg, washing machine, error codes, e40, door lock]
 image: ../../assets/blog/aeg-washing-machine-e40-code/aeg-washing-machine-e40-code-hero.jpg
@@ -95,4 +95,4 @@ If an empty machine still won’t lock, we’ll test the latch, the lock and the
 
 [Book a repair](/#contact) or give us a ring on [07340 002079](tel:+447340002079), any day from 8am to 8pm. We cover West London, Slough, Surrey and nearby areas. You can [check your postcode](/#coverage), or read more about our [AEG repairs](/aeg-appliance-repair/) and [washing machine repairs](/washing-machine-repair/).
 
-If your AEG beeps twice and not four times, it’s a drainage fault. Our [AEG E20 guide](/blog/aeg-washing-machine-e20-code/) covers that. For the same door problem on a Bosch, see [E16](/blog/bosch-washing-machine-e16-code/).
+If your AEG beeps twice and not four times, it’s a drainage fault. Our [AEG E20 guide](/blog/aeg-washing-machine-e20-code/) covers that. If the display says EH0, [check the power supply](/blog/aeg-washing-machine-eh0-code/) first. For the same door problem on a Bosch, see [E16](/blog/bosch-washing-machine-e16-code/).

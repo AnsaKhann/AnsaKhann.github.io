@@ -5,7 +5,7 @@ description: 'F06 on a Hotpoint dishwasher is a water fill timeout. Check the ta
 summary: 'F06 means your Hotpoint dishwasher waited for water and gave up. The tap and the hose come first. No number on yours? The lights spell it out.'
 slug: hotpoint-dishwasher-f06-code
 pubDate: 2026-11-24
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [hotpoint, dishwasher, error codes, f06, water supply]
 image: ../../assets/blog/hotpoint-dishwasher-f06-code/hotpoint-dishwasher-f06-code-hero.jpg

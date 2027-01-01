@@ -5,7 +5,7 @@ description: 'F08 on a Hotpoint washing machine is a heater fault. The programme
 summary: 'F08 means your Hotpoint has a problem with its heater. The wash stops part way through. Here’s how to confirm it, and what an engineer will test.'
 slug: hotpoint-washing-machine-f08-code
 pubDate: 2026-11-17
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [hotpoint, washing machine, error codes, f08, heating]
 image: ../../assets/blog/hotpoint-washing-machine-f08-code/hotpoint-washing-machine-f08-code-hero.jpg

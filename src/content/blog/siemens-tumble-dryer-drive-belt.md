@@ -5,7 +5,7 @@ description: 'Siemens tumble dryer drum not turning? See the signs of a broken d
 summary: 'If your tumble dryer powers on but the drum does not turn, a broken drive belt is one of the most common causes. With the dryer unplugged, a drum that spins very freely by hand points to the belt. First check the door is fully shut and the load is not too heavy. On this Siemens iQ700 dryer, our engineer fitted a genuine Siemens belt and tested the dryer, and it was working again.'
 slug: siemens-tumble-dryer-drive-belt
 pubDate: 2026-11-27
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Tumble Dryers
 tags: [Siemens tumble dryer, Drum not turning, Drive belt, Tumble dryer repair]
 image: ../../assets/blog/siemens-tumble-dryer-drive-belt/siemens-tumble-dryer-opened-for-repair.jpg

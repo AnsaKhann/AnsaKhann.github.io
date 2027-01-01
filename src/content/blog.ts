@@ -3,7 +3,7 @@ export const blogCopy = {
   title: 'Appliance Advice from Our Engineers',
   seoTitle: 'Appliance Repair Advice & Guides | Ask Appliance Repairs Ltd',
   description:
-    'Practical advice from Ask Appliance Repairs Ltd on looking after your washing machine, cooker, tumble dryer and dishwasher, and knowing when it is time to call an engineer.',
+    'Practical advice from our engineers on washing machine, cooker, tumble dryer and dishwasher faults, and when it is time to call for help.',
   feedTitle: 'Ask Appliance Repairs Blog',
   rss: 'Subscribe via RSS',
   empty: 'New articles will appear here soon.',

@@ -5,7 +5,7 @@ description: 'Tumble dryer running but blowing cold? See the likely causes, the 
 summary: 'A tumble dryer that runs but does not heat is often short of airflow, with a clogged lint filter or blocked vent hose, or has a full water tank or dirty condenser. If those checks do not help, the cause may be a failed heating element, thermostat or thermal cut-out, which need an engineer. Do not attempt to repair the heating system yourself.'
 slug: tumble-dryer-not-heating
 pubDate: 2026-12-21
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Tumble Dryers
 tags: [Tumble dryer repair, Dryer not heating, Dryer safety, DIY checks]
 image: ../../assets/blog/tumble-dryer-not-heating/tumble-dryer-not-heating-hero.jpg

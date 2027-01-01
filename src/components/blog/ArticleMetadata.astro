@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { blogCopy } from '../../content/blog';
+import { engineers } from '../../content/engineers';
 import { formatPostDate } from '../../lib/blog-posts';
 
 interface Props {
@@ -9,6 +10,7 @@ interface Props {
 }
 
 const { data, compact = false } = Astro.props;
+const engineer = engineers[data.author];
 ---
 
 <div class="article-meta">
@@ -23,7 +25,7 @@ const { data, compact = false } = Astro.props;
       <time datetime={data.updatedDate.toISOString()}>{formatPostDate(data.updatedDate)}</time>
     </span>
   )}
-  {!compact && <span>{blogCopy.by} {data.author}</span>}
+  {!compact && <span>{blogCopy.by} {data.author}{engineer && `, ${engineer.jobTitle}`}</span>}
 </div>
 
 <style>

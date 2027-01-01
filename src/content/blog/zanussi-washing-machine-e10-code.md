@@ -5,7 +5,7 @@ description: 'E10, E11 or one beep on a Zanussi washing machine means a water pr
 summary: 'E10 on a Zanussi means it can’t fill as it should. A bucket and a watch will tell you if your tap is to blame. Then there are two filters to clean.'
 slug: zanussi-washing-machine-e10-code
 pubDate: 2026-12-09
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [zanussi, washing machine, error codes, e10, water supply]
 image: ../../assets/blog/zanussi-washing-machine-e10-code/zanussi-washing-machine-e10-code-hero.jpg

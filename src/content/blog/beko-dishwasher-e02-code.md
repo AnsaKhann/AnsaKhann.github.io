@@ -5,7 +5,7 @@ description: 'E:02 on a Beko dishwasher means no water is coming in. It clears b
 summary: 'E:02 pauses your Beko dishwasher until water comes back. If the tap’s on and the code won’t go away, look at the hose and its filter.'
 slug: beko-dishwasher-e02-code
 pubDate: 2026-12-08
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [beko, dishwasher, error codes, e02, water supply]
 image: ../../assets/blog/beko-dishwasher-e02-code/beko-dishwasher-e02-code-hero.jpg
@@ -97,4 +97,4 @@ Plenty of water at the hose, a clean filter and still E:02? The inlet valve or i
 
 Call [07340 002079](tel:+447340002079) or [book a repair](/#contact). We’re available daily, 8am to 8pm, in West London, Slough, Surrey and nearby areas. [Check your postcode](/#coverage) or see our [Beko repairs](/beko-appliance-repair/) and [dishwasher repairs](/dishwasher-repair/).
 
-If you’ve got E:01 instead, close the tap and read our guide to the [Beko E01 code](/blog/beko-dishwasher-e01-code/).
+If you’ve got E:01 instead, close the tap and read our guide to the [Beko E01 code](/blog/beko-dishwasher-e01-code/). Hotpoint dishwashers show [F06](/blog/hotpoint-dishwasher-f06-code/) when they aren’t getting enough water.

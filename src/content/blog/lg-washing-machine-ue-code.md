@@ -5,7 +5,7 @@ description: 'UE on an LG washing machine means the load is unbalanced. Why one 
 summary: 'UE stops your LG from spinning because the washing is lopsided. Often you only need to add two towels. If it happens every time, look deeper.'
 slug: lg-washing-machine-ue-code
 pubDate: 2026-11-09
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [lg, washing machine, error codes, ue, not spinning]
 image: ../../assets/blog/lg-washing-machine-ue-code/lg-washing-machine-ue-code-hero.jpg

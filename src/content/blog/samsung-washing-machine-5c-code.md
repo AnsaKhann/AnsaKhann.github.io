@@ -5,7 +5,7 @@ description: '5C (or 5E) on a Samsung washing machine means the water won’t dr
 summary: 'A 5C code means your Samsung washing machine can’t pump its water away. Here’s how to empty it without a flood, clean the filter and check the hose.'
 slug: samsung-washing-machine-5c-code
 pubDate: 2026-10-24
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [samsung, washing machine, error codes, 5c, not draining]
 image: ../../assets/blog/samsung-washing-machine-5c-code/samsung-washing-machine-5c-code-hero.jpg

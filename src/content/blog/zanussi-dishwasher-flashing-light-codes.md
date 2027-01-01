@@ -5,7 +5,7 @@ description: 'One flash, two flashes, three? What the beeps and flashing lights 
 summary: 'Many Zanussi dishwashers have no number display. They count instead: one beep for no water, two for no draining, three for a leak. Here’s the full list.'
 slug: zanussi-dishwasher-flashing-light-codes
 pubDate: 2026-10-18
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [zanussi, dishwasher, error codes, i10, flashing lights]
 image: ../../assets/blog/zanussi-dishwasher-flashing-light-codes/zanussi-dishwasher-flashing-light-codes-hero.jpg

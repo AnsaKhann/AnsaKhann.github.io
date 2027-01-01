@@ -5,7 +5,7 @@ description: 'C-d1 on a Samsung oven means the door lock isn’t working as it s
 summary: 'C-d1 is a door lock code on Samsung ovens. A proper power reset sometimes clears it. Here’s how to do that, and what it means if the door is stuck.'
 slug: samsung-oven-c-d1-code
 pubDate: 2026-10-22
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Cookers & Ovens
 tags: [samsung, oven, error codes, c-d1, door lock]
 image: ../../assets/blog/samsung-oven-c-d1-code/samsung-oven-c-d1-code-hero.jpg
@@ -96,4 +96,4 @@ If C-d1 has come back after a full reset, we can test the lock and its wiring in
 
 Phone [07340 002079](tel:+447340002079) or [book a repair](/#contact). We work 8am to 8pm every day in West London, Slough, Surrey and nearby areas, and you can [check your postcode](/#coverage) in seconds. For more about what we do, see [oven repairs](/oven-repair/) and [Samsung appliance repairs](/samsung-appliance-repair/).
 
-If the door’s fine but the oven stays cold, our guide to an [oven that isn’t heating up](/blog/oven-not-heating-up/) covers the likely causes. If it’s knocking out your power, read about [appliances that trip the electrics](/blog/appliance-keeps-tripping-electrics/).
+If the display shows C-20, C-21 or C-22, that’s a [temperature sensor fault](/blog/samsung-oven-c-20-code/), not the door. If the door’s fine but the oven stays cold, our guide to an [oven that isn’t heating up](/blog/oven-not-heating-up/) covers the likely causes. If it’s knocking out your power, read about [appliances that trip the electrics](/blog/appliance-keeps-tripping-electrics/). AEG ovens show [F102](/blog/aeg-oven-f102-code/) for a door lock problem.

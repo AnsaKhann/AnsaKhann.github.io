@@ -5,7 +5,7 @@ description: 'This Zanussi dishwasher wouldn’t drain and drain unblocker didn�
 summary: 'If your Zanussi dishwasher beeps twice or shows i20, it isn’t draining. If drain unblocker has been poured in, leave the water alone and call an engineer. If not, switch it off, put gloves on, scoop out the water, rinse the filter and look underneath it with a torch. On this Zanussi, a piece of broken glass had jammed in the drain pump. Our engineer took the pump out, removed the glass and tested the dishwasher, and it was working again.'
 slug: zanussi-dishwasher-glass-in-drain-pump
 pubDate: 2026-12-31
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [Zanussi dishwasher, Dishwasher not draining, Dishwasher drain pump, Broken glass, Dishwasher repair]
 image: ../../assets/blog/zanussi-dishwasher-glass-in-drain-pump/broken-glass-in-dishwasher-drain-pump.jpg

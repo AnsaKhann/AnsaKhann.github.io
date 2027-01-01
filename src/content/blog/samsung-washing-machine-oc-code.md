@@ -5,7 +5,7 @@ description: 'OC on a Samsung washing machine means it has taken in too much wat
 summary: 'OC (or OE and OF on some models) means your Samsung washing machine has overfilled. Turn the tap off first, then work out whether it’s foam or a stuck valve.'
 slug: samsung-washing-machine-oc-code
 pubDate: 2026-11-16
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [samsung, washing machine, error codes, oc, overfilling]
 image: ../../assets/blog/samsung-washing-machine-oc-code/samsung-washing-machine-oc-code-hero.jpg
@@ -96,4 +96,4 @@ Keep the tap closed and give us a call on [07340 002079](tel:+447340002079). We�
 
 We cover West London, Slough, Surrey and nearby areas. [Check your postcode](/#coverage), or read about our [washing machine repairs](/washing-machine-repair/) and our work on [Samsung appliances](/samsung-appliance-repair/).
 
-Dishwashers overfill as well, for some of the same reasons. Here’s one we looked at: an [AEG dishwasher that was overflowing](/blog/aeg-dishwasher-overflowing/). If your Samsung has the opposite problem and won’t take in water, see the [4C code](/blog/samsung-washing-machine-4c-code/).
+If foam is the problem, your Samsung may show [SUD](/blog/samsung-washing-machine-sud-code/) instead. Dishwashers overfill as well, for some of the same reasons. Here’s one we looked at: an [AEG dishwasher that was overflowing](/blog/aeg-dishwasher-overflowing/). If your Samsung has the opposite problem and won’t take in water, see the [4C code](/blog/samsung-washing-machine-4c-code/).

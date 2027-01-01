@@ -5,7 +5,7 @@ description: 'OE on an LG washing machine means outlet error: the water isn’t 
 summary: 'OE means your LG can’t empty itself. Here’s how to get the water out without flooding the floor, and how to find what’s blocking it.'
 slug: lg-washing-machine-oe-code
 pubDate: 2026-11-02
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [lg, washing machine, error codes, oe, not draining]
 image: ../../assets/blog/lg-washing-machine-oe-code/lg-washing-machine-oe-code-hero.jpg
@@ -100,4 +100,4 @@ If the filter and the hose are clear and OE comes back, the pump or the sensor n
 
 [Book a repair](/#contact) or phone [07340 002079](tel:+447340002079). We’re here from 8am to 8pm, seven days a week, for West London, Slough, Surrey and nearby areas. You can [check your postcode](/#coverage) first. We also have pages about [LG repairs](/lg-appliance-repair/) and [washing machine repairs](/washing-machine-repair/).
 
-Not an LG? Our [washing machine not draining](/blog/washing-machine-not-draining/) guide works for any make. If your drum smells after all that standing water, [here’s how to freshen it](/blog/washing-machine-smells/).
+If your LG isn’t filling in the first place, look for the [IE code](/blog/lg-washing-machine-ie-code/). Not an LG? Our [washing machine not draining](/blog/washing-machine-not-draining/) guide works for any make. If your drum smells after all that standing water, [here’s how to freshen it](/blog/washing-machine-smells/).

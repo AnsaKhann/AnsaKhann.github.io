@@ -5,7 +5,7 @@ description: 'Electric oven lights on but no heat? Try the safe checks first, th
 summary: 'An electric oven that switches on but stays cold is often a settings issue, such as the clock in auto mode, a child lock or demo mode. If the settings are right, the heating element is a common cause, and so are the fan motor, thermostat and selector switch. Those repairs involve mains wiring, so they need an engineer.'
 slug: oven-not-heating-up
 pubDate: 2026-12-23
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Cookers & Ovens
 tags: [Oven repair, Oven not heating, Heating element, Cooker repair]
 image: ../../assets/blog/oven-not-heating-up/oven-not-heating-up-hero.jpg

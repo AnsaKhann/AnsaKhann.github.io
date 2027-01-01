@@ -5,7 +5,7 @@ description: 'F5 on a Neff hob means a hot pan is too close to the control panel
 summary: 'F5 is a warning you can clear in seconds. Move the pan, let the panel cool and carry on. Here’s why it matters and when it isn’t that simple.'
 slug: neff-hob-f5-code
 pubDate: 2026-12-03
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Cookers & Ovens
 tags: [neff, hob, error codes, f5, control panel]
 image: ../../assets/blog/neff-hob-f5-code/neff-hob-f5-code-hero.jpg

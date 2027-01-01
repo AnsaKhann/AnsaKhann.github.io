@@ -5,7 +5,7 @@ description: 'E25 on a Siemens dishwasher means the drain pump is blocked or its
 summary: 'E25 points to the drain pump, and there’s a small cover you can remove to clean it. Here’s how to do it without cutting yourself or breaking the clip.'
 slug: siemens-dishwasher-e25-code
 pubDate: 2026-10-28
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [siemens, dishwasher, error codes, e25, drain pump]
 image: ../../assets/blog/siemens-dishwasher-e25-code/siemens-dishwasher-e25-code-hero.jpg

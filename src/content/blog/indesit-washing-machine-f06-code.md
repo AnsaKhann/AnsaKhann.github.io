@@ -5,7 +5,7 @@ description: 'F06 on an Indesit washing machine is a door lock fault. Check the 
 summary: 'F06 on an Indesit is about the door lock. Before you do anything else, check whether your machine is part of the door lock recall. It takes a minute.'
 slug: indesit-washing-machine-f06-code
 pubDate: 2026-12-07
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [indesit, washing machine, error codes, f06, door lock]
 image: ../../assets/blog/indesit-washing-machine-f06-code/indesit-washing-machine-f06-code-hero.jpg

@@ -5,7 +5,7 @@ description: 'F2 on a Bosch hob means its electronics have overheated and a zone
 summary: 'F2 on a Bosch hob is usually a request for a rest. Here’s how to cool it down, and the airflow problems that make it come back every Sunday.'
 slug: bosch-hob-f2-code
 pubDate: 2026-10-21
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Cookers & Ovens
 tags: [bosch, hob, error codes, f2, overheating]
 image: ../../assets/blog/bosch-hob-f2-code/bosch-hob-f2-code-hero.jpg
@@ -97,4 +97,4 @@ If F2 comes up from cold, or won’t clear once the hob has cooled, the fan, the
 
 We cover electric and induction hobs across West London, Slough, Surrey and nearby areas, 8am to 8pm every day. Call [07340 002079](tel:+447340002079), [book a repair](/#contact) or [check your postcode](/#coverage). See our [Bosch appliance repairs](/bosch-appliance-repair/) page, and our [oven repairs](/oven-repair/) if the oven beneath it is playing up too.
 
-If the hob trips the electrics instead of showing a code, read [how to find the appliance that’s tripping them](/blog/appliance-keeps-tripping-electrics/).
+If the hob trips the electrics instead of showing a code, read [how to find the appliance that’s tripping them](/blog/appliance-keeps-tripping-electrics/). Neff hobs have a heat warning of their own: see [F5](/blog/neff-hob-f5-code/).

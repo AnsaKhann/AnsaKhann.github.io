@@ -5,7 +5,7 @@ description: 'Ub on a Samsung washing machine means the load is unbalanced, so i
 summary: 'Ub isn’t always a fault. It means your Samsung has stopped the spin because the load is lopsided. Here’s how to fix it, and when it needs an engineer.'
 slug: samsung-washing-machine-ub-code
 pubDate: 2026-10-31
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [samsung, washing machine, error codes, ub, spin]
 image: ../../assets/blog/samsung-washing-machine-ub-code/samsung-washing-machine-ub-code-hero.jpg
@@ -91,4 +91,4 @@ If your Samsung won’t spin an ordinary load, or bangs when it’s empty, we ca
 
 Call [07340 002079](tel:+447340002079) between 8am and 8pm, seven days a week, or [book a repair](/#contact) online. We look after West London, Slough, Surrey and nearby areas, so [check your postcode](/#coverage) to be sure. You can read more about our [washing machine repairs](/washing-machine-repair/) and [Samsung appliance repairs](/samsung-appliance-repair/).
 
-Not spinning can have other causes too. On a Bosch with a brushed motor it can be [worn motor brushes](/blog/bosch-washing-machine-wont-spin-motor-brushes/). If the drum is full of water as well, start with our post on the [Samsung 5C drain code](/blog/samsung-washing-machine-5c-code/).
+Not spinning can have other causes too. On a Bosch with a brushed motor it can be [worn motor brushes](/blog/bosch-washing-machine-wont-spin-motor-brushes/). If the drum is full of water as well, start with our post on the [Samsung 5C drain code](/blog/samsung-washing-machine-5c-code/). LG machines show [UE](/blog/lg-washing-machine-ue-code/) for an unbalanced load.

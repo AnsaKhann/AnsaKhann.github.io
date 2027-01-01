@@ -5,7 +5,7 @@ description: 'A 4C code on a Samsung washing machine means it isn’t getting en
 summary: '4C (or 4E on older displays) means your Samsung washing machine isn’t filling properly. Here’s how to check the tap, the hose and the mesh filter safely.'
 slug: samsung-washing-machine-4c-code
 pubDate: 2026-10-16
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [samsung, washing machine, error codes, 4c, water supply]
 image: ../../assets/blog/samsung-washing-machine-4c-code/samsung-washing-machine-4c-code-hero.jpg
@@ -94,4 +94,4 @@ If you’ve checked the tap, the hose and the filter and the 4C code is still th
 
 Call Ask Appliance Repairs on [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day. You can [check your postcode](/#coverage) first. There’s more about our [washing machine repairs](/washing-machine-repair/) and [Samsung appliance repairs](/samsung-appliance-repair/) on their own pages.
 
-A Bosch machine has its own version of this fault. We’ve covered it in our post on the [Bosch "Check inlet" message](/blog/bosch-washing-machine-check-inlet/). If your machine is getting on in years and you’re weighing up the cost, read [repair or replace?](/blog/repair-or-replace-appliance/).
+A Bosch machine has its own version of this fault. We’ve covered it in our post on the [Bosch "Check inlet" message](/blog/bosch-washing-machine-check-inlet/). If your machine is getting on in years and you’re weighing up the cost, read [repair or replace?](/blog/repair-or-replace-appliance/). On a Zanussi, a machine that can’t fill shows [E10](/blog/zanussi-washing-machine-e10-code/).

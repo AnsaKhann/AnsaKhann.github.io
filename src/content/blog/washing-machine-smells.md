@@ -5,7 +5,7 @@ description: 'Musty washing machine? See where smells build up, how to clean the
 summary: 'A smelly washing machine is usually caused by detergent residue, limescale and damp building up in the detergent drawer, the rubber door seal and the pump filter. Clean those three areas with the machine switched off and unplugged, then run a hot wash on an empty drum as your manual advises. Wiping the seal and leaving the door ajar between washes helps stop the smell coming back.'
 slug: washing-machine-smells
 pubDate: 2026-12-24
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [Washing machine repair, Washing machine smells, Cleaning and maintenance, DIY checks]
 image: ../../assets/blog/washing-machine-smells/washing-machine-smells-hero.jpg

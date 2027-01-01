@@ -5,7 +5,7 @@ description: 'dC or dE on a Samsung washing machine means it can’t lock the do
 summary: 'A dC code means your Samsung washing machine doesn’t think its door is shut. Here’s what to check at the seal and the catch, and when the lock needs replacing.'
 slug: samsung-washing-machine-dc-code
 pubDate: 2026-11-07
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [samsung, washing machine, error codes, dc, door lock]
 image: ../../assets/blog/samsung-washing-machine-dc-code/samsung-washing-machine-dc-code-hero.jpg
@@ -88,4 +88,4 @@ When the door clicks and the code stays, we can test the lock, the latch and the
 
 You can [book a repair](/#contact) on our site or ring [07340 002079](tel:+447340002079), every day from 8am to 8pm. We visit homes across West London, Slough, Surrey and nearby areas. [Check your postcode](/#coverage) if you’re near the edge. Our [Samsung repairs](/samsung-appliance-repair/) and [washing machine repair](/washing-machine-repair/) pages have more details.
 
-If the door is locked because there’s water in the drum, our guide to the [Samsung 5C code](/blog/samsung-washing-machine-5c-code/) shows how to empty it. And if the drum is lopsided instead, see what to do about a [Ub code](/blog/samsung-washing-machine-ub-code/).
+On an AddWash machine, [DDC](/blog/samsung-addwash-ddc-code/) means the small Add Door, not the main one. If the door is locked because there’s water in the drum, our guide to the [Samsung 5C code](/blog/samsung-washing-machine-5c-code/) shows how to empty it. And if the drum is lopsided instead, see what to do about a [Ub code](/blog/samsung-washing-machine-ub-code/). For door codes on other makes, see [LG dE](/blog/lg-washing-machine-de-code/) and [Indesit F06](/blog/indesit-washing-machine-f06-code/).

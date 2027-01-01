@@ -6,7 +6,7 @@ summary: 'On a Bosch dishwasher, E31-00 means the flood protection system has de
 slug: bosch-dishwasher-e31-00
 pubDate: 2026-12-01
 updatedDate: 2026-12-24
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [Bosch dishwasher, E31-00 error code, Dishwasher leak, Sump seal]
 image: ../../assets/blog/bosch-dishwasher-e31-00/bosch-dishwasher-wash-tub-and-sump.jpg

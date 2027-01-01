@@ -5,7 +5,7 @@ description: 'F05 on a Hotpoint washing machine means a blocked waste pipe or a 
 summary: 'F05 is Hotpoint’s drainage code. The door may be locked with water inside. Start with the pump filter, then the hose, then the pipe under the sink.'
 slug: hotpoint-washing-machine-f05-code
 pubDate: 2026-11-08
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [hotpoint, washing machine, error codes, f05, not draining]
 image: ../../assets/blog/hotpoint-washing-machine-f05-code/hotpoint-washing-machine-f05-code-hero.jpg

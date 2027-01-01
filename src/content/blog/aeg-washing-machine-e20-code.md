@@ -5,7 +5,7 @@ description: 'E20, E21, C2 or two beeps on an AEG washing machine mean it isn’
 summary: 'E20 on an AEG washing machine is a drainage code. The hose may be pushed too far into the pipe, or the filter may be full. Here’s how to work it out.'
 slug: aeg-washing-machine-e20-code
 pubDate: 2026-12-10
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [aeg, washing machine, error codes, e20, not draining]
 image: ../../assets/blog/aeg-washing-machine-e20-code/aeg-washing-machine-e20-code-hero.jpg
@@ -101,4 +101,4 @@ If the filter’s clean, the hose is right and the bowl test shows a weak flow, 
 
 Call [07340 002079](tel:+447340002079) or [book a repair](/#contact), 8am to 8pm, every day. We cover West London, Slough, Surrey and nearby areas, and our homepage has a quick [postcode check](/#coverage). See also [washing machine repairs](/washing-machine-repair/) and [AEG appliance repairs](/aeg-appliance-repair/).
 
-The same fault on other makes has other names: [E18 on a Bosch](/blog/bosch-washing-machine-e18-code/) and [5C on a Samsung](/blog/samsung-washing-machine-5c-code/). If the drum smells after sitting full, [here’s how to clean it](/blog/washing-machine-smells/).
+The same fault on other makes has other names: [E18 on a Bosch](/blog/bosch-washing-machine-e18-code/), [5C on a Samsung](/blog/samsung-washing-machine-5c-code/) and [E3 on a Hoover washer dryer](/blog/hoover-washer-dryer-e3-code/). If the drum smells after sitting full, [here’s how to clean it](/blog/washing-machine-smells/).

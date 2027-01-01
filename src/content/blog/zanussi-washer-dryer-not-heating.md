@@ -5,7 +5,7 @@ description: 'Zanussi washer dryer running cold on the drying cycle? See what we
 summary: 'If your Zanussi washer dryer runs but the drying cycle has no heat, first check that the water tap is on, the load is within the drying capacity and you have chosen a suitable drying programme. If the laundry still comes out cold and damp, the dryer heating element may have failed. On this Zanussi, our engineer found fluff and mineral deposits built up inside the heater housing, fitted a new element and tested the drying cycle, and it was heating properly again.'
 slug: zanussi-washer-dryer-not-heating
 pubDate: 2026-12-13
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [Zanussi washer dryer, Washer dryer not heating, Dryer heating element, Washer dryer repair]
 image: ../../assets/blog/zanussi-washer-dryer-not-heating/heater-housing-packed-with-fluff.jpg

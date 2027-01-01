@@ -6,6 +6,7 @@ import ArticleMetadata from '../components/blog/ArticleMetadata.astro';
 import BlogCTA from '../components/blog/BlogCTA.astro';
 import { blogCopy } from '../content/blog';
 import { businessInfo } from '../content/site';
+import { engineers } from '../content/engineers';
 import { pricingPlans } from '../content/services';
 import ArticleList from '../components/blog/ArticleList.astro';
 import { getPublishedPosts } from '../lib/blog';
@@ -18,6 +19,7 @@ interface Props {
 
 const { post } = Astro.props;
 const { data } = post;
+const engineer = engineers[data.author];
 const repairPlan = pricingPlans.find((plan) => plan.applianceCategory === data.category);
 const canonicalUrl = `${siteUrl}${postURL(post)}`;
 const related = relatedPosts(post, await getPublishedPosts());
@@ -50,7 +52,14 @@ const structuredData = [
     articleSection: data.category,
     keywords: data.tags.join(', '),
     ...(imageUrl && { image: imageUrl }),
-    author: { '@type': 'Organization', name: data.author, url: siteUrl },
+    author: engineer
+      ? {
+          '@type': 'Person',
+          name: data.author,
+          jobTitle: engineer.jobTitle,
+          worksFor: { '@id': `${siteUrl}/#organization` }
+        }
+      : { '@type': 'Organization', name: data.author, url: siteUrl },
     publisher: { '@id': `${siteUrl}/#organization` }
   },
   ...(data.faqs.length > 0

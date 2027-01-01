@@ -5,7 +5,7 @@ description: 'Standing water in your dishwasher? Try these safe checks, from the
 summary: 'A dishwasher that leaves standing water in the tub often has a blocked filter, a kinked or blocked drain hose, or a blocked sink waste connection. With the machine switched off and unplugged, clean the filter and check the hose and sink connection. If the water still will not go, the drain pump is a likely cause and needs an engineer.'
 slug: dishwasher-not-draining
 pubDate: 2026-12-22
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [Dishwasher repair, Dishwasher not draining, Drainage faults, DIY checks]
 image: ../../assets/blog/dishwasher-not-draining/dishwasher-not-draining-hero.jpg
@@ -105,7 +105,7 @@ If you have worked through the checks and the water is still there, our engineer
 
 Call [07340 002079](tel:+447340002079) or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, 8am to 8pm every day, and you can [check your postcode](/#coverage) on our homepage.
 
-A dishwasher that won’t start at all is a different fault, and our guide to a [Lamona dishwasher that won’t start](/blog/lamona-dishwasher-wont-start/) explains it. If water is rising rather than staying put, read [why an AEG dishwasher kept overflowing](/blog/aeg-dishwasher-overflowing/). The same logic also applies to a [washing machine that is not draining](/blog/washing-machine-not-draining/).
+A dishwasher that won’t start at all is a different fault, and our guide to a [Lamona dishwasher that won’t start](/blog/lamona-dishwasher-wont-start/) explains it. If water is rising rather than staying put, read [why an AEG dishwasher kept overflowing](/blog/aeg-dishwasher-overflowing/). The same logic also applies to a [washing machine that is not draining](/blog/washing-machine-not-draining/). To see what a hidden blockage looks like, read about the [broken glass we found in a Zanussi dishwasher’s pump](/blog/zanussi-dishwasher-glass-in-drain-pump/).
 
 ## Source
 

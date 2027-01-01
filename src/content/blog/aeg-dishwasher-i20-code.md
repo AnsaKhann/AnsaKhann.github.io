@@ -5,7 +5,7 @@ description: 'i20, C2, AL6 or two beeps on an AEG dishwasher mean it can’t dra
 summary: 'i20 means the water is still in your AEG dishwasher. Clean the filters, check the hose, and if it’s a new installation, look for a hidden plug.'
 slug: aeg-dishwasher-i20-code
 pubDate: 2026-11-03
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [aeg, dishwasher, error codes, i20, not draining]
 image: ../../assets/blog/aeg-dishwasher-i20-code/aeg-dishwasher-i20-code-hero.jpg
@@ -103,4 +103,4 @@ When the simple checks don’t clear it, we’ll test the pump, the sensor and t
 
 To arrange it, call [07340 002079](tel:+447340002079) or [book a repair](/#contact). We work from 8am to 8pm every day in West London, Slough, Surrey and nearby areas. [Check your postcode](/#coverage) or see our [dishwasher repair](/dishwasher-repair/) and [AEG repair](/aeg-appliance-repair/) pages.
 
-For any other make, see [why your dishwasher isn’t draining](/blog/dishwasher-not-draining/). If your AEG is filling too much, read about the one that [kept overflowing](/blog/aeg-dishwasher-overflowing/).
+An AEG that shows i60 has a [water temperature problem](/blog/aeg-dishwasher-i60-code/) instead. For any other make, see [why your dishwasher isn’t draining](/blog/dishwasher-not-draining/). If your AEG is filling too much, read about the one that [kept overflowing](/blog/aeg-dishwasher-overflowing/).

@@ -5,7 +5,7 @@ description: 'Water on the floor? Find out whether your washing machine is leaki
 summary: 'Where the water appears usually points to the cause. Leaks at the front are often the door seal, the detergent drawer or the pump filter; leaks at the back are often the fill or waste hose. Switch off at the wall, run through the safe checks below, and if water still escapes from underneath, stop using the machine and book an engineer.'
 slug: washing-machine-leaking
 pubDate: 2026-12-31
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [Washing machine repair, Washing machine leaking, Leaks, DIY checks]
 image: ../../assets/blog/washing-machine-leaking/washing-machine-leaking-hero.jpg

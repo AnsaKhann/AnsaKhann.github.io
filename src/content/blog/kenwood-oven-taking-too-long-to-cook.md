@@ -5,7 +5,7 @@ description: 'Kenwood oven taking far too long to cook? See how a failed bottom 
 summary: 'If your oven is taking far too long to cook, one common cause is a failed heating element, such as the bottom element under the oven floor. Check the temperature and function settings first. On this Kenwood Special Edition cooker, our engineer found a failed bottom heating element through inspection and electrical tests, fitted a genuine replacement and tested the cooker, and it was working correctly again.'
 slug: kenwood-oven-taking-too-long-to-cook
 pubDate: 2026-11-29
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Cookers & Ovens
 tags: [Kenwood cooker, Oven taking too long to cook, Bottom oven element, Oven repair before Christmas]
 image: ../../assets/blog/kenwood-oven-taking-too-long-to-cook/kenwood-special-edition-cooker.jpg

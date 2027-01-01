@@ -5,7 +5,7 @@ description: 'Kenwood main oven stopped working? See the checks to try first and
 summary: 'If the main oven on a Kenwood cooker stops working, first check that the clock is set, the child lock is off and the cooker switch, fuse or RCD has not tripped. If it still will not heat, the fault is inside the cooker, such as an element, the thermostat, the wiring or the oven selector switch behind the function dial. On this 10-year-old Kenwood, our engineer replaced a faulty selector switch and the main oven worked again, so the customer did not need a new cooker.'
 slug: kenwood-cooker-oven-not-working
 pubDate: 2026-11-26
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Cookers & Ovens
 tags: [Kenwood cooker, Oven not working, Oven selector switch, Cooker repair]
 image: ../../assets/blog/kenwood-cooker-oven-not-working/kenwood-cooker-main-oven-not-working.jpg

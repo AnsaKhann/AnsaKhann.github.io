@@ -5,7 +5,7 @@ description: 'Does the RCD trip when you use one appliance? Learn how to find th
 summary: 'When an appliance trips the electrics, current is usually escaping where it should not, and that is a fault to find rather than a nuisance to reset. Unplug everything, reset the RCD once, then plug appliances back in one at a time. The one that trips it again should stay unplugged until it has been repaired, and a registered electrician should look at an RCD that keeps tripping with nothing plugged in.'
 slug: appliance-keeps-tripping-electrics
 pubDate: 2026-12-29
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Appliance Advice
 tags: [Tripping electrics, RCD tripping, Appliance faults, Appliance safety]
 image: ../../assets/blog/appliance-keeps-tripping-electrics/appliance-keeps-tripping-electrics-hero.jpg

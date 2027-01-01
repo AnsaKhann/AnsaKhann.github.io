@@ -5,7 +5,7 @@ description: 'HC on a Samsung heat pump tumble dryer means the compressor is too
 summary: 'HC is an overheating code on Samsung heat pump dryers. Blocked filters and poor airflow are the first things to rule out. Here’s a safe order to check them.'
 slug: samsung-tumble-dryer-hc-code
 pubDate: 2026-11-14
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Tumble Dryers
 tags: [samsung, tumble dryer, error codes, hc, overheating]
 image: ../../assets/blog/samsung-tumble-dryer-hc-code/samsung-tumble-dryer-hc-code-hero.jpg
@@ -91,4 +91,4 @@ If the airways are clean and HC keeps coming back, let us test it. Repairs start
 
 [Book a repair](/#contact) or ring [07340 002079](tel:+447340002079), 8am to 8pm, every day of the week. We cover West London, Slough, Surrey and nearby areas, so [check your postcode](/#coverage). There’s more on our [tumble dryer repair](/tumble-dryer-repair/) and [Samsung repair](/samsung-appliance-repair/) pages.
 
-If the breaker is your main problem, read [how to find the appliance that’s tripping your electrics](/blog/appliance-keeps-tripping-electrics/). For a dryer that only runs cold, see [why tumble dryers stop heating](/blog/tumble-dryer-not-heating/).
+If the breaker is your main problem, read [how to find the appliance that’s tripping your electrics](/blog/appliance-keeps-tripping-electrics/). For a dryer that only runs cold, see [why tumble dryers stop heating](/blog/tumble-dryer-not-heating/). If it’s showing FIL and tEr, the [heat exchanger needs cleaning](/blog/samsung-tumble-dryer-fil-ter-message/).

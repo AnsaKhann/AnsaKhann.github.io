@@ -5,7 +5,7 @@ description: '4C on a Samsung dishwasher means too little water is getting in. H
 summary: 'A 4C or 4E code means your Samsung dishwasher started, tried to fill and gave up. Most of the causes are under the sink. Here’s how to check them.'
 slug: samsung-dishwasher-4c-code
 pubDate: 2026-12-05
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [samsung, dishwasher, error codes, 4c, water supply]
 image: ../../assets/blog/samsung-dishwasher-4c-code/samsung-dishwasher-4c-code-hero.jpg

@@ -5,7 +5,7 @@ description: 'Dishes coming out gritty, greasy or cloudy? Work through these saf
 summary: 'A dishwasher that leaves dishes dirty is most often let down by a blocked filter, blocked or stiff spray arms, a tablet that has not dissolved, poor loading or a programme that is too cool. Check these first with the machine switched off and unplugged. If dishes are still dirty, a faulty heater, circulation pump or inlet valve may be to blame, and that needs an engineer.'
 slug: dishwasher-not-cleaning-properly
 pubDate: 2026-12-30
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [Dishwasher repair, Dishwasher not cleaning, Spray arms, DIY checks]
 image: ../../assets/blog/dishwasher-not-cleaning-properly/dishwasher-not-cleaning-properly-hero.jpg

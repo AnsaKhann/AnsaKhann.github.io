@@ -5,7 +5,7 @@ description: 'E22 on a Neff dishwasher means the filters are dirty or blocked. H
 summary: 'E22 is one of the easiest dishwasher codes to clear. The filters need a proper clean, not just a rinse. Here’s how to take them apart and refit them.'
 slug: neff-dishwasher-e22-code
 pubDate: 2026-11-11
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Dishwashers
 tags: [neff, dishwasher, error codes, e22, filter]
 image: ../../assets/blog/neff-dishwasher-e22-code/neff-dishwasher-e22-code-hero.jpg

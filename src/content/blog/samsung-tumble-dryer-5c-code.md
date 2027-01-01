@@ -5,7 +5,7 @@ description: '5C on a Samsung tumble dryer means the water tank is full or can�
 summary: '5C on a Samsung heat pump dryer is about the water it takes out of your clothes. Empty the tank first. If the code stays, check the hose and the pump.'
 slug: samsung-tumble-dryer-5c-code
 pubDate: 2026-11-06
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Tumble Dryers
 tags: [samsung, tumble dryer, error codes, 5c, water tank]
 image: ../../assets/blog/samsung-tumble-dryer-5c-code/samsung-tumble-dryer-5c-code-hero.jpg
@@ -89,4 +89,4 @@ If the tank is empty and 5C won’t go away, the pump or its switch needs testin
 
 Call [07340 002079](tel:+447340002079), 8am to 8pm every day, or [book a repair](/#contact). We cover West London, Slough, Surrey and nearby areas, and you can [check your postcode](/#coverage) online. For more, see our [tumble dryer repairs](/tumble-dryer-repair/) and [Samsung repairs](/samsung-appliance-repair/).
 
-A dryer that runs but leaves clothes cold has a different fault. Our guide to a [tumble dryer that isn’t heating](/blog/tumble-dryer-not-heating/) will help. If you’re seeing 5C on your washing machine, you need the [Samsung washing machine 5C guide](/blog/samsung-washing-machine-5c-code/).
+Hoover dryers show [E03](/blog/hoover-tumble-dryer-e03-code/) when they can’t get rid of their water. A dryer that runs but leaves clothes cold has a different fault. Our guide to a [tumble dryer that isn’t heating](/blog/tumble-dryer-not-heating/) will help. If you’re seeing 5C on your washing machine, you need the [Samsung washing machine 5C guide](/blog/samsung-washing-machine-5c-code/).

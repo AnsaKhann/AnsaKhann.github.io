@@ -6,7 +6,7 @@ summary: 'If your Bosch washing machine is not spinning, first check the drain p
 slug: bosch-washing-machine-wont-spin-motor-brushes
 pubDate: 2026-12-11
 updatedDate: 2026-12-24
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [Bosch washing machine, Washing machine won't spin, Motor brushes, Washing machine repair]
 image: ../../assets/blog/bosch-washing-machine-wont-spin-motor-brushes/bosch-washing-machine-wont-spin.jpg

@@ -5,7 +5,7 @@ description: 'HC on a Samsung washer dryer means the drying section has overheat
 summary: 'HC on a Samsung washer dryer is a heating code. The dryer side has shut down to protect itself. Here’s what you can check and what needs an engineer.'
 slug: samsung-washer-dryer-hc-code
 pubDate: 2026-12-15
-author: Ask Appliance Repairs Ltd
+author: Wasim Akram
 category: Washing Machines
 tags: [samsung, washer dryer, error codes, hc, overheating]
 image: ../../assets/blog/samsung-washer-dryer-hc-code/samsung-washer-dryer-hc-code-hero.jpg
